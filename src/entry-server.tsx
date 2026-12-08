@@ -29,6 +29,7 @@ import {
   type Ctx,
 } from './components/Layout'
 import { MessengerGlyph } from './components/Icon'
+import { privacyEn, privacyUa, type PrivacyText } from './content/privacy'
 
 export const routes = buildRoutes()
 export { SITE_URL, defaultLang }
@@ -517,6 +518,74 @@ export function render404(assets: Assets) {
     <script>${THEME_BOOT}</script>
     <link rel="icon" type="image/png" href="${asset('favicon.png')}">
     ${assets.css.map((href) => `<link rel="stylesheet" href="${href}">`).join('\n    ')}
+  </head>
+  <body>
+${html}
+  </body>
+</html>
+`
+}
+
+function PrivacyBlock({ p, id, lang }: { p: PrivacyText; id: string; lang: string }) {
+  return (
+    <section className="s" id={id} lang={lang} aria-labelledby={`${id}-h`}>
+      <div className="wrap narrow prose">
+        <div className="prose-item">
+          <h1 id={`${id}-h`}>{p.title}</h1>
+          <p>{p.updated}</p>
+          <p>{p.intro}</p>
+        </div>
+        {p.sections.map((s) => (
+          <div className="prose-item" key={s.title}>
+            <h2>{s.title}</h2>
+            {s.items ? (
+              <ul className="dots">
+                {s.items.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            ) : null}
+            {s.paragraphs?.map((t) => (
+              <p key={t}>{t}</p>
+            ))}
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+/** Скрытая страница /privacy/: UA + EN, без ссылок в меню и футере, не в sitemap, noindex. */
+export function renderPrivacy(assets: Assets) {
+  const c = content[defaultLang]!
+  const ctx: Ctx = { lang: defaultLang, c, path: '', available: [defaultLang], quoteHref: `${url(defaultLang)}#zapyt` }
+  const html = renderToStaticMarkup(
+    <>
+      <Header {...ctx} />
+      <main>
+        <div className="wrap narrow">
+          <p className="fine">
+            <a href="#ua">Українська</a> · <a href="#en">English</a>
+          </p>
+        </div>
+        <PrivacyBlock p={privacyUa} id="ua" lang="uk" />
+        <PrivacyBlock p={privacyEn} id="en" lang="en" />
+      </main>
+      <Footer {...ctx} />
+    </>,
+  )
+  return `<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${esc(privacyUa.title)} · ${esc(privacyEn.title)} | ${esc(brand.name)}</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#FFFFFF">
+    <script>${THEME_BOOT}</script>
+    <link rel="icon" type="image/png" href="${asset('favicon.png')}">
+    ${assets.css.map((href) => `<link rel="stylesheet" href="${href}">`).join('\n    ')}
+    <script type="module" src="${assets.js}"></script>
   </head>
   <body>
 ${html}
