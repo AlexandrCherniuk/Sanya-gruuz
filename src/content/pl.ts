@@ -243,7 +243,7 @@ export const pl: LangContent = {
       name: 'Naczepa niskopodwoziowa',
       use: 'Maszyny budowlane i rolnicze, ponadgabaryty',
       specs: [
-        { label: 'Ładowność', value: 'do 60–80 t' },
+        { label: 'Ładowność', value: 'do 400 t' },
         { label: 'Platforma', value: 'niskopodwoziowa, teleskopowa' },
         { label: 'Zezwolenia', value: 'załatwiamy pod trasę' },
       ],
@@ -579,16 +579,16 @@ export const pl: LangContent = {
       meta: {
         title: 'Transport ponadgabarytowy niskopodwoziówką od 100 UAH/km',
         description:
-          'Ponadgabaryty i ładunki ciężkie do 80 t: maszyny budowlane i rolnicze, urządzenia, domy modułowe. Niskopodwoziówki, platformy, zezwolenia i trasa.',
+          'Ponadgabaryty i ładunki ciężkie do 400 t: maszyny budowlane i rolnicze, urządzenia, domy modułowe. Niskopodwoziówki, platformy, zezwolenia i trasa.',
       },
-      card: { icon: 'oversized', title: 'Ponadgabaryty', text: 'Maszyny i urządzenia do 80 t', price: 'od 100 UAH/km' },
+      card: { icon: 'oversized', title: 'Ponadgabaryty', text: 'Maszyny i urządzenia do 400 t', price: 'od 100 UAH/km' },
       h1: 'Transport ponadgabarytowy',
-      lead: 'Niskopodwoziówkami i platformami wozimy to, co nie mieści się w zwykłym nadwoziu: maszyny, urządzenia, konstrukcje. Załatwiamy zezwolenia i planujemy trasę.',
-      bullets: ['Do 60–80 t', 'Naczepy niskopodwoziowe i teleskopowe', 'Zezwolenia i trasa pod ładunek'],
+      lead: 'Niskopodwoziówkami i platformami wozimy to, co nie mieści się w zwykłym nadwoziu: maszyny, urządzenia, konstrukcje, łopaty turbin wiatrowych i transformatory. Po Ukrainie i za granicę. Załatwiamy zezwolenia i planujemy trasę.',
+      bullets: ['Do 400 t', 'Naczepy niskopodwoziowe i teleskopowe', 'Zezwolenia i trasa pod ładunek', 'Po Ukrainie i za granicę'],
       priceFrom: 'od 100 UAH/km',
       cargo: {
         title: 'Co przewozimy',
-        items: ['Koparki, ładowarki, spycharki', 'Ciągniki i kombajny', 'Maszyny drogowe', 'Urządzenia i linie przemysłowe', 'Konstrukcje stalowe, zbiorniki', 'Kioski, kontenery, domy modułowe', 'Prefabrykaty betonowe, płyty'],
+        items: ['Koparki, ładowarki, spycharki', 'Ciągniki i kombajny', 'Maszyny drogowe', 'Urządzenia i linie przemysłowe', 'Konstrukcje stalowe, zbiorniki', 'Kioski, kontenery, domy modułowe', 'Prefabrykaty betonowe, płyty', 'Łopaty turbin wiatrowych', 'Transformatory i urządzenia energetyczne'],
       },
       sections: [
         {
@@ -1422,7 +1422,7 @@ export const pl: LangContent = {
           text: 'Słowenia to wygodny punkt na kursy do Austrii, Włoch, Chorwacji i na Bałkany. Wycenimy trasę pod Twój adres.',
         },
       ],
-      vehicles: ['bus', 'fura'],
+      vehicles: ['bus', 't5', 't10', 'fura', 'coupler', 'reefer', 'carrier', 'lowbed'],
       faq: [
         {
           q: 'Ile kosztuje transport do Słowenii?',

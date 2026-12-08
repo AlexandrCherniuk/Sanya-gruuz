@@ -243,7 +243,7 @@ export const sl: LangContent = {
       name: 'Nizkopodnik',
       use: 'Gradbeni in kmetijski stroji, izredni tovor',
       specs: [
-        { label: 'Nosilnost', value: 'do 60–80 t' },
+        { label: 'Nosilnost', value: 'do 400 t' },
         { label: 'Ploščad', value: 'nizkopodna, teleskopska' },
         { label: 'Dovoljenja', value: 'uredimo za relacijo' },
       ],
@@ -579,16 +579,16 @@ export const sl: LangContent = {
       meta: {
         title: 'Izredni prevozi z nizkopodnikom od 100 UAH/km',
         description:
-          'Izredni in težki tovori do 80 t: gradbeni in kmetijski stroji, oprema, montažne hiše. Nizkopodniki, ploščadi, dovoljenja in načrt poti.',
+          'Izredni in težki tovori do 400 t: gradbeni in kmetijski stroji, oprema, montažne hiše. Nizkopodniki, ploščadi, dovoljenja in načrt poti.',
       },
-      card: { icon: 'oversized', title: 'Izredni prevozi', text: 'Stroji in oprema do 80 t', price: 'od 100 UAH/km' },
+      card: { icon: 'oversized', title: 'Izredni prevozi', text: 'Stroji in oprema do 400 t', price: 'od 100 UAH/km' },
       h1: 'Izredni prevozi',
-      lead: 'Z nizkopodniki in ploščadmi prevažamo, kar ne gre v običajno vozilo: stroje, opremo, konstrukcije. Uredimo dovoljenja in načrtujemo pot.',
-      bullets: ['Do 60–80 t', 'Nizkopodni in teleskopski priklopniki', 'Dovoljenja in pot za vaš tovor'],
+      lead: 'Z nizkopodniki in ploščadmi prevažamo, kar ne gre v običajno vozilo: stroje, opremo, konstrukcije, lopatice vetrnih turbin in transformatorje. Po Ukrajini in v tujino. Uredimo dovoljenja in načrtujemo pot.',
+      bullets: ['Do 400 t', 'Nizkopodni in teleskopski priklopniki', 'Dovoljenja in pot za vaš tovor', 'Po Ukrajini in v tujino'],
       priceFrom: 'od 100 UAH/km',
       cargo: {
         title: 'Kaj prevažamo',
-        items: ['Bagri, nakladalniki, buldožerji', 'Traktorji in kombajni', 'Cestna mehanizacija', 'Industrijska oprema in linije', 'Jeklene konstrukcije, rezervoarji', 'Kioski, zabojniki, montažne hiše', 'Betonski izdelki, plošče'],
+        items: ['Bagri, nakladalniki, buldožerji', 'Traktorji in kombajni', 'Cestna mehanizacija', 'Industrijska oprema in linije', 'Jeklene konstrukcije, rezervoarji', 'Kioski, zabojniki, montažne hiše', 'Betonski izdelki, plošče', 'Lopatice vetrnih turbin', 'Transformatorji in energetska oprema'],
       },
       sections: [
         {
@@ -1422,7 +1422,7 @@ export const sl: LangContent = {
           text: 'Slovenija je priročna točka za prevoze v Avstrijo, Italijo, na Hrvaško in Balkan. Izračunamo relacijo za vaš naslov.',
         },
       ],
-      vehicles: ['bus', 'fura'],
+      vehicles: ['bus', 't5', 't10', 'fura', 'coupler', 'reefer', 'carrier', 'lowbed'],
       faq: [
         {
           q: 'Koliko stane prevoz iz Slovenije v Ukrajino?',
