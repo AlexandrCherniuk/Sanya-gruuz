@@ -52,19 +52,22 @@ export const fx: Record<Lang, number> = { ua: 1, ru: 1, en: 45.035, pl: 11.0231,
  * (файл кладём в public/clients/). Пример: { name: 'Назва компанії', file: 'clients/name.svg' }.
  * Пока список пустой, блок показывает только типы клиентов.
  */
-export const clientLogos: { name: string; file: string }[] = [
+/** Название клиента: name — украинское, ru — русское, en — латиницей (en, pl, sl). Если нет, берётся name. */
+export type ClientLogo = { name: string; ru?: string; en?: string; file: string }
+
+export const clientLogos: ClientLogo[] = [
   { name: 'Kärcher', file: 'clients/karcher.svg' },
-  { name: 'Метінвест', file: 'clients/metinvest.svg' },
-  { name: 'Хміль України', file: 'clients/hop.svg' },
+  { name: 'Метінвест', ru: 'Метинвест', en: 'Metinvest', file: 'clients/metinvest.svg' },
+  { name: 'Хміль України', ru: 'Хмель Украины', en: 'Hop of Ukraine', file: 'clients/hop.svg' },
   { name: 'Hub Sky Line', file: 'clients/hubskyline.png' },
   { name: 'Hawk FPV', file: 'clients/hawk.png' },
   { name: 'Grinpoint', file: 'clients/grinpoint.png' },
-  { name: 'Укртелеком', file: 'clients/ukrtelecom.svg' },
+  { name: 'Укртелеком', ru: 'Укртелеком', en: 'Ukrtelecom', file: 'clients/ukrtelecom.svg' },
   { name: 'Varus', file: 'clients/varus.svg' },
   { name: 'Elmotech', file: 'clients/elmotech.svg' },
   { name: 'Dr.Tolstikova', file: 'clients/drtolstikova.svg' },
-  { name: 'Смарт Телеком Сервіс', file: 'clients/smart-telecom.jpg' },
-  { name: 'Бітрейд Вест', file: 'clients/bitrade-west.svg' },
+  { name: 'Смарт Телеком Сервіс', ru: 'Смарт Телеком Сервис', en: 'Smart Telecom Service', file: 'clients/smart-telecom.jpg' },
+  { name: 'Бітрейд Вест', ru: 'Битрейд Вест', en: 'Bitrade West', file: 'clients/bitrade-west.svg' },
 ]
 
 export const links = {

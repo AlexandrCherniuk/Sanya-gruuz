@@ -243,7 +243,7 @@ export const en: LangContent = {
       name: 'Low-loader',
       use: 'Construction and farm machinery, oversized cargo',
       specs: [
-        { label: 'Payload', value: 'up to 60–80 t' },
+        { label: 'Payload', value: 'up to 400 t' },
         { label: 'Platform', value: 'low-bed, extendable' },
         { label: 'Permits', value: 'arranged for the route' },
       ],
@@ -579,16 +579,16 @@ export const en: LangContent = {
       meta: {
         title: 'Oversized Cargo Transport by Low-Loader from $2.20/km',
         description:
-          'Oversized and heavy cargo up to 80 t: construction and farm machinery, equipment, modular buildings. Low-loaders, platforms, permits and route planning.',
+          'Oversized and heavy cargo up to 400 t: construction and farm machinery, equipment, modular buildings. Low-loaders, platforms, permits and route planning.',
       },
-      card: { icon: 'oversized', title: 'Oversized cargo', text: 'Machinery, equipment up to 80 t', price: 'from $2.20/km' },
+      card: { icon: 'oversized', title: 'Oversized cargo', text: 'Machinery, equipment up to 400 t', price: 'from $2.20/km' },
       h1: 'Oversized cargo transport',
-      lead: 'We use low-loaders and platforms for anything that does not fit in a standard body: machinery, equipment, structures. We get the permits and plan the route.',
-      bullets: ['Up to 60–80 t', 'Low-bed and extendable trailers', 'Permits and route for your load'],
+      lead: 'We use low-loaders and platforms for anything that does not fit in a standard body: machinery, equipment, structures, wind turbine blades and transformers. Within Ukraine and abroad. We get the permits and plan the route.',
+      bullets: ['Up to 400 t', 'Low-bed and extendable trailers', 'Permits and route for your load', 'Within Ukraine and abroad'],
       priceFrom: 'from $2.20/km',
       cargo: {
         title: 'What we carry',
-        items: ['Excavators, loaders, bulldozers', 'Tractors and combines', 'Road-building machinery', 'Industrial equipment and lines', 'Steel structures, tanks', 'Kiosks, cabins, modular buildings', 'Concrete products, slabs'],
+        items: ['Excavators, loaders, bulldozers', 'Tractors and combines', 'Road-building machinery', 'Industrial equipment and lines', 'Steel structures, tanks', 'Kiosks, cabins, modular buildings', 'Concrete products, slabs', 'Wind turbine blades', 'Transformers and power equipment'],
       },
       sections: [
         {
@@ -1422,7 +1422,7 @@ export const en: LangContent = {
           text: 'Slovenia is a convenient point for trips to Austria, Italy, Croatia and the Balkans. We will price the route for your address.',
         },
       ],
-      vehicles: ['bus', 'fura'],
+      vehicles: ['bus', 't5', 't10', 'fura', 'coupler', 'reefer', 'carrier', 'lowbed'],
       faq: [
         {
           q: 'How much does transport to Slovenia cost?',
