@@ -1,6 +1,6 @@
 // Slovenska različica. Ista struktura in dejstva kot ua.ts, napisano za slovenskega bralca:
 // podjetja in posamezniki, ki pošiljajo blago iz Slovenije v Ukrajino in nazaj, po Evropi
-// ali potrebujejo prevoz znotraj Ukrajine. Cene v EUR (tečaj NBU 08.12.2026).
+// ali potrebujejo prevoz znotraj Ukrajine. Cene v EUR (tečaj NBU 08.12.2026, zaokroženo navzgor).
 // Postavke so okvirne (s trga), Oleksandr jih bo popravil.
 import type { LangContent } from './types'
 
@@ -177,7 +177,7 @@ export const sl: LangContent = {
         { label: 'Tovorni prostor, D×Š×V', value: 'do 4,8×2,2×2,2 m' },
         { label: 'Palete', value: 'do 8–10' },
       ],
-      price: 'od 1,25 €/km',
+      price: 'od 1,3 €/km',
     },
     {
       id: 't5',
@@ -189,7 +189,7 @@ export const sl: LangContent = {
         { label: 'Tovorni prostor, D×Š×V', value: 'do 7,2×2,45×2,5 m' },
         { label: 'Palete', value: 'do 15–18' },
       ],
-      price: 'od 1,65 €/km',
+      price: 'od 1,7 €/km',
     },
     {
       id: 't10',
@@ -201,7 +201,7 @@ export const sl: LangContent = {
         { label: 'Tovorni prostor, D×Š×V', value: 'do 9×2,45×2,7 m' },
         { label: 'Palete', value: 'do 22' },
       ],
-      price: 'od 2,05 €/km',
+      price: 'od 2,1 €/km',
     },
     {
       id: 'fura',
@@ -213,7 +213,7 @@ export const sl: LangContent = {
         { label: 'Tovorni prostor, D×Š×V', value: '13,6×2,45×2,7 m' },
         { label: 'Palete', value: 'do 33–34' },
       ],
-      price: 'od 1,45 €/km',
+      price: 'od 1,5 €/km',
     },
     {
       id: 'coupler',
@@ -225,7 +225,7 @@ export const sl: LangContent = {
         { label: 'Tovorni prostor', value: '2 × 7,7 m' },
         { label: 'Palete', value: 'do 36–38' },
       ],
-      price: 'od 1,65 €/km',
+      price: 'od 1,7 €/km',
     },
     {
       id: 'carrier',
@@ -236,7 +236,7 @@ export const sl: LangContent = {
         { label: 'Možnosti', value: 'avtovleka, odprt, zaprt' },
         { label: 'Tudi', value: 'motorji, poškodovana vozila' },
       ],
-      price: 'od 0,80 €/km',
+      price: 'od 0,9 €/km',
     },
     {
       id: 'lowbed',
@@ -247,7 +247,7 @@ export const sl: LangContent = {
         { label: 'Ploščad', value: 'nizkopodna, teleskopska' },
         { label: 'Dovoljenja', value: 'uredimo za relacijo' },
       ],
-      price: 'od 2,05 €/km',
+      price: 'od 2,1 €/km',
     },
     {
       id: 'manipulator',
@@ -258,7 +258,7 @@ export const sl: LangContent = {
         { label: 'Dvigalo', value: 'od 3 do 7 t' },
         { label: 'Prevoz', value: 'do 10 t' },
       ],
-      price: 'od 2,05 €/km',
+      price: 'od 2,1 €/km',
     },
     {
       id: 'reefer',
@@ -269,7 +269,7 @@ export const sl: LangContent = {
         { label: 'Temperatura', value: 'od −20 do +20 °C' },
         { label: 'Palete', value: 'do 33' },
       ],
-      price: 'od 1,65 €/km',
+      price: 'od 1,7 €/km',
     },
     {
       id: 'tipper',
@@ -280,7 +280,7 @@ export const sl: LangContent = {
         { label: 'Nosilnost', value: 'do 25–40 t' },
         { label: 'Razkladanje', value: 's prekucnikom' },
       ],
-      price: 'od 2,05 €/km',
+      price: 'od 2,1 €/km',
     },
     {
       id: 'tanker',
@@ -290,7 +290,7 @@ export const sl: LangContent = {
         { label: 'Prostornina', value: '20–40 m³' },
         { label: 'Vrste', value: 'živilska, kemična, za gorivo' },
       ],
-      price: 'od 2,05 €/km',
+      price: 'od 2,1 €/km',
     },
     {
       id: 'crane',
@@ -310,7 +310,7 @@ export const sl: LangContent = {
       meta: {
         title: 'Prevoz tovora po Ukrajini',
         description:
-          'Prevoz tovora med mesti v Ukrajini: kombi do 2 t, tovornjaki 5–10 t, tovornjak 22 t, izredni prevozi. Postavke od 1,25 €/km, samostojno vozilo ali zbirni prevoz.',
+          'Prevoz tovora med mesti v Ukrajini: kombi do 2 t, tovornjaki 5–10 t, tovornjak 22 t, izredni prevozi. Postavke od 1,3 €/km, samostojno vozilo ali zbirni prevoz.',
       },
       h1: 'Prevoz tovora po Ukrajini',
       lead: 'Vozimo med katerimi koli mesti in vasmi v Ukrajini: od nekaj škatel v zbirnem prevozu do polnega tovornjaka ali izrednega tovora na nizkopodniku.',
@@ -335,7 +335,7 @@ export const sl: LangContent = {
       faq: [
         {
           q: 'Koliko stane prevoz po Ukrajini?',
-          a: 'Samostojni kombi do 2 t od 1,25 €/km, tovornjak 5 t od 50, 10 t od 60, tovornjak 22 t od 1,45 €/km. Točna cena je odvisna od tovora in relacije.',
+          a: 'Samostojni kombi do 2 t od 1,3 €/km, tovornjak 5 t od 50, 10 t od 60, tovornjak 22 t od 1,5 €/km. Točna cena je odvisna od tovora in relacije.',
         },
         {
           q: 'Kako hitro lahko pride vozilo?',
@@ -399,15 +399,15 @@ export const sl: LangContent = {
       slug: 'bus',
       group: 'ukraine',
       meta: {
-        title: 'Prevoz s kombijem do 2 t po Ukrajini od 1,25 €/km',
+        title: 'Prevoz s kombijem do 2 t po Ukrajini od 1,3 €/km',
         description:
           'Dostavni kombi do 2 t in 20 m³ za selitve, pohištvo in manjše pošiljke. Samostojno vozilo ali zbirni prevoz, potovanje s tovorom, delavci za prenos.',
       },
-      card: { icon: 'bus', title: 'Kombi do 2 t', text: 'Selitve, pohištvo, aparati, manjše pošiljke', price: 'od 1,25 €/km' },
+      card: { icon: 'bus', title: 'Kombi do 2 t', text: 'Selitve, pohištvo, aparati, manjše pošiljke', price: 'od 1,3 €/km' },
       h1: 'Prevoz s kombijem do 2 toni',
       lead: 'Dostavni kombi tipa Sprinter, Crafter ali Master: prostoren, hiter in ugoden za manjše tovore po Ukrajini.',
       bullets: ['Do 2 t in do 20 m³', 'S tovorom lahko potujete tudi vi', 'Delavci za prenos po potrebi'],
-      priceFrom: 'od 1,25 €/km',
+      priceFrom: 'od 1,3 €/km',
       intro: {
         title: 'Kombi za manjše tovore',
         paragraphs: [
@@ -432,10 +432,10 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene kombija',
         rows: [
-          { label: 'Samostojni kombi do 2 t', value: 'od 1,25 €/km' },
-          { label: 'Stvari in pohištvo (selitev)', value: 'od 1,25 €/km' },
-          { label: 'Zbirni prevoz', value: 'od 0,30 €/km' },
-          { label: 'Delavec za prenos', value: 'od 5 €/uro', note: 'najmanj 2 uri' },
+          { label: 'Samostojni kombi do 2 t', value: 'od 1,3 €/km' },
+          { label: 'Stvari in pohištvo (selitev)', value: 'od 1,3 €/km' },
+          { label: 'Zbirni prevoz', value: 'od 0,4 €/km' },
+          { label: 'Delavec za prenos', value: 'od 6 €/uro', note: 'najmanj 2 uri' },
         ],
         note: 'Postavke so okvirne. Točno ceno vam logist pove po povpraševanju.',
       },
@@ -459,15 +459,15 @@ export const sl: LangContent = {
       slug: 'trucks',
       group: 'ukraine',
       meta: {
-        title: 'Prevoz s tovornjakom 5 in 10 t po Ukrajini od 1,65 €/km',
+        title: 'Prevoz s tovornjakom 5 in 10 t po Ukrajini od 1,7 €/km',
         description:
-          'Tovornjaki 5 t in 10 t za komercialni tovor, palete, opremo in gradbeni material. Ponjava, izotermična nadgradnja, dvižna ploščad. Postavke od 1,65 €/km.',
+          'Tovornjaki 5 t in 10 t za komercialni tovor, palete, opremo in gradbeni material. Ponjava, izotermična nadgradnja, dvižna ploščad. Postavke od 1,7 €/km.',
       },
-      card: { icon: 'truck', title: 'Tovornjaki 5–10 t', text: 'Komercialni tovor, palete, oprema', price: 'od 1,65 €/km' },
+      card: { icon: 'truck', title: 'Tovornjaki 5–10 t', text: 'Komercialni tovor, palete, oprema', price: 'od 1,7 €/km' },
       h1: 'Prevoz s tovornjakom 5 in 10 ton',
       lead: 'Srednje veliki tovornjaki za podjetja: pošiljke blaga, palete, oprema, gradbeni material. Izberemo nadgradnjo glede na tovor in način nakladanja.',
       bullets: ['Do 10 t in do 50 m³', 'Ponjava, izoterma, dvižna ploščad', 'Nakladanje od zgoraj, s strani, zadaj'],
-      priceFrom: 'od 1,65 €/km',
+      priceFrom: 'od 1,7 €/km',
       intro: {
         title: 'Tovornjaki za podjetja',
         paragraphs: [
@@ -492,8 +492,8 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene tovornjakov',
         rows: [
-          { label: 'Tovornjak do 5 t', value: 'od 1,65 €/km' },
-          { label: 'Tovornjak do 10 t', value: 'od 2,05 €/km' },
+          { label: 'Tovornjak do 5 t', value: 'od 1,7 €/km' },
+          { label: 'Tovornjak do 10 t', value: 'od 2,1 €/km' },
           { label: 'Zbirni prevoz', value: 'po dogovoru' },
         ],
         note: 'Postavke so okvirne. Na ceno vplivajo teža, prostornina, vrsta nadgradnje in relacija.',
@@ -518,15 +518,15 @@ export const sl: LangContent = {
       slug: 'fura',
       group: 'ukraine',
       meta: {
-        title: 'Prevoz s tovornjakom 22 t po Ukrajini od 1,45 €/km',
+        title: 'Prevoz s tovornjakom 22 t po Ukrajini od 1,5 €/km',
         description:
-          'Tovornjak s polprikolico 22 t, 86–92 m³, 33 palet ter tandemi do 120 m³. Celotni tovori po Ukrajini in v Evropo. Postavke od 1,45 €/km.',
+          'Tovornjak s polprikolico 22 t, 86–92 m³, 33 palet ter tandemi do 120 m³. Celotni tovori po Ukrajini in v Evropo. Postavke od 1,5 €/km.',
       },
-      card: { icon: 'trailer', title: 'Tovornjak 22 t in tandem', text: 'Celotni tovori, do 34 palet', price: 'od 1,45 €/km' },
+      card: { icon: 'trailer', title: 'Tovornjak 22 t in tandem', text: 'Celotni tovori, do 34 palet', price: 'od 1,5 €/km' },
       h1: 'Prevoz s tovornjakom 22 ton',
       lead: 'Polprikolice s ponjavo in tandemi za velike pošiljke: do 22 ton, do 34 palet ali do 120 m³ lahkega, voluminoznega tovora.',
       bullets: ['Do 22 t, 86–120 m³', 'Do 33–38 palet', 'Ponjava se odpre v celoti'],
-      priceFrom: 'od 1,45 €/km',
+      priceFrom: 'od 1,5 €/km',
       intro: {
         title: 'Celoten tovor z enim vozilom',
         paragraphs: [
@@ -551,8 +551,8 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene tovornjaka 22 t',
         rows: [
-          { label: 'Tovornjak 22 t (ponjava)', value: 'od 1,45 €/km' },
-          { label: 'Tandem do 120 m³', value: 'od 1,65 €/km' },
+          { label: 'Tovornjak 22 t (ponjava)', value: 'od 1,5 €/km' },
+          { label: 'Tandem do 120 m³', value: 'od 1,7 €/km' },
           { label: 'Tovornjak po Evropi', value: 'od 1,5 €/km' },
         ],
         note: 'Postavke so okvirne. Cena je odvisna od relacije, sezone in povratnega tovora.',
@@ -577,15 +577,15 @@ export const sl: LangContent = {
       slug: 'negabaryt',
       group: 'ukraine',
       meta: {
-        title: 'Izredni prevozi z nizkopodnikom od 2,05 €/km',
+        title: 'Izredni prevozi z nizkopodnikom od 2,1 €/km',
         description:
           'Izredni in težki tovori do 400 t: gradbeni in kmetijski stroji, oprema, montažne hiše. Nizkopodniki, ploščadi, dovoljenja in načrt poti.',
       },
-      card: { icon: 'oversized', title: 'Izredni prevozi', text: 'Stroji in oprema do 400 t', price: 'od 2,05 €/km' },
+      card: { icon: 'oversized', title: 'Izredni prevozi', text: 'Stroji in oprema do 400 t', price: 'od 2,1 €/km' },
       h1: 'Izredni prevozi',
       lead: 'Z nizkopodniki in ploščadmi prevažamo, kar ne gre v običajno vozilo: stroje, opremo, konstrukcije, lopatice vetrnih turbin in transformatorje. Po Ukrajini in v tujino. Uredimo dovoljenja in načrtujemo pot.',
       bullets: ['Do 400 t', 'Nizkopodni in teleskopski priklopniki', 'Dovoljenja in pot za vaš tovor', 'Po Ukrajini in v tujino'],
-      priceFrom: 'od 2,05 €/km',
+      priceFrom: 'od 2,1 €/km',
       cargo: {
         title: 'Kaj prevažamo',
         items: ['Bagri, nakladalniki, buldožerji', 'Traktorji in kombajni', 'Cestna mehanizacija', 'Industrijska oprema in linije', 'Jeklene konstrukcije, rezervoarji', 'Kioski, zabojniki, montažne hiše', 'Betonski izdelki, plošče', 'Lopatice vetrnih turbin', 'Transformatorji in energetska oprema'],
@@ -605,7 +605,7 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene izrednih prevozov',
         rows: [
-          { label: 'Nizkopodnik po Ukrajini', value: 'od 2,05 €/km' },
+          { label: 'Nizkopodnik po Ukrajini', value: 'od 2,1 €/km' },
           { label: 'Dovoljenja in spremstvo', value: 'obračunamo posebej' },
         ],
         note: 'Ceno izračunamo posebej za vsak prevoz: odvisna je od mer, teže in poti.',
@@ -634,11 +634,11 @@ export const sl: LangContent = {
         description:
           'Prevoz vozil z avtotransporterjem in avtovleko po Ukrajini in iz Evrope: osebna vozila, motorji, električna vozila, poškodovana vozila. Odprti in zaprti transporterji.',
       },
-      card: { icon: 'car', title: 'Avtotransporter', text: 'Vozila po Ukrajini in iz Evrope', price: 'od 0,80 €/km' },
+      card: { icon: 'car', title: 'Avtotransporter', text: 'Vozila po Ukrajini in iz Evrope', price: 'od 0,9 €/km' },
       h1: 'Prevoz avtomobilov',
       lead: 'Prepeljemo eno vozilo z avtovleko ali več vozil z avtotransporterjem: po Ukrajini, iz Evrope v Ukrajino in nazaj.',
       bullets: ['Avtovleka za 1–2 vozili, transporter do 8', 'Odprti in zaprti transporterji', 'Poškodovana in nevozna vozila'],
-      priceFrom: 'od 0,80 €/km',
+      priceFrom: 'od 0,9 €/km',
       cargo: {
         title: 'Kaj prevažamo',
         items: ['Osebna vozila', 'SUV-ji in enoprostorci', 'Električna vozila', 'Motorna kolesa in štirikolesniki', 'Poškodovana vozila', 'Nova vozila iz salona'],
@@ -656,7 +656,7 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene prevoza vozil',
         rows: [
-          { label: 'Po Ukrajini', value: 'od 0,80 €/km' },
+          { label: 'Po Ukrajini', value: 'od 0,9 €/km' },
           { label: 'Iz Litve v Ukrajino', value: 'od 850 €' },
         ],
         note: 'Cena je odvisna od modela, teže, relacije in števila vozil.',
@@ -681,11 +681,11 @@ export const sl: LangContent = {
         description:
           'Tovornjak s kesonom 6–8 m in dvigalom do 7 t: nakladanje in prevoz blokov, kioskov, opreme in gradbenega materiala brez ločenega avtodvigala.',
       },
-      card: { icon: 'manipulator', title: 'Tovornjak z dvigalom', text: 'Sam naloži in pripelje', price: 'od 2,05 €/km' },
+      card: { icon: 'manipulator', title: 'Tovornjak z dvigalom', text: 'Sam naloži in pripelje', price: 'od 2,1 €/km' },
       h1: 'Tovornjak z dvigalom',
       lead: 'Tovornjak z nakladalnim dvigalom sam naloži, pripelje in razloži tovor tam, kjer ni viličarja ali avtodvigala.',
       bullets: ['Keson 6–8 m', 'Dvigalo od 3 do 7 t', 'Kijev, regija in vsa Ukrajina'],
-      priceFrom: 'od 2,05 €/km',
+      priceFrom: 'od 2,1 €/km',
       cargo: {
         title: 'Kaj prevažamo',
         items: ['Gradbeni material na paletah', 'Betonske cevi, bloki, plošče', 'Kioski, gradbeni zabojniki', 'Agregati, oprema', 'Zabojniki', 'Sefi in težki predmeti'],
@@ -699,7 +699,7 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene',
         rows: [
-          { label: 'Tovornjak z dvigalom (prevoz)', value: 'od 2,05 €/km' },
+          { label: 'Tovornjak z dvigalom (prevoz)', value: 'od 2,1 €/km' },
           { label: 'Delo v mestu', value: 'na uro, po dogovoru' },
         ],
         note: 'Cena je odvisna od nosilnosti dvigala, trajanja dela in razdalje.',
@@ -748,13 +748,13 @@ export const sl: LangContent = {
       meta: {
         title: 'Selitve stanovanj in pisarn po Ukrajini in v Evropo',
         description:
-          'Celovite selitve: kombi 15–20 m³, delavci od 5 €/uro, pakiranje, selitve med mesti in v tujino. Samostojno vozilo od 1,25 €/km.',
+          'Celovite selitve: kombi 15–20 m³, delavci od 6 €/uro, pakiranje, selitve med mesti in v tujino. Samostojno vozilo od 1,3 €/km.',
       },
-      card: { icon: 'moving', title: 'Selitve', text: 'Stanovanje, pisarna, med mesti in v tujino', price: 'od 1,25 €/km' },
+      card: { icon: 'moving', title: 'Selitve', text: 'Stanovanje, pisarna, med mesti in v tujino', price: 'od 1,3 €/km' },
       h1: 'Selitve stanovanj in pisarn',
       lead: 'Prepeljemo stvari, pohištvo in aparate v drugo mesto ali državo. Naročite lahko vozilo z delavci, pakiranje in razstavljanje pohištva.',
-      bullets: ['Samostojno vozilo od 1,25 €/km', 'Delavci od 5 €/uro', 'Po Ukrajini in v Evropo'],
-      priceFrom: 'od 1,25 €/km',
+      bullets: ['Samostojno vozilo od 1,3 €/km', 'Delavci od 6 €/uro', 'Po Ukrajini in v Evropo'],
+      priceFrom: 'od 1,3 €/km',
       intro: {
         title: 'Selitev brez skrbi',
         paragraphs: [
@@ -779,9 +779,9 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene selitev',
         rows: [
-          { label: 'Samostojno vozilo 15–20 m³', value: 'od 1,25 €/km' },
-          { label: 'Zbirni prevoz', value: 'od 0,30 €/km' },
-          { label: 'Delavec za prenos', value: 'od 5 €/uro', note: 'najmanj 2 uri' },
+          { label: 'Samostojno vozilo 15–20 m³', value: 'od 1,3 €/km' },
+          { label: 'Zbirni prevoz', value: 'od 0,4 €/km' },
+          { label: 'Delavec za prenos', value: 'od 6 €/uro', note: 'najmanj 2 uri' },
           { label: 'Selitev v Evropo', value: 'od 0,3 €/km' },
         ],
         note: 'Postavke so okvirne. Točno ceno povemo, ko poznamo količino stvari.',
@@ -808,13 +808,13 @@ export const sl: LangContent = {
       meta: {
         title: 'Zbirni prevoz tovora po Ukrajini in v Evropo',
         description:
-          'Zbirni prevoz za manjše pošiljke: plačate le prostor v vozilu. Po Ukrajini od 0,30 €/km, v Evropo od 0,4 €/km na paleto.',
+          'Zbirni prevoz za manjše pošiljke: plačate le prostor v vozilu. Po Ukrajini od 0,4 €/km, v Evropo od 0,4 €/km na paleto.',
       },
-      card: { icon: 'groupage', title: 'Zbirni prevoz', text: 'Plačate le svoj prostor', price: 'od 0,30 €/km' },
+      card: { icon: 'groupage', title: 'Zbirni prevoz', text: 'Plačate le svoj prostor', price: 'od 0,4 €/km' },
       h1: 'Zbirni prevoz tovora',
       lead: 'Manjša pošiljka ne potrebuje svojega vozila. Vaš tovor dodamo prevozu v pravi smeri, plačate pa le zasedeni prostor.',
       bullets: ['Brez minimalne teže', 'Po Ukrajini in v Evropo', 'Ceneje od samostojnega vozila'],
-      priceFrom: 'od 0,30 €/km',
+      priceFrom: 'od 0,4 €/km',
       sections: [
         {
           title: 'Za koga je primeren',
@@ -828,7 +828,7 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene zbirnega prevoza',
         rows: [
-          { label: 'Zbirni prevoz po Ukrajini', value: 'od 0,30 €/km' },
+          { label: 'Zbirni prevoz po Ukrajini', value: 'od 0,4 €/km' },
           { label: 'Paleta do 300 kg v Evropo', value: 'od 0,4 €/km' },
         ],
         note: 'Postavke so okvirne, odvisne od relacije in količine.',
@@ -849,11 +849,11 @@ export const sl: LangContent = {
         description:
           'Prevoz blaga na paletah: kombi do 8–10 palet, tovornjaki do 22, polprikolica do 34. Ponjava, izoterma, dvižna ploščad, nakladanje s strani.',
       },
-      card: { icon: 'pallet', title: 'Palete', text: 'Od 1 do 34 palet v enem prevozu', price: 'od 1,25 €/km' },
+      card: { icon: 'pallet', title: 'Palete', text: 'Od 1 do 34 palet v enem prevozu', price: 'od 1,3 €/km' },
       h1: 'Prevoz blaga na paletah',
       lead: 'Od ene palete v zbirnem prevozu do polnega tovornjaka s 34 paletami. Vozilo izberemo glede na število palet, težo in način nakladanja.',
       bullets: ['1–34 palet', 'Dvižna ploščad in odprta ponjava', 'Izoterma za živila'],
-      priceFrom: 'od 1,25 €/km',
+      priceFrom: 'od 1,3 €/km',
       cargo: {
         title: 'Kaj prevažamo na paletah',
         items: ['Živila in pijače', 'Gradbeni material', 'Gospodinjski aparati', 'Blago za trgovske verige', 'Elektro material, kabli', 'Surovine in končni izdelki'],
@@ -879,13 +879,13 @@ export const sl: LangContent = {
       meta: {
         title: 'Prevoz tovora v Kijevu: mesto, regija in vsa Ukrajina',
         description:
-          'Prevoz tovora v Kijevu in Kijevski regiji: kombi od 7 €/uro, delavci, selitve. Iz Kijeva po Ukrajini od 1,25 €/km.',
+          'Prevoz tovora v Kijevu in Kijevski regiji: kombi od 8 €/uro, delavci, selitve. Iz Kijeva po Ukrajini od 1,3 €/km.',
       },
-      card: { icon: 'city', title: 'Prevoz po Kijevu', text: 'Mesto, regija in prevozi iz Kijeva', price: 'od 7 €/uro' },
+      card: { icon: 'city', title: 'Prevoz po Kijevu', text: 'Mesto, regija in prevozi iz Kijeva', price: 'od 8 €/uro' },
       h1: 'Prevoz tovora v Kijevu',
       lead: 'Tovor prepeljemo po Kijevu, v predmestja ali iz Kijeva v katero koli mesto v Ukrajini. Kombi, tovornjak, delavci: kar potrebuje vaša naloga.',
       bullets: ['V mestu na uro', 'Kijevska regija in vsa Ukrajina', 'Delavci in selitve'],
-      priceFrom: 'od 7 €/uro',
+      priceFrom: 'od 8 €/uro',
       intro: {
         title: 'Kombi z voznikom po Kijevu',
         paragraphs: [
@@ -911,11 +911,11 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene v Kijevu',
         rows: [
-          { label: 'Kombi v mestu', value: 'od 7 €/uro', note: 'najmanj 2 uri' },
-          { label: 'Tovornjak 3–5 t v mestu', value: 'od 12 €/uro', note: 'najmanj 2 uri' },
-          { label: 'Zunaj mesta', value: 'od 0,35 €/km' },
-          { label: 'Delavec za prenos', value: 'od 5 €/uro' },
-          { label: 'Iz Kijeva po Ukrajini', value: 'od 1,25 €/km' },
+          { label: 'Kombi v mestu', value: 'od 8 €/uro', note: 'najmanj 2 uri' },
+          { label: 'Tovornjak 3–5 t v mestu', value: 'od 13 €/uro', note: 'najmanj 2 uri' },
+          { label: 'Zunaj mesta', value: 'od 0,4 €/km' },
+          { label: 'Delavec za prenos', value: 'od 6 €/uro' },
+          { label: 'Iz Kijeva po Ukrajini', value: 'od 1,3 €/km' },
         ],
         note: 'Postavke so okvirne. Točno ceno vam logist pove po povpraševanju.',
       },
@@ -941,13 +941,13 @@ export const sl: LangContent = {
       meta: {
         title: 'Hladilni prevozi po Ukrajini in v Evropo',
         description:
-          'Prevoz živil in temperaturno občutljivega tovora s hladilnimi vozili od 1,5 do 22 t. Od −20 do +20 °C. Po Ukrajini od 1,65 €/km.',
+          'Prevoz živil in temperaturno občutljivega tovora s hladilnimi vozili od 1,5 do 22 t. Od −20 do +20 °C. Po Ukrajini od 1,7 €/km.',
       },
-      card: { icon: 'reefer', title: 'Hladilno vozilo', text: 'Živila in temperaturni tovor', price: 'od 1,65 €/km' },
+      card: { icon: 'reefer', title: 'Hladilno vozilo', text: 'Živila in temperaturni tovor', price: 'od 1,7 €/km' },
       h1: 'Hladilni prevozi',
       lead: 'Prepeljemo živila, zdravila, cvetje in drug tovor, ki potrebuje stalno temperaturo: po Ukrajini in v evropske države.',
       bullets: ['Od 1,5 do 22 t', 'Od −20 do +20 °C', 'Ohlajeno pred nakladanjem'],
-      priceFrom: 'od 1,65 €/km',
+      priceFrom: 'od 1,7 €/km',
       cargo: {
         title: 'Kaj prevažamo',
         items: ['Meso in ribe', 'Mlečni izdelki', 'Sadje in zelenjava', 'Zamrznjena živila', 'Slaščice', 'Zdravila', 'Cvetje in rastline', 'Pijače'],
@@ -969,8 +969,8 @@ export const sl: LangContent = {
       prices: {
         title: 'Cene hladilnih vozil',
         rows: [
-          { label: 'Hladilno vozilo do 5 t', value: 'od 2,05 €/km' },
-          { label: 'Hladilno vozilo 22 t', value: 'od 1,65 €/km' },
+          { label: 'Hladilno vozilo do 5 t', value: 'od 2,1 €/km' },
+          { label: 'Hladilno vozilo 22 t', value: 'od 1,7 €/km' },
         ],
         note: 'Postavke so okvirne, odvisne od temperature in relacije.',
       },
@@ -992,13 +992,13 @@ export const sl: LangContent = {
       meta: {
         title: 'Prevoz sipkega tovora s prekucniki in vozili za žito',
         description:
-          'Pesek, gramoz, zemlja, žito, gnojila: prekucniki in vozila za žito 20–60 m³ po Ukrajini. Postavke od 2,05 €/km, polna naložitev.',
+          'Pesek, gramoz, zemlja, žito, gnojila: prekucniki in vozila za žito 20–60 m³ po Ukrajini. Postavke od 2,1 €/km, polna naložitev.',
       },
-      card: { icon: 'bulk', title: 'Sipki tovor', text: 'Prekucniki in vozila za žito 20–60 m³', price: 'od 2,05 €/km' },
+      card: { icon: 'bulk', title: 'Sipki tovor', text: 'Prekucniki in vozila za žito 20–60 m³', price: 'od 2,1 €/km' },
       h1: 'Prevoz sipkega tovora',
       lead: 'Prekucniki in vozila za žito za sipke gradbene materiale, žito in gnojila. Polna naložitev, dostava na gradbišče, v silos ali skladišče.',
       bullets: ['Keson 20–60 m³', 'Prekucniki in vozila za žito', 'Po vsej Ukrajini'],
-      priceFrom: 'od 2,05 €/km',
+      priceFrom: 'od 2,1 €/km',
       cargo: {
         title: 'Kaj prevažamo',
         items: ['Pesek, gramoz, tampon, prod', 'Zemlja in črnica', 'Keramzit', 'Pšenica, koruza, ječmen', 'Sončnice, oljna ogrščica, soja', 'Mineralna gnojila', 'Cement, sol', 'Šota, premog'],
@@ -1011,7 +1011,7 @@ export const sl: LangContent = {
       ],
       prices: {
         title: 'Cene',
-        rows: [{ label: 'Prekucnik / vozilo za žito', value: 'od 2,05 €/km' }],
+        rows: [{ label: 'Prekucnik / vozilo za žito', value: 'od 2,1 €/km' }],
         note: 'Cena je odvisna od količine, razdalje in števila prevozov.',
       },
       vehicles: ['tipper'],
@@ -1030,11 +1030,11 @@ export const sl: LangContent = {
         description:
           'Živilske in tehnične tekočine, olje, voda, gorivo: cisterne 20–40 m³ po Ukrajini in v Evropo. Cisterna glede na vrsto tovora.',
       },
-      card: { icon: 'liquid', title: 'Tekoči tovor', text: 'Cisterne 20–40 m³', price: 'od 2,05 €/km' },
+      card: { icon: 'liquid', title: 'Tekoči tovor', text: 'Cisterne 20–40 m³', price: 'od 2,1 €/km' },
       h1: 'Prevoz tekočega tovora',
       lead: 'Cisterno izberemo glede na vrsto tekočine, njene lastnosti in količino: živilsko, kemično ali za gorivo. Polna naložitev po Ukrajini in v EU.',
       bullets: ['Cisterne 20–40 m³', 'Živilske, kemične, za gorivo', 'Po Ukrajini in v Evropo'],
-      priceFrom: 'od 2,05 €/km',
+      priceFrom: 'od 2,1 €/km',
       cargo: {
         title: 'Kaj prevažamo',
         items: ['Rastlinsko olje', 'Mleko in mlečne surovine', 'Melasa', 'Pitna in tehnološka voda', 'Tehnične tekočine', 'Tekoča gnojila', 'Gorivo in naftni derivati', 'Bitumen'],
@@ -1047,7 +1047,7 @@ export const sl: LangContent = {
       ],
       prices: {
         title: 'Cene',
-        rows: [{ label: 'Cisterna', value: 'od 2,05 €/km' }],
+        rows: [{ label: 'Cisterna', value: 'od 2,1 €/km' }],
         note: 'Cena je odvisna od vrste cisterne, količine in relacije.',
       },
       vehicles: ['tanker'],
@@ -1436,30 +1436,30 @@ export const sl: LangContent = {
     meta: {
       title: 'Cenik prevoza tovora: postavke na km v Ukrajini in Evropi',
       description:
-        'Okvirne postavke za prevoz po Ukrajini: kombi od 1,25 €/km, 5 t od 50, 10 t od 60, tovornjak od 70. Cene za Evropo, delavce in selitve.',
+        'Okvirne postavke za prevoz po Ukrajini: kombi od 1,3 €/km, 5 t od 50, 10 t od 60, tovornjak od 70. Cene za Evropo, delavce in selitve.',
     },
     h1: 'Cenik prevoza tovora',
     lead: 'Okvirne postavke za načrtovanje proračuna. Točno ceno vam logist pove po povpraševanju in jo zapiše v naročilo za prevoz.',
     ukraineTitle: 'Po Ukrajini, samostojno vozilo',
     ukraineRows: [
-      { label: 'Kombi do 2 t, do 20 m³', value: 'od 1,25 €/km' },
-      { label: 'Tovornjak do 5 t', value: 'od 1,65 €/km' },
-      { label: 'Tovornjak do 10 t', value: 'od 2,05 €/km' },
-      { label: 'Tovornjak do 22 t', value: 'od 1,45 €/km' },
-      { label: 'Tandem do 120 m³', value: 'od 1,65 €/km' },
-      { label: 'Hladilno vozilo 22 t', value: 'od 1,65 €/km' },
-      { label: 'Prekucnik / vozilo za žito', value: 'od 2,05 €/km' },
-      { label: 'Cisterna', value: 'od 2,05 €/km' },
-      { label: 'Avtotransporter', value: 'od 0,80 €/km' },
-      { label: 'Tovornjak z dvigalom', value: 'od 2,05 €/km' },
-      { label: 'Nizkopodnik (izredni prevoz)', value: 'od 2,05 €/km' },
+      { label: 'Kombi do 2 t, do 20 m³', value: 'od 1,3 €/km' },
+      { label: 'Tovornjak do 5 t', value: 'od 1,7 €/km' },
+      { label: 'Tovornjak do 10 t', value: 'od 2,1 €/km' },
+      { label: 'Tovornjak do 22 t', value: 'od 1,5 €/km' },
+      { label: 'Tandem do 120 m³', value: 'od 1,7 €/km' },
+      { label: 'Hladilno vozilo 22 t', value: 'od 1,7 €/km' },
+      { label: 'Prekucnik / vozilo za žito', value: 'od 2,1 €/km' },
+      { label: 'Cisterna', value: 'od 2,1 €/km' },
+      { label: 'Avtotransporter', value: 'od 0,9 €/km' },
+      { label: 'Tovornjak z dvigalom', value: 'od 2,1 €/km' },
+      { label: 'Nizkopodnik (izredni prevoz)', value: 'od 2,1 €/km' },
       { label: 'Avtodvigalo', value: 'po dogovoru' },
     ],
     extraTitle: 'Selitve in dodatne storitve',
     extraRows: [
-      { label: 'Selitev, samostojno vozilo 15–20 m³', value: 'od 1,25 €/km' },
-      { label: 'Zbirni prevoz po Ukrajini', value: 'od 0,30 €/km' },
-      { label: 'Delavec za prenos', value: 'od 5 €/uro', note: 'najmanj 2 uri' },
+      { label: 'Selitev, samostojno vozilo 15–20 m³', value: 'od 1,3 €/km' },
+      { label: 'Zbirni prevoz po Ukrajini', value: 'od 0,4 €/km' },
+      { label: 'Delavec za prenos', value: 'od 6 €/uro', note: 'najmanj 2 uri' },
     ],
     europeTitle: 'Evropa',
     europeRows: [
