@@ -1,6 +1,6 @@
 // Блоки страниц. Рендерятся в статический HTML при сборке; в браузере оживает только форма.
 import type { ReactNode } from 'react'
-import { asset, clientLogos, contacts, languages, links, url, type Lang } from '../site/config'
+import { asset, clientLogos, fx, contacts, languages, links, url, type Lang } from '../site/config'
 import type { Card, Faq, LangContent, PriceRow, Section, ServicePage, Vehicle } from '../content/types'
 import { QuoteForm } from '../QuoteForm'
 import { ChevronDown, ChevronRight, LayoutGrid, MessageCircle, Tag, Truck } from 'lucide-react'
@@ -733,7 +733,8 @@ export function Routes({ c, lang, busRate = 20, furaRate = 45, tinted }: { c: La
     return s ? url(lang, servicePath(s)) : undefined
   }
   const h = c.ui.routesHead
-  const round = (n: number) => Math.round(n / 100) * 100
+  // Суммы в валюте языка: гривны округляем до 100, остальные валюты до 10.
+  const round = (uah: number) => (fx[lang] === 1 ? Math.round(uah / 100) * 100 : Math.round(uah / fx[lang] / 10) * 10)
   const locale = languages.find((l) => l.code === lang)?.locale ?? 'uk-UA'
   const fmt = (n: number) => n.toLocaleString(locale).replace(/[\s\u202f]/g, '\u00a0')
   const u = c.ui.units
