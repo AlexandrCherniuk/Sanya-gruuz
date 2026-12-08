@@ -64,7 +64,7 @@ function Home({ ctx }: { ctx: Ctx }) {
       />
       <Steps c={c} />
       <Why c={c} tinted />
-      <Clients c={c} />
+      <Clients c={c} lang={ctx.lang} />
       <FaqBlock c={c} faq={c.home.faq} />
       <FinalCta c={c} quoteHref={ctx.quoteHref} />
     </>
@@ -100,7 +100,7 @@ function Hub({ ctx, route }: { ctx: Ctx; route: Extract<Route, { kind: 'hub' }> 
       {hub.slug === 'ukraine' ? <Routes c={c} lang={ctx.lang} /> : null}
       <Steps c={c} tinted />
       <Why c={c} />
-      <Clients c={c} tinted />
+      <Clients c={c} lang={ctx.lang} tinted />
       <FaqBlock c={c} faq={hub.faq} />
       <FinalCta c={c} quoteHref={ctx.quoteHref} />
     </>
