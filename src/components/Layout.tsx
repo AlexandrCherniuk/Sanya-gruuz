@@ -678,7 +678,9 @@ export function Why({ c, tinted }: { c: LangContent; tinted?: boolean }) {
   )
 }
 
-export function Clients({ c, tinted }: { c: LangContent; tinted?: boolean }) {
+export function Clients({ c, lang, tinted }: { c: LangContent; lang: Lang; tinted?: boolean }) {
+  // Название клиента на языке страницы: на en/pl/sl латиницей.
+  const clientName = (l: (typeof clientLogos)[number]) => (lang === 'ua' ? l.name : lang === 'ru' ? (l.ru ?? l.name) : (l.en ?? l.name))
   const b = c.blocks.clients
   return (
     <section className={`s${tinted ? ' s--tint' : ''}`} aria-labelledby="cl-h">
@@ -710,11 +712,11 @@ export function Clients({ c, tinted }: { c: LangContent; tinted?: boolean }) {
             </div>
             <ul>
               {clientLogos.map((l) => (
-                <li key={l.name}>
+                <li key={l.file}>
                   <span className="logo-tile">
-                    <img src={asset(l.file)} alt={l.name} loading="lazy" />
+                    <img src={asset(l.file)} alt={clientName(l)} loading="lazy" />
                   </span>
-                  <span className="logo-name">{l.name}</span>
+                  <span className="logo-name">{clientName(l)}</span>
                 </li>
               ))}
             </ul>
