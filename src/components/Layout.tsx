@@ -710,7 +710,7 @@ export function Clients({ c, lang, tinted }: { c: LangContent; lang: Lang; tinte
                 </button>
               </div>
             </div>
-            <ul>
+            <ul tabIndex={0} aria-label={b.logosTitle}>
               {clientLogos.map((l) => (
                 <li key={l.file}>
                   <span className="logo-tile">
