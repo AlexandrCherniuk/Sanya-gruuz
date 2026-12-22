@@ -28,6 +28,7 @@ for (const route of ssr.routes) {
 }
 await write('index.html', ssr.renderRoot())
 await write('404.html', ssr.render404(assets))
+await write('privacy/index.html', ssr.renderPrivacy(assets))
 await write('sitemap.xml', ssr.renderSitemap())
 await write('robots.txt', ssr.renderRobots())
 await fs.rm(path.join(root, 'dist-ssr'), { recursive: true, force: true })
