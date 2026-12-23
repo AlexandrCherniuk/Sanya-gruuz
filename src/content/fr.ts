@@ -595,7 +595,7 @@ export const fr: LangContent = {
           items: [
             'Vous envoyez dimensions, poids et photos de la charge',
             'Nous choisissons le porte-engins ou le plateau',
-            'Nous préparons l\'itinéraire selon les ponts, les lignes et les restrictions',
+            'Nous préparons l\'itinéraire selon les ponts, les lignes électriques et les restrictions',
             'Nous obtenons les autorisations de transport',
             'Au besoin, nous organisons l\'escorte et la grue pour le chargement',
           ],

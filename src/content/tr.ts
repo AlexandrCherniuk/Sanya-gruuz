@@ -595,7 +595,7 @@ export const tr: LangContent = {
           items: [
             'Yükün ölçülerini, ağırlığını ve fotoğraflarını gönderirsiniz',
             'Lowbed veya platform seçeriz',
-            'Güzergâhı köprülere, hatlara ve kısıtlamalara göre planlarız',
+            'Güzergâhı köprülere, enerji hatlarına ve kısıtlamalara göre planlarız',
             'Taşıma izinlerini alırız',
             'Gerekirse eskort ve yükleme için vinç ayarlarız',
           ],

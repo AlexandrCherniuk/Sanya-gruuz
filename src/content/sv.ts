@@ -127,7 +127,7 @@ export const sv: LangContent = {
     eyebrow: 'Väg · Flyg · Sjö',
     h1: 'Godstransport',
     h1Accent: 'inom Ukraina och utomlands',
-    lead: 'Vi hittar ett fordon för ditt gods och skickar det vart som helst inom 2 timmar. Vi kör i hela Ukraina och Europa, fraktar med båt och flyg från Asien och USA och ordnar förtullningen.',
+    lead: 'Vi hittar ett fordon för ditt gods och skickar fordonet till valfri lastplats inom 2 timmar. Vi kör i hela Ukraina och Europa, fraktar med båt och flyg från Asien och USA och ordnar förtullningen.',
     bullets: ['Skåpbil från 1,2 €/km, trailer från 1,5 €/km i Europa', 'Eget fordon eller samlastning i din riktning', 'Logistiker tillgänglig dygnet runt', 'Villkoren skrivna i uppdraget'],
     faq: [
       {

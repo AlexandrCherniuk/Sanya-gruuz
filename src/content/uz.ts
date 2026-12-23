@@ -127,7 +127,7 @@ export const uz: LangContent = {
     eyebrow: 'Avtotashish · Havo · Dengiz',
     h1: 'Yuk tashish',
     h1Accent: 'Ukraina boʻylab va chet elga',
-    lead: 'Yukingizga mashina tanlab, uni istalgan nuqtaga 2 soat ichida yetkazamiz. Butun Ukraina va Yevropa boʻylab tashiymiz, Osiyo va AQSHdan dengiz va havo orqali yetkazamiz, bojxona rasmiylashtiruvini oʻz zimmamizga olamiz.',
+    lead: 'Yukingizga mashina tanlab, uni istalgan yuklash joyiga 2 soat ichida yuboramiz. Butun Ukraina va Yevropa boʻylab tashiymiz, Osiyo va AQSHdan dengiz va havo orqali yetkazamiz, bojxona rasmiylashtiruvini oʻz zimmamizga olamiz.',
     bullets: ['Yevropada furgon 1,30 $/km dan, fura 1,65 $/km dan', 'Alohida mashina yoki yoʻl-yoʻlakay', 'Logistika menejeri 24/7 aloqada', 'Shartlar shartnomaga yoziladi'],
     faq: [
       {

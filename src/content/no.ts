@@ -127,7 +127,7 @@ export const no: LangContent = {
     eyebrow: 'Vei · Fly · Sjø',
     h1: 'Godstransport',
     h1Accent: 'i Ukraina og til utlandet',
-    lead: 'Vi finner et kjøretøy til godset ditt og sender det hvor som helst innen 2 timer. Vi kjører i hele Ukraina og Europa, frakter med skip og fly fra Asia og USA og ordner fortollingen.',
+    lead: 'Vi finner et kjøretøy til godset ditt og sender kjøretøyet til et hvilket som helst lastested innen 2 timer. Vi kjører i hele Ukraina og Europa, frakter med skip og fly fra Asia og USA og ordner fortollingen.',
     bullets: ['Varebil fra 1,2 €/km, semitrailer fra 1,5 €/km i Europa', 'Eget kjøretøy eller samlast i din retning', 'Logistiker tilgjengelig døgnet rundt', 'Vilkårene skrevet i oppdraget'],
     faq: [
       {
