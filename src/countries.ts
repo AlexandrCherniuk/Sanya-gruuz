@@ -29,3 +29,56 @@ export const DEFAULT_COUNTRY: Record<string, string> = {
 export function dialOf(iso: string) {
   return countries.find((c) => c.iso === iso)?.dial ?? '380'
 }
+
+/**
+ * Длина номера без кода страны и пример мобильного в местной записи. Данные из libphonenumber
+ * (Google, PhoneNumberMetadata.xml: обычные и мобильные номера) для стран языков сайта и популярных.
+ * Длина считается после отбрасывания внутреннего префикса (0, 06 в Венгрии, 8 в Казахстане),
+ * в Италии ведущий 0 городских входит в номер. Остальные страны проверяем мягко: 8–15 цифр с кодом.
+ */
+const RULES_RAW =
+  'UA9:050 123 45 67|PL7,9:512 345 678|SI8:031 234 567|DE5-15:01512 3456789|RO6,9:0712 034 567|' +
+  'CZ9:601 123 456|SK6,7,9:0912 123 456|HU8,9:06 20 123 4567|TR10:0501 234 56 78|IT6-12:312 345 6789|' +
+  'FR9:06 12 34 56 78|NL9,11:06 12345678|ES9:612 34 56 78|LT8:0 612 34567|LV8:21 234 567|EE7,8:5123 4567|' +
+  'SE7-9:070 123 45 67|NO8:40 61 23 45|FI5-10:041 2345678|GE9:555 12 34 56|AZ9:040 123 45 67|' +
+  'KZ10:8 771 000 9998|UZ9:91 234 56 78|MD8:0621 12 345|AT4-13:0664 123456|HR8,9:092 123 4567|' +
+  'GB9,10:07400 123456|US10:201 555 0123'
+
+export type PhoneRule = { lengths: number[]; example: string }
+
+export const PHONE_RULES: Record<string, PhoneRule> = Object.fromEntries(
+  RULES_RAW.split('|').map((s) => {
+    const [head, example] = s.split(':')
+    const lengths = head
+      .slice(2)
+      .split(',')
+      .flatMap((p) => {
+        const [a, b = a] = p.split('-').map(Number)
+        return Array.from({ length: b - a + 1 }, (_, i) => a + i)
+      })
+    return [head.slice(0, 2), { lengths, example }]
+  }),
+)
+
+/**
+ * Где длина бывает разной, мобильные (и обычные польские) всё равно строго одной длины.
+ * Шаблоны из того же libphonenumber: иначе номер без одной цифры прошёл бы как короткий городской.
+ */
+export const EXACT_LENGTH: Record<string, [RegExp, number]> = {
+  HU: [/^(?:[257]0|3[01])/, 9],
+  SK: [/^9/, 9],
+  SE: [/^7[023689]/, 9],
+  RO: [/^7/, 9],
+  PL: [/^(?!30|47)/, 9],
+}
+
+/** Пример в международной записи: +36 20 123 4567 (без внутреннего префикса, кроме Италии). */
+export function intlExample(iso: string) {
+  const rule = PHONE_RULES[iso]
+  if (!rule) return ''
+  let local = rule.example
+  if (iso === 'HU') local = local.replace(/^06 /, '')
+  else if (iso === 'KZ') local = local.replace(/^8 /, '')
+  else if (iso !== 'IT') local = local.replace(/^0 ?/, '')
+  return `+${dialOf(iso)} ${local}`
+}
