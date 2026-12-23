@@ -69,6 +69,15 @@ export function trackLead(done?: () => void) {
   }
 }
 
+/**
+ * Номер не прошёл проверку (или показали подсказку «похоже на украинский»). Сам номер не шлём:
+ * только что не так, страну номера и язык страницы. Уходит только после согласия на cookie.
+ */
+export function trackPhoneError(reason: 'short' | 'long' | 'format' | 'doubt', country: string, lang: string) {
+  if (typeof window === 'undefined' || !window.gtag) return
+  window.gtag('event', 'phone_error', { reason, phone_country: country, form_lang: lang })
+}
+
 const CLICK_KEYS = ['gclid', 'gbraid', 'wbraid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']
 const STORAGE_KEY = 'sg_attribution'
 

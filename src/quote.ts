@@ -1,4 +1,4 @@
-import { DEFAULT_COUNTRY, dialOf } from './countries'
+import { countries, DEFAULT_COUNTRY, dialOf, EXACT_LENGTH, PHONE_RULES } from './countries'
 
 export type QuoteDraft = {
   name: string
@@ -29,12 +29,15 @@ export function digitsOnly(value: string) {
 function stripTrunk(digits: string, iso: string) {
   // Италия: ведущий 0 городских номеров набирают и из-за границы.
   if (iso === 'IT') return digits
+  // Украина: старая привычка писать 8 перед номером (8 050 123 45 67).
+  if (iso === 'UA' && digits.length >= 10 && digits.startsWith('80')) return digits.slice(2)
   // Венгрия: внутренний префикс 06, а не 0.
   if (iso === 'HU' && digits.startsWith('06')) return digits.slice(2)
-  // Литва: старый префикс 8 (8 6XX XXXXX), новый 0.
-  if (iso === 'LT' && digits.length === 9 && digits.startsWith('8')) return digits.slice(1)
-  // Казахстан: внутренний префикс 8 (8 7XX XXX XX XX).
-  if (iso === 'KZ' && digits.length === 11 && digits.startsWith('8')) return digits.slice(1)
+  // Литва: старый префикс 8 (8 6XX XXXXX), новый 0. Свои номера с 8 не начинаются,
+  // поэтому 8 срезаем при любой длине: иначе номер без одной цифры прошёл бы проверку и ушёл неверным.
+  if (iso === 'LT' && digits.startsWith('8')) return digits.slice(1)
+  // Казахстан: внутренний префикс 8 (8 7XX XXX XX XX), свои номера начинаются с 7.
+  if (iso === 'KZ' && digits.startsWith('8')) return digits.slice(1)
   return digits.replace(/^0+/, '')
 }
 
@@ -53,10 +56,14 @@ export function normalizePhone(value: string, lang = 'ua', country = '') {
 
   const iso = country || DEFAULT_COUNTRY[lang] || 'UA'
   const dial = dialOf(iso)
-  // Номер уже с кодом выбранной страны, только без «+» (380961234567).
-  // В Норвегии и Эстонии свои номера до 8 цифр, поэтому 10 цифр с кодом это уже международный.
-  if ((iso === 'NO' || iso === 'EE') && digits.startsWith(dial) && digits.length >= 10) return `+${digits}`
-  if (digits.startsWith(dial) && digits.length >= 11 && digits.length - dial.length >= 8) return `+${digits}`
+  // Номер уже с кодом выбранной страны, только без «+» (380961234567, 36 1 234 5678).
+  // Свой номер страны без префикса не бывает длиннее её самой длинной длины, значит, это уже с кодом.
+  if (digits.startsWith(dial)) {
+    const rest = digits.length - dial.length
+    const lengths = PHONE_RULES[iso]?.lengths
+    if (lengths && digits.length > Math.max(...lengths) && rest >= Math.min(...lengths)) return `+${digits}`
+    if (digits.length >= 11 && rest >= 8) return `+${digits}`
+  }
   return `+${dial}${stripTrunk(digits, iso)}`
 }
 
@@ -77,14 +84,53 @@ export function phoneDoubt(value: string, lang = 'ua', country = '') {
   return !LOCAL_LIKE_UA.includes(iso) && UA_MOBILE.test(digitsOnly(v))
 }
 
+/** Страна номера, вписанного с «+» или «00» (самое длинное совпадение кода). Иначе null. */
+export function countryFromNumber(value: string) {
+  const v = value.trim()
+  if (!v.startsWith('+') && !v.startsWith('00')) return null
+  const digits = v.startsWith('00') ? digitsOnly(v).slice(2) : digitsOnly(v)
+  let best: (typeof countries)[number] | null = null
+  for (const c of countries) if (digits.startsWith(c.dial) && (!best || c.dial.length > best.dial.length)) best = c
+  return best
+}
+
+export type PhoneProblem = 'short' | 'long' | 'format'
+
 /**
- * Мягкая проверка по E.164: от 8 до 15 цифр вместе с кодом, любые страны.
- * Только украинские номера проверяем строго (+380 и 9 цифр): это основной поток, ловим опечатки.
+ * Что не так с номером, или null, если номер можно набрать.
+ * Для стран из PHONE_RULES сверяем длину номера без кода с данными libphonenumber,
+ * для остальных мягко по E.164: от 8 до 15 цифр вместе с кодом.
  */
-export function isValidPhone(value: string, lang = 'ua', country = '') {
+export function phoneProblem(value: string, lang = 'ua', country = ''): PhoneProblem | null {
   const digits = digitsOnly(normalizePhone(value, lang, country))
-  if (digits.startsWith('380')) return digits.length === 12
-  return digits.length >= 8 && digits.length <= 15
+  if (!digits) return 'short'
+  const iso = phoneCountry(value, lang, country)
+  const dial = dialOf(iso)
+  const rule = PHONE_RULES[iso]
+  if (rule && digits.startsWith(dial)) {
+    const n = digits.length - dial.length
+    const exact = EXACT_LENGTH[iso]
+    if (exact && exact[0].test(digits.slice(dial.length)) && n !== exact[1]) return n < exact[1] ? 'short' : 'long'
+    if (rule.lengths.includes(n)) return null
+    if (n < Math.min(...rule.lengths)) return 'short'
+    if (n > Math.max(...rule.lengths)) return 'long'
+    return 'format'
+  }
+  if (digits.length < 8) return 'short'
+  if (digits.length > 15) return 'long'
+  return null
+}
+
+/** Страна, по правилам которой проверяем номер: по коду после «+», иначе по флагу. */
+export function phoneCountry(value: string, lang = 'ua', country = '') {
+  const iso = country || DEFAULT_COUNTRY[lang] || 'UA'
+  const typed = countryFromNumber(value)
+  if (!typed || typed.dial === dialOf(iso)) return iso
+  return typed.iso
+}
+
+export function isValidPhone(value: string, lang = 'ua', country = '') {
+  return phoneProblem(value, lang, country) === null
 }
 
 export function cleanDraft(draft: QuoteDraft, lang = 'ua'): QuoteDraft {

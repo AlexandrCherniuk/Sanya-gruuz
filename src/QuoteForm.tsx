@@ -3,10 +3,10 @@ import './QuoteForm.css'
 import { formCopy, type FormCopy, type FormLang } from './formCopy'
 import { site } from './seo'
 import { links } from './site/config'
-import { initAnalytics, trackLead } from './analytics'
+import { initAnalytics, trackLead, trackPhoneError } from './analytics'
 import { sendLead } from './lead'
-import { digitsOnly, emptyDraft, isValidPhone, phoneDoubt, type QuoteDraft } from './quote'
-import { countries, DEFAULT_COUNTRY } from './countries'
+import { countryFromNumber, digitsOnly, emptyDraft, normalizePhone, phoneCountry, phoneDoubt, phoneProblem, type QuoteDraft } from './quote'
+import { countries, DEFAULT_COUNTRY, intlExample, PHONE_RULES } from './countries'
 import { CountryPicker } from './CountryPicker'
 
 type Status = 'idle' | 'sending' | 'sent' | 'failed'
@@ -21,22 +21,24 @@ type Props = {
   lang?: FormLang
 }
 
+/** Текст ошибки телефона: что не так и пример номера той страны, по которой проверяли. */
+function phoneError(draft: QuoteDraft, t: FormCopy, lang: string): string | undefined {
+  const problem = phoneProblem(draft.phone, lang, draft.country)
+  if (!problem) return undefined
+  const iso = phoneCountry(draft.phone, lang, draft.country)
+  // Вписали с «+»: пример тоже с кодом. Иначе в местной записи, как под флагом.
+  const ex = countryFromNumber(draft.phone) ? intlExample(iso) : PHONE_RULES[iso]?.example
+  const text = problem === 'short' ? t.errorPhoneShort : problem === 'long' ? t.errorPhoneLong : t.errorPhone
+  return ex ? `${text} ${t.phoneExample.replace('{ex}', ex)}` : text
+}
+
 function validate(draft: QuoteDraft, t: FormCopy, lang: string): Partial<Record<Field, string>> {
   const errors: Partial<Record<Field, string>> = {}
-  if (!isValidPhone(draft.phone, lang, draft.country)) errors.phone = t.errorPhone
+  const phone = phoneError(draft, t, lang)
+  if (phone) errors.phone = phone
   if (!draft.from.trim()) errors.from = t.errorFrom
   if (!draft.to.trim()) errors.to = t.errorTo
   return errors
-}
-
-/** Если номер вписан с «+», показываем у поля страну по его коду (самое длинное совпадение). */
-function countryFromNumber(value: string) {
-  const v = value.trim()
-  if (!v.startsWith('+') && !v.startsWith('00')) return null
-  const digits = v.startsWith('00') ? digitsOnly(v).slice(2) : digitsOnly(v)
-  let best: (typeof countries)[number] | null = null
-  for (const c of countries) if (digits.startsWith(c.dial) && (!best || c.dial.length > best.dial.length)) best = c
-  return best
 }
 
 export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
@@ -50,6 +52,9 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
   const [status, setStatus] = useState<Status>('idle')
   // Номер похож на украинский, а флаг другой: показали подсказку, повторное нажатие отправляет как есть.
   const [doubtShown, setDoubtShown] = useState(false)
+  // Ошибку длины номера уже показали. Повторное нажатие без правок отправляет как есть (от 8 до 15 цифр),
+  // чтобы не потерять заявку, если у человека редкий, но настоящий номер.
+  const [phoneWarned, setPhoneWarned] = useState(false)
   useEffect(() => {
     initAnalytics()
   }, [])
@@ -60,7 +65,10 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
   function update<K extends keyof QuoteDraft>(key: K, value: QuoteDraft[K]) {
     setDraft((prev) => ({ ...prev, [key]: value }))
     if (key in errors) setErrors((prev) => ({ ...prev, [key]: undefined }))
-    if (key === 'phone' || key === 'country') setDoubtShown(false)
+    if (key === 'phone' || key === 'country') {
+      setDoubtShown(false)
+      setPhoneWarned(false)
+    }
     if (status === 'failed') setStatus('idle')
   }
 
@@ -68,8 +76,16 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
     event.preventDefault()
     if (status === 'sending') return
     const found = validate(draft, t, lang)
+    const total = digitsOnly(normalizePhone(draft.phone, lang, draft.country)).length
+    const phoneAsIs = Boolean(found.phone) && phoneWarned && total >= 8 && total <= 15
+    if (phoneAsIs) delete found.phone
     setErrors(found)
     const first = (['phone', 'from', 'to'] as Field[]).find((f) => found[f])
+    if (found.phone) {
+      // «Отправить как есть» разрешаем, только когда человек видел ошибку телефона одну, без других.
+      setPhoneWarned(!found.from && !found.to)
+      trackPhoneError(phoneProblem(draft.phone, lang, draft.country) ?? 'format', phoneCountry(draft.phone, lang, draft.country), lang)
+    }
     if (first) {
       document.getElementById(`${uid}-${first}`)?.focus()
       return
@@ -77,6 +93,7 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
     const doubt = phoneDoubt(draft.phone, lang, draft.country)
     if (doubt && !doubtShown) {
       setDoubtShown(true)
+      trackPhoneError('doubt', iso, lang)
       document.getElementById(`${uid}-phone`)?.focus()
       return
     }
@@ -85,7 +102,7 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
     if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
     setStatus('sending')
     // Сомнительный номер ушёл как есть: менеджеру в заявке видно, что человек вписал и какой код стоял.
-    const sent = doubt
+    const sent = doubt || phoneAsIs
       ? { ...draft, cargo: `⚠ Телефон як ввели: ${draft.phone.trim()}, код у формі: +${shown.dial} (${shown.iso}). ${draft.cargo}`.trim() }
       : draft
     const result = await sendLead(sent, honeypot, lang)
@@ -98,6 +115,7 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
       setStatus('sent')
       setDraft(emptyDraft)
       setDoubtShown(false)
+      setPhoneWarned(false)
     } else {
       setStatus('failed')
     }
@@ -152,7 +170,7 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
             inputMode="tel"
             autoComplete="tel"
             required
-            placeholder={t.phonePlaceholder}
+            placeholder={PHONE_RULES[shown.iso]?.example ?? t.phonePlaceholder}
             value={draft.phone}
             onChange={(e) => update('phone', e.target.value)}
             aria-invalid={Boolean(errors.phone)}
