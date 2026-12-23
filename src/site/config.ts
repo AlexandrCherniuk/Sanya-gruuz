@@ -42,7 +42,7 @@ export const languages: LangInfo[] = [
   { code: 'sv', hreflang: 'sv', label: 'SE', name: 'Svenska', ready: true, locale: 'sv-SE' },
   { code: 'no', hreflang: 'no', label: 'NO', name: 'Norsk', ready: true, locale: 'nb-NO' },
   { code: 'fi', hreflang: 'fi', label: 'FI', name: 'Suomi', ready: true, locale: 'fi-FI' },
-  { code: 'ka', hreflang: 'ka', label: 'GE', name: 'ქართული', ready: false, locale: 'ka-GE' },
+  { code: 'ka', hreflang: 'ka', label: 'GE', name: 'ქართული', ready: true, locale: 'ka-GE' },
   { code: 'az', hreflang: 'az', label: 'AZ', name: 'Azərbaycan', ready: true, locale: 'az-AZ' },
   { code: 'kk', hreflang: 'kk', label: 'KZ', name: 'Қазақша', ready: true, locale: 'kk-KZ' },
   { code: 'uz', hreflang: 'uz', label: 'UZ', name: 'Oʻzbekcha', ready: true, locale: 'uz-UZ' },
