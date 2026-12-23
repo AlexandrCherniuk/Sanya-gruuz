@@ -61,7 +61,7 @@ export const en: LangContent = {
         { title: 'Pickup', text: 'The vehicle arrives for loading at the agreed time. The driver ensures the cargo is reliably secured.' },
         { title: 'Delivery', text: 'We regularly update you on where your cargo is. We are reachable any time, day or night, to deal quickly with any force majeure or problem.' },
       ],
-      note: 'Full payment is made on unloading. A prepayment may be needed to book the vehicle.',
+      note: 'Full payment is due before unloading starts. The manager may ask for a prepayment to book the vehicle.',
     },
     why: {
       eyebrow: 'Why it is easy with us',
@@ -149,7 +149,7 @@ export const en: LangContent = {
       },
       {
         q: 'How do I pay?',
-        a: 'The payment method and schedule are set out in the transport order. Usually you pay part when booking the vehicle and the rest after delivery.',
+        a: 'The payment method is set out in the transport order. Full payment is due before unloading starts. The manager may ask for a prepayment to book the vehicle.',
       },
       {
         q: 'Can you provide loaders?',
@@ -1163,7 +1163,7 @@ export const en: LangContent = {
             'We collect the goods from the supplier, check them and consolidate at a warehouse in China if needed',
             'We ship by sea or air',
             'Customs clearance in Ukraine: declaration, HS codes, payment of duties',
-            'We deliver to your warehouse or address; final payment on receipt',
+            'We deliver to your warehouse or address; full payment before unloading starts',
           ],
         },
       ],

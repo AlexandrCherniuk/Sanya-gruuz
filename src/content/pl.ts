@@ -32,6 +32,7 @@ export const pl: LangContent = {
     },
     routesHead: { route: 'Trasa', km: 'Odległość', bus: 'Bus do 2 t', fura: 'TIR 22 t' },
     langSwitch: 'Język strony',
+    langNote: 'W razie potrzeby, na życzenie, zapewniamy kompetentnego tłumacza języka polskiego.',
     prev: 'Wstecz',
     next: 'Dalej',
     theme: 'Ciemny motyw',
@@ -61,7 +62,7 @@ export const pl: LangContent = {
         { title: 'Podstawienie auta', text: 'Auto przyjeżdża na załadunek o umówionej godzinie. Kierowca zapewnia solidne zabezpieczenie ładunku.' },
         { title: 'Dostawa', text: 'Regularnie informujemy, gdzie jest teraz ładunek. Jesteśmy w kontakcie zawsze, o każdej porze, żeby szybko rozwiązać każdą sytuację awaryjną i każdy problem.' },
       ],
-      note: 'Pełna płatność przy rozładunku. Przy rezerwacji auta może być potrzebna przedpłata.',
+      note: 'Pełna płatność przed rozpoczęciem rozładunku. Menedżer może poprosić o przedpłatę za rezerwację auta.',
     },
     why: {
       eyebrow: 'Dlaczego z nami spokojnie',
@@ -149,7 +150,7 @@ export const pl: LangContent = {
       },
       {
         q: 'Jak zapłacić za transport?',
-        a: 'Sposób i termin płatności zapisujemy w zleceniu transportowym. Zwykle część płacisz przy rezerwacji auta, resztę po dostawie.',
+        a: 'Sposób płatności zapisujemy w zleceniu transportowym. Pełna płatność przed rozpoczęciem rozładunku. Menedżer może poprosić o przedpłatę za rezerwację auta.',
       },
       {
         q: 'Czy można zamówić tragarzy?',
@@ -1163,7 +1164,7 @@ export const pl: LangContent = {
             'Odbieramy towar od dostawcy, sprawdzamy go i w razie potrzeby konsolidujemy w magazynie w Chinach',
             'Wysyłamy morzem albo samolotem',
             'Odprawa celna w Ukrainie: zgłoszenie, kody taryfy celnej, opłaty',
-            'Dostarczamy do magazynu lub pod adres; rozliczenie końcowe przy odbiorze',
+            'Dostarczamy do magazynu lub pod adres; pełna płatność przed rozpoczęciem rozładunku',
           ],
         },
       ],

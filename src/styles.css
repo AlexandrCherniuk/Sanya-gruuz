@@ -503,6 +503,10 @@ ol {
   top: calc(100% + 8px);
   z-index: 60;
   min-width: 190px;
+  /* Языков много: на телефоне список прокручивается, на широком экране идёт в колонки. */
+  max-height: min(70vh, 460px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   margin: 0;
   padding: 6px;
   list-style: none;
@@ -510,6 +514,17 @@ ol {
   border: 1px solid var(--line);
   border-radius: 14px;
   box-shadow: 0 20px 50px -20px rgb(11 13 14 / 25%);
+}
+@media (min-width: 720px) {
+  .lang-menu {
+    columns: 3;
+    column-gap: 6px;
+    width: 540px;
+    max-height: none;
+  }
+  .lang-menu li {
+    break-inside: avoid;
+  }
 }
 .lang-menu a,
 .lang-menu .lang-on {
@@ -845,6 +860,17 @@ ol {
 }
 .hero-form {
   position: relative;
+}
+/* Предупреждение о языках менеджеров (pl, sl и новые языки). */
+.lang-note {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-2);
 }
 .strip {
   margin-top: 48px;
@@ -1585,6 +1611,9 @@ ol {
   display: grid;
   gap: 40px;
 }
+.svc-grid {
+  overflow-wrap: break-word;
+}
 .prose p {
   color: var(--ink-3);
   max-width: 70ch;
@@ -1647,7 +1676,8 @@ ol {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 4px 16px;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
 }
@@ -1869,7 +1899,7 @@ ol {
   .faq-grid,
   .price-cols,
   .cta {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .hero h1 {
     max-width: none;

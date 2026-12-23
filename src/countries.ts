@@ -20,7 +20,11 @@ export const countries: Country[] = RAW.trim()
 export const PRIORITY = ['UA', 'PL', 'SI', 'DE', 'MD', 'RO', 'SK', 'CZ', 'LT', 'AT', 'IT', 'HR', 'GB', 'US', 'KZ']
 
 /** Код страны по умолчанию для языка страницы. */
-export const DEFAULT_COUNTRY: Record<string, string> = { ua: 'UA', ru: 'UA', en: 'UA', pl: 'PL', sl: 'SI' }
+export const DEFAULT_COUNTRY: Record<string, string> = {
+  ua: 'UA', ru: 'UA', en: 'UA', pl: 'PL', sl: 'SI',
+  de: 'DE', ro: 'RO', cs: 'CZ', sk: 'SK', hu: 'HU', tr: 'TR', it: 'IT', fr: 'FR', nl: 'NL', es: 'ES', lt: 'LT', lv: 'LV', et: 'EE', sv: 'SE', no: 'NO', fi: 'FI',
+  ka: 'GE', az: 'AZ', kk: 'KZ', uz: 'UZ',
+}
 
 export function dialOf(iso: string) {
   return countries.find((c) => c.iso === iso)?.dial ?? '380'

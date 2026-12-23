@@ -234,6 +234,7 @@ function Contacts({ ctx }: { ctx: Ctx }) {
             <p className="fine">
               {c.ui.location} · {p.hours}
             </p>
+            {c.ui.langNote ? <p className="lang-note">{c.ui.langNote}</p> : null}
           </div>
           <div className="prose">
             <div className="prose-item">
@@ -362,7 +363,14 @@ const THEME_BOOT = `(function(){var t=null;try{t=localStorage.getItem('${THEME_K
 
 type Assets = { js: string; css: string[]; fonts: string[] }
 
-const ogLocale: Record<Lang, string> = { ua: 'uk_UA', ru: 'ru_RU', en: 'en_GB', pl: 'pl_PL', sl: 'sl_SI' }
+/** Кириллический шрифт заранее грузим только там, где текст на кириллице. */
+const CYRILLIC: Lang[] = ['ua', 'ru', 'kk']
+
+const ogLocale: Record<Lang, string> = {
+  ua: 'uk_UA', ru: 'ru_RU', en: 'en_GB', pl: 'pl_PL', sl: 'sl_SI',
+  de: 'de_DE', ro: 'ro_RO', cs: 'cs_CZ', sk: 'sk_SK', hu: 'hu_HU', tr: 'tr_TR', it: 'it_IT', fr: 'fr_FR', nl: 'nl_NL', es: 'es_ES', lt: 'lt_LT', lv: 'lv_LV', et: 'et_EE', sv: 'sv_SE', no: 'nb_NO', fi: 'fi_FI',
+  ka: 'ka_GE', az: 'az_AZ', kk: 'kk_KZ', uz: 'uz_UZ',
+}
 
 function esc(s: string) {
   return s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
@@ -430,7 +438,7 @@ export function renderPage(route: Route, assets: Assets) {
     <meta property="og:url" content="${canonical}">
     <meta property="og:image" content="${SITE_URL}/brand/og.png">
     <meta name="twitter:card" content="summary_large_image">
-    ${assets.fonts.map((href) => `<link rel="preload" href="${href}" as="font" type="font/woff2" crossorigin>`).join('\n    ')}
+    ${(CYRILLIC.includes(route.lang) ? assets.fonts : []).map((href) => `<link rel="preload" href="${href}" as="font" type="font/woff2" crossorigin>`).join('\n    ')}
     ${assets.css.map((href) => `<link rel="stylesheet" href="${href}">`).join('\n    ')}
     <script type="module" src="${assets.js}"></script>
     <script type="application/ld+json">${jsonLd(route, c)}</script>`
