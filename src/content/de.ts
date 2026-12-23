@@ -60,7 +60,7 @@ export const de: LangContent = {
         { title: 'Anfrage', text: 'Füllen Sie das Formular aus, rufen Sie an oder schreiben Sie uns: von wo, wohin und was transportiert wird.' },
         { title: 'Angebot und Auftrag', text: 'Der Logistiker wählt Fahrzeug und Route und nennt den Preis. Die Bedingungen halten wir im Transportauftrag fest.' },
         { title: 'Abholung', text: 'Das Fahrzeug kommt zur vereinbarten Zeit zum Beladen. Der Fahrer sorgt für eine zuverlässige Ladungssicherung.' },
-        { title: 'Lieferung', text: 'Wir informieren Sie regelmäßig, wo Ihre Fracht ist. Wir sind jederzeit erreichbar, um höhere Gewalt und jedes Problem schnell zu lösen.' },
+        { title: 'Lieferung', text: 'Wir informieren Sie regelmäßig, wo Ihre Fracht ist. Wir sind jederzeit erreichbar, um bei höherer Gewalt und jedem Problem schnell zu reagieren.' },
       ],
       note: 'Die vollständige Zahlung ist vor Beginn der Entladung fällig. Der Manager kann eine Anzahlung für die Reservierung des Fahrzeugs verlangen.',
     },
@@ -122,14 +122,14 @@ export const de: LangContent = {
 
   home: {
     meta: {
-      title: 'Transport Deutschland – Ukraine, Europa und Ukraine | GR Logistics',
+      title: 'Gütertransport Deutschland – Ukraine und innerhalb der Ukraine | GR Logistics',
       description:
         'Gütertransporte zwischen Deutschland, Europa und der Ukraine sowie innerhalb der Ukraine: Transporter, Sattelzug, Schwertransport, Autotransporter. See- und Luftfracht.',
     },
     eyebrow: 'Straße · Luft · See',
     h1: 'Gütertransporte',
     h1Accent: 'in der Ukraine und ins Ausland',
-    lead: 'Wir finden das passende Fahrzeug für Ihre Fracht und bringen es innerhalb von 2 Stunden an jeden Ort. Wir fahren in der ganzen Ukraine und in Europa, liefern per See- und Luftfracht aus Asien und den USA und übernehmen die Zollabfertigung.',
+    lead: 'Wir finden das passende Fahrzeug für Ihre Fracht und stellen es innerhalb von 2 Stunden an jedem Ladeort bereit. Wir fahren in der ganzen Ukraine und in Europa, liefern per See- und Luftfracht aus Asien und den USA und übernehmen die Zollabfertigung.',
     bullets: ['Transporter ab 1,2 €/km, Sattelzug ab 1,5 €/km in Europa', 'Eigenes Fahrzeug oder Beiladung in Ihre Richtung', 'Logistiker rund um die Uhr erreichbar', 'Bedingungen im Auftrag festgehalten'],
     faq: [
       {

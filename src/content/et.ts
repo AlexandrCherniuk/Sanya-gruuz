@@ -127,7 +127,7 @@ export const et: LangContent = {
     eyebrow: 'Maantee · Õhk · Meri',
     h1: 'Kaubavedu',
     h1Accent: 'Ukrainas ja välismaale',
-    lead: 'Leiame teie kaubale sõiduki ja saadame selle 2 tunniga ükskõik kuhu. Sõidame üle Ukraina ja Euroopa, veame meritsi ja õhu kaudu Aasiast ja USA-st ning korraldame tollivormistuse.',
+    lead: 'Leiame teie kaubale sõiduki ja saadame selle 2 tunniga laadimiskohta, kus iganes see asub. Sõidame üle Ukraina ja Euroopa, veame meritsi ja õhu kaudu Aasiast ja USA-st ning korraldame tollivormistuse.',
     bullets: ['Kaubik alates 1,2 €/km, poolhaagis alates 1,5 €/km Euroopas', 'Eraldi sõiduk või osakoorem teie suunal', 'Logistik on kättesaadav 24 tundi ööpäevas', 'Tingimused on tellimuses kirjas'],
     faq: [
       {

@@ -58,9 +58,9 @@ export const cs: LangContent = {
         { title: 'Poptávka', text: 'Vyplňte formulář, zavolejte nebo napište: odkud, kam a co vezeme.' },
         { title: 'Nabídka a objednávka', text: 'Logistik vybere vozidlo a trasu a řekne cenu. Podmínky zapíšeme do přepravní objednávky.' },
         { title: 'Přistavení', text: 'Vozidlo přijede k nakládce v domluvený čas. Řidič zajistí spolehlivé upevnění nákladu.' },
-        { title: 'Doručení', text: 'Pravidelně vás informujeme, kde náklad je. Jsme k zastižení kdykoli, abychom rychle vyřešili vyšší moc i jakýkoli problém.' },
+        { title: 'Doručení', text: 'Pravidelně vás informujeme, kde náklad je. Jsme k zastižení kdykoli, abychom rychle řešili nečekané situace i jakýkoli problém.' },
       ],
-      note: 'Celá platba před zahájením vykládky. Manažer může požádat o zálohu za rezervaci vozidla.',
+      note: 'Celou částku je třeba uhradit před zahájením vykládky. Manažer může požádat o zálohu za rezervaci vozidla.',
     },
     why: {
       eyebrow: 'Proč s námi',
@@ -148,7 +148,7 @@ export const cs: LangContent = {
       },
       {
         q: 'Jak se platí?',
-        a: 'Způsob platby uvádíme v přepravní objednávce. Celá platba před zahájením vykládky. Manažer může požádat o zálohu za rezervaci vozidla.',
+        a: 'Způsob platby uvádíme v přepravní objednávce. Celou částku je třeba uhradit před zahájením vykládky. Manažer může požádat o zálohu za rezervaci vozidla.',
       },
       {
         q: 'Můžu si objednat i nakladače?',

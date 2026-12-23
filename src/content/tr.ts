@@ -127,7 +127,7 @@ export const tr: LangContent = {
     eyebrow: 'Kara · Hava · Deniz',
     h1: 'Yük taşımacılığı',
     h1Accent: 'Ukrayna içinde ve yurt dışına',
-    lead: 'Yükünüze uygun aracı bulur ve 2 saat içinde istediğiniz yere göndeririz. Ukrayna ve Avrupa genelinde taşır, Asya ve ABD\'den deniz ve hava yoluyla getirir, gümrüklemeyi hallederiz.',
+    lead: 'Yükünüze uygun aracı bulur ve 2 saat içinde yükleme yerine göndeririz, nerede olursa olsun. Ukrayna ve Avrupa genelinde taşır, Asya ve ABD\'den deniz ve hava yoluyla getirir, gümrüklemeyi hallederiz.',
     bullets: ['Avrupa\'da panelvan 1,30 $/km\'den, tır 1,65 $/km\'den başlar', 'Komple araç veya sizin yönünüze parsiyel', 'Lojistik uzmanına 24 saat ulaşabilirsiniz', 'Koşullar siparişte yazılı'],
     faq: [
       {

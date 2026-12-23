@@ -58,7 +58,7 @@ export const it: LangContent = {
         { title: 'Richiesta', text: 'Compili il modulo, chiami o scriva: da dove, verso dove e che cosa trasportiamo.' },
         { title: 'Preventivo e ordine', text: 'Il logista sceglie mezzo e percorso e comunica il prezzo. Mettiamo le condizioni nell\'ordine di trasporto.' },
         { title: 'Carico', text: 'Il mezzo arriva al carico all\'ora concordata. L\'autista provvede a fissare la merce in modo sicuro.' },
-        { title: 'Consegna', text: 'La informiamo regolarmente su dove si trova la merce. Siamo sempre raggiungibili per risolvere in fretta cause di forza maggiore e qualsiasi problema.' },
+        { title: 'Consegna', text: 'La informiamo regolarmente su dove si trova la merce. Siamo sempre raggiungibili per gestire in fretta imprevisti di forza maggiore e qualsiasi problema.' },
       ],
       note: "L'intero pagamento va effettuato prima dell'inizio dello scarico. Il manager può chiedere un acconto per prenotare il mezzo.",
     },
@@ -127,7 +127,7 @@ export const it: LangContent = {
     eyebrow: 'Strada · Aereo · Mare',
     h1: 'Trasporto merci',
     h1Accent: 'in Ucraina e all\'estero',
-    lead: 'Troviamo il mezzo per la sua merce e lo inviamo ovunque entro 2 ore. Viaggiamo in tutta l\'Ucraina e in Europa, trasportiamo via mare e aereo da Asia e USA e ci occupiamo dello sdoganamento.',
+    lead: 'Troviamo il mezzo per la sua merce e lo mandiamo sul luogo di carico entro 2 ore, ovunque si trovi. Viaggiamo in tutta l\'Ucraina e in Europa, trasportiamo via mare e aereo da Asia e USA e ci occupiamo dello sdoganamento.',
     bullets: ['Furgone da 1,2 €/km, bilico da 1,5 €/km in Europa', 'Mezzo dedicato o carico parziale nella sua direzione', 'Logista disponibile 24 ore su 24', 'Condizioni scritte nell\'ordine'],
     faq: [
       {

@@ -60,12 +60,12 @@ export const fi: LangContent = {
         { title: 'Lastaus', text: 'Ajoneuvo saapuu lastaukseen sovittuun aikaan. Kuljettaja huolehtii, että tavara on sidottu kunnolla.' },
         { title: 'Toimitus', text: 'Kerromme säännöllisesti, missä tavarasi on. Olemme aina tavoitettavissa, jotta ylivoimaiset esteet ja kaikki ongelmat ratkeavat nopeasti.' },
       ],
-      note: 'Koko maksu ennen purkamisen alkua. Yhteyshenkilö voi pyytää ennakkomaksua ajoneuvon varaamisesta.',
+      note: 'Koko summa maksetaan ennen purkamisen alkua. Yhteyshenkilö voi pyytää ennakkomaksua ajoneuvon varaamisesta.',
     },
     why: {
       eyebrow: 'Miksi me',
       title: 'Tavarasi hallinnassa',
-      sub: 'Ei tyhjiä lupauksia: teemme tämän oikeasti, jotta kuljetus sujuu.',
+      sub: 'Ei tyhjiä lupauksia: tätä teemme käytännössä, jotta kuljetus sujuu.',
       items: [
         { icon: 'check', title: 'Ratkaisemme kaikki ongelmat', text: 'Kokemuksemme ansiosta ratkaisemme useimmat matkan varrella tulevat tilanteet: asiakirjat, luvat, odotukset rajalla ja tullissa.' },
         { icon: 'contract', title: 'Hinta ei muutu matkalla', text: 'Reitti, aikataulu ja hinta ovat tilauksessa jo ennen lastausta.' },
@@ -94,7 +94,7 @@ export const fi: LangContent = {
     faq: { eyebrow: 'Kysymykset', title: 'Usein kysyttyä' },
     clients: {
       eyebrow: 'Kenelle kuljetamme',
-      title: 'He luottavat tavaransa meille',
+      title: 'He uskovat tavaransa meidän hoitoomme',
       sub: 'Kuljetamme suuryrityksille, pienille yrityksille ja yksityishenkilöille. Jokaiselle tavaralle löydämme oikean ajoneuvon ja parhaan reitin.',
       logosTitle: 'Asiakkaidemme joukossa',
       items: [
@@ -127,7 +127,7 @@ export const fi: LangContent = {
     eyebrow: 'Maantie · Ilma · Meri',
     h1: 'Tavarankuljetukset',
     h1Accent: 'Ukrainassa ja ulkomaille',
-    lead: 'Löydämme tavarallesi ajoneuvon ja lähetämme sen minne tahansa 2 tunnin kuluessa. Ajamme koko Ukrainassa ja Euroopassa, tuomme meritse ja lentäen Aasiasta ja USA:sta ja hoidamme tulliselvityksen.',
+    lead: 'Löydämme tavarallesi ajoneuvon ja lähetämme sen lastauspaikalle 2 tunnin kuluessa, missä se sitten onkin. Ajamme koko Ukrainassa ja Euroopassa, tuomme meritse ja lentäen Aasiasta ja USA:sta ja hoidamme tulliselvityksen.',
     bullets: ['Euroopassa pakettiauto alk. 1,2 €/km, puoliperävaunu alk. 1,5 €/km', 'Oma ajoneuvo tai kappaletavara sinun suuntaasi', 'Logistikko tavoitettavissa vuorokauden ympäri', 'Ehdot kirjattuna tilaukseen'],
     faq: [
       {
@@ -148,7 +148,7 @@ export const fi: LangContent = {
       },
       {
         q: 'Miten maksan?',
-        a: 'Maksutapa on kuljetustilauksessa. Koko maksu ennen purkamisen alkua. Yhteyshenkilö voi pyytää ennakkomaksua ajoneuvon varaamisesta.',
+        a: 'Maksutapa on kuljetustilauksessa. Koko summa maksetaan ennen purkamisen alkua. Yhteyshenkilö voi pyytää ennakkomaksua ajoneuvon varaamisesta.',
       },
       {
         q: 'Voinko tilata myös kantajat?',
