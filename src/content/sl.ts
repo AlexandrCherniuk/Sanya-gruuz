@@ -335,7 +335,7 @@ export const sl: LangContent = {
       faq: [
         {
           q: 'Koliko stane prevoz po Ukrajini?',
-          a: 'Samostojni kombi do 2 t od 1,3 €/km, tovornjak 5 t od 50, 10 t od 60, tovornjak 22 t od 1,5 €/km. Točna cena je odvisna od tovora in relacije.',
+          a: 'Samostojni kombi do 2 t od 1,3 €/km, tovornjak 5 t od 1,7, 10 t od 2,1, tovornjak 22 t od 1,5 €/km. Točna cena je odvisna od tovora in relacije.',
         },
         {
           q: 'Kako hitro lahko pride vozilo?',
@@ -1436,7 +1436,7 @@ export const sl: LangContent = {
     meta: {
       title: 'Cenik prevoza tovora: postavke na km v Ukrajini in Evropi',
       description:
-        'Okvirne postavke za prevoz po Ukrajini: kombi od 1,3 €/km, 5 t od 50, 10 t od 60, tovornjak od 70. Cene za Evropo, delavce in selitve.',
+        'Okvirne postavke za prevoz po Ukrajini: kombi od 1,3 €/km, 5 t od 1,7, 10 t od 2,1, tovornjak od 1,5. Cene za Evropo, delavce in selitve.',
     },
     h1: 'Cenik prevoza tovora',
     lead: 'Okvirne postavke za načrtovanje proračuna. Točno ceno vam logist pove po povpraševanju in jo zapiše v naročilo za prevoz.',
