@@ -335,7 +335,7 @@ export const pl: LangContent = {
       faq: [
         {
           q: 'Ile kosztuje transport po Ukrainie?',
-          a: 'Bus do 2 t na wyłączność od 5,5 zł/km, ciężarówka 5 t od 50, 10 t od 60, TIR 22 t od 6,5 zł/km. Dokładna cena zależy od ładunku i trasy.',
+          a: 'Bus do 2 t na wyłączność od 5,5 zł/km, ciężarówka 5 t od 7,5, 10 t od 9,5, TIR 22 t od 6,5 zł/km. Dokładna cena zależy od ładunku i trasy.',
         },
         {
           q: 'Jak szybko można podstawić auto?',
@@ -1436,7 +1436,7 @@ export const pl: LangContent = {
     meta: {
       title: 'Cennik transportu towarów: stawki za km w Ukrainie i Europie',
       description:
-        'Orientacyjne stawki transportu po Ukrainie: bus od 5,5 zł/km, 5 t od 50, 10 t od 60, TIR od 70. Ceny na Europę, tragarzy i przeprowadzki.',
+        'Orientacyjne stawki transportu po Ukrainie: bus od 5,5 zł/km, 5 t od 7,5, 10 t od 9,5, TIR od 6,5. Ceny na Europę, tragarzy i przeprowadzki.',
     },
     h1: 'Cennik transportu towarów',
     lead: 'Orientacyjne stawki do zaplanowania budżetu. Dokładną cenę logistyk podaje po zapytaniu i wpisuje do zlecenia transportowego.',
