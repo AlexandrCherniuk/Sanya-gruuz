@@ -1,0 +1,12 @@
+/* Noto Sans Georgian: только грузинские буквы (unicode-range), подключается в стек шрифтов лишь на страницах ka. */
+@font-face {
+  font-family: 'Noto Sans Georgian Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../node_modules/@fontsource-variable/noto-sans-georgian/files/noto-sans-georgian-georgian-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0589, U+10A0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D2F, U+2E31;
+}
+html[lang='ka'] {
+  --font: 'Manrope Variable', 'Noto Sans Georgian Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}

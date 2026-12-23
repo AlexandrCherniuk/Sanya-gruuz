@@ -23,6 +23,7 @@ export const PRIORITY = ['UA', 'PL', 'SI', 'DE', 'MD', 'RO', 'SK', 'CZ', 'LT', '
 export const DEFAULT_COUNTRY: Record<string, string> = {
   ua: 'UA', ru: 'UA', en: 'UA', pl: 'PL', sl: 'SI',
   de: 'DE', ro: 'RO', cs: 'CZ', sk: 'SK', hu: 'HU', tr: 'TR', it: 'IT', fr: 'FR', nl: 'NL', es: 'ES', lt: 'LT', lv: 'LV', et: 'EE', sv: 'SE', no: 'NO', fi: 'FI',
+  ka: 'GE', az: 'AZ', kk: 'KZ', uz: 'UZ',
 }
 
 export function dialOf(iso: string) {

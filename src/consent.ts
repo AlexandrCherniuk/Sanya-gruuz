@@ -111,6 +111,26 @@ const copy: Record<string, { text: string; accept: string; reject: string }> = {
     accept: 'Hyväksy',
     reject: 'Hylkää',
   },
+  ka: {
+    text: 'ანალიტიკისთვის ვიყენებთ cookie-ფაილებს, რომ გავიგოთ, რა მუშაობს საიტზე კარგად. თქვენი თანხმობის გარეშე ანალიტიკა გამორთულია.',
+    accept: 'თანხმობა',
+    reject: 'უარი',
+  },
+  az: {
+    text: 'Saytda nəyin yaxşı işlədiyini anlamaq üçün analitik cookie fayllarından istifadə edirik. Razılığınız olmadan analitika söndürülüdür.',
+    accept: 'Qəbul et',
+    reject: 'İmtina et',
+  },
+  kk: {
+    text: 'Сайтта не ыңғайлы екенін түсіну үшін аналитикаға арналған cookie файлдарын қолданамыз. Сіздің келісіміңізсіз аналитика қосылмайды.',
+    accept: 'Қабылдау',
+    reject: 'Бас тарту',
+  },
+  uz: {
+    text: 'Saytda nima qulay ishlashini tushunish uchun analitik cookie fayllaridan foydalanamiz. Roziligingizsiz analitika yoqilmaydi.',
+    accept: 'Qabul qilish',
+    reject: 'Rad etish',
+  },
 }
 
 const listeners: Array<() => void> = []

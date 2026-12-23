@@ -1,6 +1,7 @@
 // Браузерная часть: страницы уже готовые (пререндер), оживляем только форму заявки,
 // меню, тему и фуру.
 import '@fontsource-variable/manrope/wght.css'
+import './fonts-georgian.css'
 import './styles.css'
 import { hydrateRoot } from 'react-dom/client'
 import { QuoteForm } from './QuoteForm'

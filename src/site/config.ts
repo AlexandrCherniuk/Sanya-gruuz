@@ -3,6 +3,7 @@
 export type Lang =
   | 'ua' | 'ru' | 'en' | 'pl' | 'sl'
   | 'de' | 'ro' | 'cs' | 'sk' | 'hu' | 'tr' | 'it' | 'fr' | 'nl' | 'es' | 'lt' | 'lv' | 'et' | 'sv' | 'no' | 'fi'
+  | 'ka' | 'az' | 'kk' | 'uz'
 
 export type LangInfo = {
   code: Lang
@@ -41,6 +42,10 @@ export const languages: LangInfo[] = [
   { code: 'sv', hreflang: 'sv', label: 'SE', name: 'Svenska', ready: true, locale: 'sv-SE' },
   { code: 'no', hreflang: 'no', label: 'NO', name: 'Norsk', ready: true, locale: 'nb-NO' },
   { code: 'fi', hreflang: 'fi', label: 'FI', name: 'Suomi', ready: true, locale: 'fi-FI' },
+  { code: 'ka', hreflang: 'ka', label: 'GE', name: 'ქართული', ready: false, locale: 'ka-GE' },
+  { code: 'az', hreflang: 'az', label: 'AZ', name: 'Azərbaycan', ready: false, locale: 'az-AZ' },
+  { code: 'kk', hreflang: 'kk', label: 'KZ', name: 'Қазақша', ready: false, locale: 'kk-KZ' },
+  { code: 'uz', hreflang: 'uz', label: 'UZ', name: 'Oʻzbekcha', ready: false, locale: 'uz-UZ' },
 ]
 
 export const defaultLang: Lang = 'ua'
@@ -64,17 +69,18 @@ export const contacts = {
 
 /**
  * Валюта цен по языку: сколько гривен в единице валюты (курс НБУ на 08.12.2026).
- * ua/ru — гривна; доллар — en, tr (и будущие ka, az, kk, uz); pl — злотый; остальные — евро.
+ * ua/ru — гривна; доллар — en, tr, ka, az, kk, uz; pl — злотый; остальные — евро.
  * Злотый и евро в таблице маршрутов округляем вверх, доллар — как у en. Нужна для таблицы маршрутов, где суммы считаются.
  */
 const EUR = 48.9118
 const USD = 45.035
 /** Языки с ценами в долларах: таблица маршрутов считается и округляется как у en. */
-export const usdLangs: Lang[] = ['en', 'tr']
+export const usdLangs: Lang[] = ['en', 'tr', 'ka', 'az', 'kk', 'uz']
 export const fx: Record<Lang, number> = {
   ua: 1, ru: 1, en: USD, pl: 11.0231, sl: EUR,
   de: EUR, ro: EUR, cs: EUR, sk: EUR, hu: EUR, tr: USD, it: EUR, fr: EUR, nl: EUR, es: EUR,
   lt: EUR, lv: EUR, et: EUR, sv: EUR, no: EUR, fi: EUR,
+  ka: USD, az: USD, kk: USD, uz: USD,
 }
 
 /**

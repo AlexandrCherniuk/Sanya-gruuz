@@ -36,6 +36,8 @@ function stripTrunk(digits: string, iso: string) {
   if (iso === 'HU' && digits.startsWith('06')) return digits.slice(2)
   // Литва: старый префикс 8 (8 6XX XXXXX), новый 0.
   if (iso === 'LT' && digits.length === 9 && digits.startsWith('8')) return digits.slice(1)
+  // Казахстан: внутренний префикс 8 (8 7XX XXX XX XX).
+  if (iso === 'KZ' && digits.length === 11 && digits.startsWith('8')) return digits.slice(1)
   return digits.replace(/^0+/, '')
 }
 
