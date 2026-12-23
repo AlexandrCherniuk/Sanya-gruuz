@@ -64,12 +64,16 @@ export const contacts = {
 
 /**
  * Валюта цен по языку: сколько гривен в единице валюты (курс НБУ на 08.12.2026).
- * ua/ru — гривна, en — доллар, pl — злотый, остальные — евро (для злотого и евро округляем вверх). Нужна для таблицы маршрутов, где суммы считаются.
+ * ua/ru — гривна; доллар — en, tr (и будущие ka, az, kk, uz); pl — злотый; остальные — евро.
+ * Злотый и евро в таблице маршрутов округляем вверх, доллар — как у en. Нужна для таблицы маршрутов, где суммы считаются.
  */
 const EUR = 48.9118
+const USD = 45.035
+/** Языки с ценами в долларах: таблица маршрутов считается и округляется как у en. */
+export const usdLangs: Lang[] = ['en', 'tr']
 export const fx: Record<Lang, number> = {
-  ua: 1, ru: 1, en: 45.035, pl: 11.0231, sl: EUR,
-  de: EUR, ro: EUR, cs: EUR, sk: EUR, hu: EUR, tr: EUR, it: EUR, fr: EUR, nl: EUR, es: EUR,
+  ua: 1, ru: 1, en: USD, pl: 11.0231, sl: EUR,
+  de: EUR, ro: EUR, cs: EUR, sk: EUR, hu: EUR, tr: USD, it: EUR, fr: EUR, nl: EUR, es: EUR,
   lt: EUR, lv: EUR, et: EUR, sv: EUR, no: EUR, fi: EUR,
 }
 

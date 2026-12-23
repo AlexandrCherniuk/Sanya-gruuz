@@ -1,4 +1,4 @@
-// Версия сайта: Türkçe. Та же структура и факты, что в ua.ts, цены в EUR те же, что в sl.ts.
+// Версия сайта: Türkçe. Та же структура и факты, что в ua.ts, цены в USD те же, что в en.ts.
 // Перевод сделан Claude, носитель языка его пока не читал. Ставки ориентировочные, Александр их поправит.
 import type { LangContent } from './types'
 
@@ -18,7 +18,7 @@ export const tr: LangContent = {
     from: 'en az',
     more: 'Devamı',
     allServices: 'Tüm hizmetler',
-    perKm: '€/km',
+    perKm: '$/km',
     orderVehicle: 'Talep gönder',
     footerAbout:
       'Ukrayna içinde ve yurt dışına yük taşımacılığı: panelvandan tıra, gabari dışı yükler, oto taşıyıcılar, vinçler. Asya ve ABD\'den deniz ve hava taşımacılığı.',
@@ -34,7 +34,7 @@ export const tr: LangContent = {
     prev: 'Geri',
     next: 'İleri',
     theme: 'Koyu tema',
-    units: { km: 'km', uah: '€' },
+    units: { km: 'km', uah: '$' },
   },
 
   blocks: {
@@ -128,7 +128,7 @@ export const tr: LangContent = {
     h1: 'Yük taşımacılığı',
     h1Accent: 'Ukrayna içinde ve yurt dışına',
     lead: 'Yükünüze uygun aracı bulur ve 2 saat içinde istediğiniz yere göndeririz. Ukrayna ve Avrupa genelinde taşır, Asya ve ABD\'den deniz ve hava yoluyla getirir, gümrüklemeyi hallederiz.',
-    bullets: ['Avrupa\'da panelvan 1,2 €/km\'den, tır 1,5 €/km\'den başlar', 'Komple araç veya sizin yönünüze parsiyel', 'Lojistik uzmanına 24 saat ulaşabilirsiniz', 'Koşullar siparişte yazılı'],
+    bullets: ['Avrupa\'da panelvan 1,30 $/km\'den, tır 1,65 $/km\'den başlar', 'Komple araç veya sizin yönünüze parsiyel', 'Lojistik uzmanına 24 saat ulaşabilirsiniz', 'Koşullar siparişte yazılı'],
     faq: [
       {
         q: 'Taşıma fiyatını nasıl öğrenirim?',
@@ -176,7 +176,7 @@ export const tr: LangContent = {
         { label: 'Yük alanı, U×G×Y', value: 'en fazla 4,8×2,2×2,2 m' },
         { label: 'Palet', value: 'en fazla 8–10' },
       ],
-      price: '1,3 €/km’den',
+      price: '0,80 $/km’den',
     },
     {
       id: 't5',
@@ -188,7 +188,7 @@ export const tr: LangContent = {
         { label: 'Yük alanı, U×G×Y', value: 'en fazla 7,2×2,45×2,5 m' },
         { label: 'Palet', value: 'en fazla 15–18' },
       ],
-      price: '1,7 €/km’den',
+      price: '1,10 $/km’den',
     },
     {
       id: 't10',
@@ -200,7 +200,7 @@ export const tr: LangContent = {
         { label: 'Yük alanı, U×G×Y', value: 'en fazla 9×2,45×2,7 m' },
         { label: 'Palet', value: 'en fazla 22' },
       ],
-      price: '2,1 €/km’den',
+      price: '1,35 $/km’den',
     },
     {
       id: 'fura',
@@ -212,7 +212,7 @@ export const tr: LangContent = {
         { label: 'Yük alanı, U×G×Y', value: '13,6×2,45×2,7 m' },
         { label: 'Palet', value: 'en fazla 33–34' },
       ],
-      price: '1,5 €/km’den',
+      price: '1,55 $/km’den',
     },
     {
       id: 'coupler',
@@ -224,7 +224,7 @@ export const tr: LangContent = {
         { label: 'Yük alanı', value: '2 × 7,7 m' },
         { label: 'Palet', value: 'en fazla 36–38' },
       ],
-      price: '1,7 €/km’den',
+      price: '1,80 $/km’den',
     },
     {
       id: 'carrier',
@@ -235,7 +235,7 @@ export const tr: LangContent = {
         { label: 'Seçenekler', value: 'çekici, açık, kapalı' },
         { label: 'Ayrıca', value: 'motosikletler, kazalı araçlar' },
       ],
-      price: '0,9 €/km’den',
+      price: '0,90 $/km’den',
     },
     {
       id: 'lowbed',
@@ -246,7 +246,7 @@ export const tr: LangContent = {
         { label: 'Platform', value: 'alçak, uzayabilir' },
         { label: 'İzinler', value: 'güzergâh için alırız' },
       ],
-      price: '2,1 €/km’den',
+      price: '2,20 $/km’den',
     },
     {
       id: 'manipulator',
@@ -257,7 +257,7 @@ export const tr: LangContent = {
         { label: 'Vinç', value: '3 ila 7 t' },
         { label: 'Taşıma', value: 'en fazla 10 t' },
       ],
-      price: '2,1 €/km’den',
+      price: '2,20 $/km’den',
     },
     {
       id: 'reefer',
@@ -268,7 +268,7 @@ export const tr: LangContent = {
         { label: 'Sıcaklık', value: '−20 ile +20 °C arası' },
         { label: 'Palet', value: 'en fazla 33' },
       ],
-      price: '1,7 €/km’den',
+      price: '1,80 $/km’den',
     },
     {
       id: 'tipper',
@@ -279,7 +279,7 @@ export const tr: LangContent = {
         { label: 'Taşıma kapasitesi', value: 'en fazla 25–40 t' },
         { label: 'Boşaltma', value: 'damperle' },
       ],
-      price: '2,1 €/km’den',
+      price: '2,20 $/km’den',
     },
     {
       id: 'tanker',
@@ -289,7 +289,7 @@ export const tr: LangContent = {
         { label: 'Hacim', value: '20–40 m³' },
         { label: 'Tipler', value: 'gıda, kimyasal, akaryakıt' },
       ],
-      price: '2,1 €/km’den',
+      price: '2,20 $/km’den',
     },
     {
       id: 'crane',
@@ -309,7 +309,7 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna içi yük taşımacılığı',
         description:
-          'Ukrayna\'da şehirler arası taşıma: 2 t\'a kadar panelvan, 5–10 t kamyon, 22 t tır, gabari dışı yük. 1,3 €/km\'den başlar, komple veya parsiyel.',
+          'Ukrayna\'da şehirler arası taşıma: 2 t\'a kadar panelvan, 5–10 t kamyon, 22 t tır, gabari dışı yük. 0,80 $/km\'den başlar, komple veya parsiyel.',
       },
       h1: 'Ukrayna içi yük taşımacılığı',
       lead: 'Ukrayna\'nın tüm şehir ve köyleri arasında taşıyoruz: birkaç kolilik parsiyelden dolu tıra veya lowbed üzerinde gabari dışı yüke kadar.',
@@ -334,7 +334,7 @@ export const tr: LangContent = {
       faq: [
         {
           q: 'Ukrayna içi taşıma ne kadar tutar?',
-          a: 'Komple araç olarak 2 t\'a kadar panelvan 1,3 €/km\'den, 5 t kamyon 1,7\'den, 10 t kamyon 2,1\'den, 22 t tır 1,5 €/km\'den başlar. Kesin fiyat yüke ve güzergâha bağlıdır.',
+          a: 'Komple araç olarak 2 t\'a kadar panelvan 0,80 $/km\'den, 5 t kamyon 1,10\'dan, 10 t kamyon 1,35\'ten, 22 t tır 1,55 $/km\'den başlar. Kesin fiyat yüke ve güzergâha bağlıdır.',
         },
         {
           q: 'Araç ne kadar çabuk gelebilir?',
@@ -378,7 +378,7 @@ export const tr: LangContent = {
       faq: [
         {
           q: 'Uluslararası taşımanın fiyatı nasıl hesaplanır?',
-          a: 'Karayolunda kilometre başına veya güzergâh için sabit fiyatla: 2 t\'a kadar panelvan yaklaşık 1,2 €/km, 22 t tır 1,5 €/km, parsiyel palet 0,4 €/km\'den. Deniz ve havada metreküp veya kilogram başına.',
+          a: 'Karayolunda kilometre başına veya güzergâh için sabit fiyatla: 2 t\'a kadar panelvan yaklaşık 1,30 $/km, 22 t tır 1,65 $/km, parsiyel palet 0,45 $/km\'den. Deniz ve havada metreküp veya kilogram başına.',
         },
         {
           q: 'Gümrük işlemlerini kim yapar?',
@@ -398,15 +398,15 @@ export const tr: LangContent = {
       slug: 'bus',
       group: 'ukraine',
       meta: {
-        title: 'Ukrayna içinde 2 t\'a kadar panelvan 1,3 €/km\'den',
+        title: 'Ukrayna içinde 2 t\'a kadar panelvan 0,80 $/km\'den',
         description:
           'Taşınma, mobilya ve küçük partiler için 2 t ve 20 m³\'e kadar panelvan. Komple araç veya parsiyel, yükle birlikte gitme imkânı, hamal.',
       },
-      card: { icon: 'bus', title: 'Panelvan 2 t\'a kadar', text: 'Taşınma, mobilya, ev aletleri, küçük partiler', price: '1,3 €/km’den' },
+      card: { icon: 'bus', title: 'Panelvan 2 t\'a kadar', text: 'Taşınma, mobilya, ev aletleri, küçük partiler', price: '0,80 $/km’den' },
       h1: '2 tona kadar panelvanla taşıma',
       lead: 'Sprinter, Crafter veya Master tipi panelvan: Ukrayna genelinde küçük yükler için geniş, hızlı ve ekonomik.',
       bullets: ['2 t\'a ve 20 m³\'e kadar', 'Yükle birlikte gidebilirsiniz', 'İhtiyaca göre hamal'],
-      priceFrom: '1,3 €/km’den',
+      priceFrom: '0,80 $/km’den',
       intro: {
         title: 'Küçük yükler için panelvan',
         paragraphs: [
@@ -431,10 +431,10 @@ export const tr: LangContent = {
       prices: {
         title: 'Panelvan fiyatları',
         rows: [
-          { label: 'Komple panelvan 2 t\'a kadar', value: '1,3 €/km’den' },
-          { label: 'Eşya ve mobilya (taşınma)', value: '1,3 €/km’den' },
-          { label: 'Parsiyel', value: '0,4 €/km’den' },
-          { label: 'Hamal', value: '6 €/saatten', note: 'en az 2 saat' },
+          { label: 'Komple panelvan 2 t\'a kadar', value: '0,80 $/km’den' },
+          { label: 'Eşya ve mobilya (taşınma)', value: '0,80 $/km’den' },
+          { label: 'Parsiyel', value: '0,35 $/km’den' },
+          { label: 'Hamal', value: '6 $/saatten', note: 'en az 2 saat' },
         ],
         note: 'Tarifeler bilgi amaçlıdır. Kesin fiyatı lojistik uzmanı talepten sonra bildirir.',
       },
@@ -458,15 +458,15 @@ export const tr: LangContent = {
       slug: 'trucks',
       group: 'ukraine',
       meta: {
-        title: 'Ukrayna\'da 5 ve 10 t kamyonla taşıma 1,7 €/km\'den',
+        title: 'Ukrayna\'da 5 ve 10 t kamyonla taşıma 1,10 $/km\'den',
         description:
-          'Ticari yük, palet, ekipman ve inşaat malzemesi için 5 t ve 10 t kamyonlar. Tenteli, izotermik kasa, hidrolik lift. 1,7 €/km\'den.',
+          'Ticari yük, palet, ekipman ve inşaat malzemesi için 5 t ve 10 t kamyonlar. Tenteli, izotermik kasa, hidrolik lift. 1,10 $/km\'den.',
       },
-      card: { icon: 'truck', title: 'Kamyonlar 5–10 t', text: 'Ticari yük, palet, ekipman', price: '1,7 €/km’den' },
+      card: { icon: 'truck', title: 'Kamyonlar 5–10 t', text: 'Ticari yük, palet, ekipman', price: '1,10 $/km’den' },
       h1: '5 ve 10 tonluk kamyonla taşıma',
       lead: 'Şirketler için orta boy kamyonlar: mal partileri, palet, ekipman, inşaat malzemesi. Kasayı yüke ve yükleme şekline göre seçeriz.',
       bullets: ['10 t\'a ve 50 m³\'e kadar', 'Tenteli, izotermik, hidrolik liftli', 'Üstten, yandan, arkadan yükleme'],
-      priceFrom: '1,7 €/km’den',
+      priceFrom: '1,10 $/km’den',
       intro: {
         title: 'Şirketler için kamyonlar',
         paragraphs: [
@@ -491,8 +491,8 @@ export const tr: LangContent = {
       prices: {
         title: 'Kamyon fiyatları',
         rows: [
-          { label: 'Kamyon 5 t\'a kadar', value: '1,7 €/km’den' },
-          { label: 'Kamyon 10 t\'a kadar', value: '2,1 €/km’den' },
+          { label: 'Kamyon 5 t\'a kadar', value: '1,10 $/km’den' },
+          { label: 'Kamyon 10 t\'a kadar', value: '1,35 $/km’den' },
           { label: 'Parsiyel', value: 'anlaşmaya göre' },
         ],
         note: 'Tarifeler bilgi amaçlıdır. Fiyat ağırlığa, hacme, kasa tipine ve güzergâha bağlıdır.',
@@ -517,15 +517,15 @@ export const tr: LangContent = {
       slug: 'fura',
       group: 'ukraine',
       meta: {
-        title: 'Tır 22 t: Ukrayna\'da komple yük 1,5 €/km\'den',
+        title: 'Tır 22 t: Ukrayna\'da komple yük 1,55 $/km\'den',
         description:
-          'Tır 22 t, 86–92 m³, 33 palet; ayrıca 120 m³\'e kadar tandem. Ukrayna içinde ve Avrupa\'ya komple yükler. 1,5 €/km\'den.',
+          'Tır 22 t, 86–92 m³, 33 palet; ayrıca 120 m³\'e kadar tandem. Ukrayna içinde ve Avrupa\'ya komple yükler. 1,55 $/km\'den.',
       },
-      card: { icon: 'trailer', title: 'Tır 22 t ve tandem', text: 'Komple yükler, 34 palete kadar', price: '1,5 €/km’den' },
+      card: { icon: 'trailer', title: 'Tır 22 t ve tandem', text: 'Komple yükler, 34 palete kadar', price: '1,55 $/km’den' },
       h1: 'Tırla komple yük taşıma, 22 ton',
       lead: 'Büyük partiler için tenteli yarı römorklar ve tandemler: 22 tona, 34 palete veya 120 m³ hafif hacimli yüke kadar.',
       bullets: ['22 t\'a kadar, 86–120 m³', '33–38 palete kadar', 'Tente tamamen açılır'],
-      priceFrom: '1,5 €/km’den',
+      priceFrom: '1,55 $/km’den',
       intro: {
         title: 'Komple yük tek araçta',
         paragraphs: [
@@ -550,9 +550,9 @@ export const tr: LangContent = {
       prices: {
         title: 'Tır fiyatları',
         rows: [
-          { label: 'Tır 22 t (tenteli)', value: '1,5 €/km’den' },
-          { label: 'Tandem 120 m³\'e kadar', value: '1,7 €/km’den' },
-          { label: 'Avrupa içinde tır', value: '1,5 €/km’den' },
+          { label: 'Tır 22 t (tenteli)', value: '1,55 $/km’den' },
+          { label: 'Tandem 120 m³\'e kadar', value: '1,80 $/km’den' },
+          { label: 'Avrupa içinde tır', value: '1,65 $/km’den' },
         ],
         note: 'Tarifeler bilgi amaçlıdır. Fiyat güzergâha, sezona ve dönüş yüküne bağlıdır.',
       },
@@ -568,7 +568,7 @@ export const tr: LangContent = {
         },
         {
           q: 'Tırla yurt dışına gidiyor musunuz?',
-          a: 'Evet, Avrupa ülkelerine gidip geliyoruz. Yaklaşık tarife 1,5 €/km.',
+          a: 'Evet, Avrupa ülkelerine gidip geliyoruz. Yaklaşık tarife 1,65 $/km.',
         },
       ],
     },
@@ -576,15 +576,15 @@ export const tr: LangContent = {
       slug: 'negabaryt',
       group: 'ukraine',
       meta: {
-        title: 'Lowbed ile gabari dışı taşıma 2,1 €/km\'den',
+        title: 'Lowbed ile gabari dışı taşıma 2,20 $/km\'den',
         description:
           '400 t\'a kadar gabari dışı ve ağır yük: iş ve tarım makineleri, ekipman, modüler yapılar. Lowbed, platform, izinler ve güzergâh planı.',
       },
-      card: { icon: 'oversized', title: 'Gabari dışı taşıma', text: '400 t\'a kadar makine ve ekipman', price: '2,1 €/km’den' },
+      card: { icon: 'oversized', title: 'Gabari dışı taşıma', text: '400 t\'a kadar makine ve ekipman', price: '2,20 $/km’den' },
       h1: 'Gabari dışı yük taşımacılığı',
       lead: 'Normal araca sığmayanları lowbed ve platformlarla taşırız: iş makineleri, ekipman, konstrüksiyonlar, rüzgâr türbini kanatları ve trafolar. Ukrayna içinde ve yurt dışına. İzinleri alır, güzergâhı planlarız.',
       bullets: ['400 t\'a kadar', 'Lowbed ve uzayabilir römorklar', 'Yükünüz için izinler ve güzergâh', 'Ukrayna içinde ve yurt dışına'],
-      priceFrom: '2,1 €/km’den',
+      priceFrom: '2,20 $/km’den',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Ekskavatör, yükleyici, dozer', 'Traktör ve biçerdöver', 'Yol yapım makineleri', 'Sanayi ekipmanı ve üretim hatları', 'Çelik konstrüksiyon, tanklar', 'Büfeler, konteynerler, modüler yapılar', 'Beton elemanlar, plakalar', 'Rüzgâr türbini kanatları', 'Trafolar ve enerji ekipmanı'],
@@ -604,7 +604,7 @@ export const tr: LangContent = {
       prices: {
         title: 'Gabari dışı taşıma fiyatları',
         rows: [
-          { label: 'Ukrayna içinde lowbed', value: '2,1 €/km’den' },
+          { label: 'Ukrayna içinde lowbed', value: '2,20 $/km’den' },
           { label: 'İzinler ve eskort', value: 'ayrıca hesaplanır' },
         ],
         note: 'Her taşımayı ayrı hesaplarız: fiyat ölçülere, ağırlığa ve güzergâha bağlıdır.',
@@ -633,11 +633,11 @@ export const tr: LangContent = {
         description:
           'Ukrayna içinde ve Avrupa\'dan oto taşıyıcı ve çekiciyle araç taşıma: otomobil, motosiklet, elektrikli araç, kazalı araç. Açık ve kapalı.',
       },
-      card: { icon: 'car', title: 'Oto taşıyıcı', text: 'Ukrayna içinde ve Avrupa\'dan araçlar', price: '0,9 €/km’den' },
+      card: { icon: 'car', title: 'Oto taşıyıcı', text: 'Ukrayna içinde ve Avrupa\'dan araçlar', price: '0,90 $/km’den' },
       h1: 'Araç taşıma',
       lead: 'Tek aracı çekiciyle, birden fazlasını oto taşıyıcıyla taşırız: Ukrayna içinde, Avrupa\'dan Ukrayna\'ya ve geri.',
       bullets: ['1–2 araç için çekici, 8 araca kadar taşıyıcı', 'Açık ve kapalı taşıyıcılar', 'Kazalı ve çalışmayan araçlar'],
-      priceFrom: '0,9 €/km’den',
+      priceFrom: '0,90 $/km’den',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Otomobiller', 'SUV ve minivanlar', 'Elektrikli araçlar', 'Motosiklet ve ATV', 'Kazalı araçlar', 'Bayilerden yeni araçlar'],
@@ -655,8 +655,8 @@ export const tr: LangContent = {
       prices: {
         title: 'Araç taşıma fiyatları',
         rows: [
-          { label: 'Ukrayna içi', value: '0,9 €/km’den' },
-          { label: 'Litvanya\'dan Ukrayna\'ya', value: '850 €’dan' },
+          { label: 'Ukrayna içi', value: '0,90 $/km’den' },
+          { label: 'Litvanya\'dan Ukrayna\'ya', value: '920 $’dan' },
         ],
         note: 'Fiyat modele, ağırlığa, güzergâha ve araç sayısına bağlıdır.',
       },
@@ -680,11 +680,11 @@ export const tr: LangContent = {
         description:
           '6–8 m kasalı ve 7 t\'a kadar vinçli kamyon: blok, büfe, ekipman ve inşaat malzemesini ayrı vinç olmadan yükler ve taşır.',
       },
-      card: { icon: 'manipulator', title: 'Hiyaplı kamyon', text: 'Kendi yükler, kendi taşır', price: '2,1 €/km’den' },
+      card: { icon: 'manipulator', title: 'Hiyaplı kamyon', text: 'Kendi yükler, kendi taşır', price: '2,20 $/km’den' },
       h1: 'Hiyaplı kamyon',
       lead: 'Kendi vinci olan kamyon, forklift veya mobil vinç bulunmayan yerde de yükü kendisi yükler, taşır ve boşaltır.',
       bullets: ['Kasa 6–8 m', 'Vinç 3 ila 7 t', 'Kiev, çevresi ve tüm Ukrayna'],
-      priceFrom: '2,1 €/km’den',
+      priceFrom: '2,20 $/km’den',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Paletli inşaat malzemesi', 'Beton halka, blok, plaka', 'Büfeler, şantiye konteynerleri', 'Jeneratörler, ekipman', 'Konteynerler', 'Kasalar ve ağır eşyalar'],
@@ -698,7 +698,7 @@ export const tr: LangContent = {
       prices: {
         title: 'Fiyatlar',
         rows: [
-          { label: 'Hiyaplı kamyon (taşıma)', value: '2,1 €/km’den' },
+          { label: 'Hiyaplı kamyon (taşıma)', value: '2,20 $/km’den' },
           { label: 'Şehir içi çalışma', value: 'saatlik, talep üzerine' },
         ],
         note: 'Fiyat vincin kapasitesine, çalışma süresine ve mesafeye bağlıdır.',
@@ -747,13 +747,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna içinde ve Avrupa\'ya taşınma',
         description:
-          'Anahtar teslim taşınma: 15–20 m³ panelvan, hamal 6 €/saatten, paketleme, başka şehre veya yurt dışına taşınma. Komple araç 1,3 €/km\'den.',
+          'Anahtar teslim taşınma: 15–20 m³ panelvan, hamal 6 $/saatten, paketleme, başka şehre veya yurt dışına taşınma. Komple araç 0,80 $/km\'den.',
       },
-      card: { icon: 'moving', title: 'Taşınma', text: 'Ev, ofis, başka şehir veya yurt dışı', price: '1,3 €/km’den' },
+      card: { icon: 'moving', title: 'Taşınma', text: 'Ev, ofis, başka şehir veya yurt dışı', price: '0,80 $/km’den' },
       h1: 'Ev ve ofis taşıma',
       lead: 'Eşyanızı, mobilyanızı ve ev aletlerinizi başka şehre veya ülkeye taşırız. İstek üzerine hamal, paketleme ve mobilya sökümü.',
-      bullets: ['Komple araç 1,3 €/km\'den', 'Hamal 6 €/saatten', 'Ukrayna içinde ve Avrupa\'ya'],
-      priceFrom: '1,3 €/km’den',
+      bullets: ['Komple araç 0,80 $/km\'den', 'Hamal 6 $/saatten', 'Ukrayna içinde ve Avrupa\'ya'],
+      priceFrom: '0,80 $/km’den',
       intro: {
         title: 'Dertsiz taşınma',
         paragraphs: [
@@ -778,10 +778,10 @@ export const tr: LangContent = {
       prices: {
         title: 'Taşınma fiyatları',
         rows: [
-          { label: 'Komple araç 15–20 m³', value: '1,3 €/km’den' },
-          { label: 'Parsiyel', value: '0,4 €/km’den' },
-          { label: 'Hamal', value: '6 €/saatten', note: 'en az 2 saat' },
-          { label: 'Avrupa\'ya taşınma', value: '0,3 €/km’den' },
+          { label: 'Komple araç 15–20 m³', value: '0,80 $/km’den' },
+          { label: 'Parsiyel', value: '0,35 $/km’den' },
+          { label: 'Hamal', value: '6 $/saatten', note: 'en az 2 saat' },
+          { label: 'Avrupa\'ya taşınma', value: '0,35 $/km’den' },
         ],
         note: 'Tarifeler bilgi amaçlıdır. Hacmi öğrenince kesin fiyatı bildiririz.',
       },
@@ -807,13 +807,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna içinde ve Avrupa\'ya parsiyel taşıma',
         description:
-          'Küçük partiler için parsiyel: yalnızca kendi yerinizi ödersiniz. Ukrayna içinde 0,4 €/km\'den, Avrupa\'ya palet başına 0,4 €/km\'den.',
+          'Küçük partiler için parsiyel: yalnızca kendi yerinizi ödersiniz. Ukrayna içinde 0,35 $/km\'den, Avrupa\'ya palet başına 0,45 $/km\'den.',
       },
-      card: { icon: 'groupage', title: 'Parsiyel', text: 'Yalnızca kendi yerinizi ödersiniz', price: '0,4 €/km’den' },
+      card: { icon: 'groupage', title: 'Parsiyel', text: 'Yalnızca kendi yerinizi ödersiniz', price: '0,35 $/km’den' },
       h1: 'Parsiyel taşıma',
       lead: 'Küçük bir parti için ayrı araca gerek yok. Yükünüzü aynı yöne giden sefere ekleriz, siz yalnızca kapladığı yer için ödersiniz.',
       bullets: ['Asgari ağırlık yok', 'Ukrayna içinde ve Avrupa\'ya', 'Komple araçtan daha ucuz'],
-      priceFrom: '0,4 €/km’den',
+      priceFrom: '0,35 $/km’den',
       sections: [
         {
           title: 'Kimlere uygun',
@@ -827,8 +827,8 @@ export const tr: LangContent = {
       prices: {
         title: 'Parsiyel fiyatları',
         rows: [
-          { label: 'Ukrayna içinde parsiyel', value: '0,4 €/km’den' },
-          { label: 'Avrupa\'ya 300 kg\'a kadar palet', value: '0,4 €/km’den' },
+          { label: 'Ukrayna içinde parsiyel', value: '0,35 $/km’den' },
+          { label: 'Avrupa\'ya 300 kg\'a kadar palet', value: '0,45 $/km’den' },
         ],
         note: 'Tarifeler bilgi amaçlıdır, güzergâha ve hacme bağlıdır.',
       },
@@ -848,11 +848,11 @@ export const tr: LangContent = {
         description:
           'Paletli mal taşıma: panelvan 8–10 palete, kamyon 22 palete, tır 34 palete kadar. Tenteli, izotermik, hidrolik lift, yandan yükleme.',
       },
-      card: { icon: 'pallet', title: 'Palet', text: 'Tek seferde 1–34 palet', price: '1,3 €/km’den' },
+      card: { icon: 'pallet', title: 'Palet', text: 'Tek seferde 1–34 palet', price: '0,80 $/km’den' },
       h1: 'Palet taşıma',
       lead: 'Parsiyel tek paletten 34 paletli dolu tıra kadar. Aracı palet sayısına, ağırlığa ve yükleme şekline göre seçeriz.',
       bullets: ['1–34 palet', 'Hidrolik lift ve açılır tente', 'Gıda için izotermik kasa'],
-      priceFrom: '1,3 €/km’den',
+      priceFrom: '0,80 $/km’den',
       cargo: {
         title: 'Paletle neler taşıyoruz',
         items: ['Gıda ve içecek', 'İnşaat malzemesi', 'Ev aletleri', 'Market zincirleri için mal', 'Elektrik malzemesi, kablo', 'Hammadde ve hazır ürün'],
@@ -878,13 +878,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Kiev\'de yük taşıma: şehir, çevre, tüm Ukrayna',
         description:
-          'Kiev ve çevresinde taşıma: panelvan 8 €/saatten, hamal, taşınma. Kiev\'den tüm Ukrayna\'ya 1,3 €/km\'den. Her semtten alım.',
+          'Kiev ve çevresinde taşıma: panelvan 8 $/saatten, hamal, taşınma. Kiev\'den tüm Ukrayna\'ya 0,80 $/km\'den. Her semtten alım.',
       },
-      card: { icon: 'city', title: 'Kiev\'de taşıma', text: 'Şehir, çevre ve Kiev\'den seferler', price: '8 €/saatten' },
+      card: { icon: 'city', title: 'Kiev\'de taşıma', text: 'Şehir, çevre ve Kiev\'den seferler', price: '8 $/saatten' },
       h1: 'Kiev\'de yük taşımacılığı',
       lead: 'Kiev içinde, çevresine veya Kiev\'den Ukrayna\'nın herhangi bir şehrine taşıyoruz. Panelvan, kamyon, hamal: işe göre.',
       bullets: ['Şehir içinde saatlik hesap', 'Kiev bölgesi ve tüm Ukrayna', 'Hamal ve taşınma'],
-      priceFrom: '8 €/saatten',
+      priceFrom: '8 $/saatten',
       intro: {
         title: 'Kiev\'de panelvan',
         paragraphs: [
@@ -910,11 +910,11 @@ export const tr: LangContent = {
       prices: {
         title: 'Kiev fiyatları',
         rows: [
-          { label: 'Şehir içinde panelvan', value: '8 €/saatten', note: 'en az 2 saat' },
-          { label: 'Şehir içinde kamyon 3–5 t', value: '13 €/saatten', note: 'en az 2 saat' },
-          { label: 'Şehir dışı', value: '0,4 €/km’den' },
-          { label: 'Hamal', value: '6 €/saatten' },
-          { label: 'Kiev\'den tüm Ukrayna\'ya', value: '1,3 €/km’den' },
+          { label: 'Şehir içinde panelvan', value: '8 $/saatten', note: 'en az 2 saat' },
+          { label: 'Şehir içinde kamyon 3–5 t', value: '13 $/saatten', note: 'en az 2 saat' },
+          { label: 'Şehir dışı', value: '0,40 $/km’den' },
+          { label: 'Hamal', value: '6 $/saatten' },
+          { label: 'Kiev\'den tüm Ukrayna\'ya', value: '0,80 $/km’den' },
         ],
         note: 'Tarifeler bilgi amaçlıdır. Kesin fiyatı lojistik uzmanı talepten sonra bildirir.',
       },
@@ -940,13 +940,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna içinde ve Avrupa\'ya frigorifik taşıma',
         description:
-          'Gıda ve sıcaklığa duyarlı yük için 1,5 ila 22 t frigorifik araçlar. −20 ile +20 °C arası. Ukrayna içinde 1,7 €/km\'den.',
+          'Gıda ve sıcaklığa duyarlı yük için 1,5 ila 22 t frigorifik araçlar. −20 ile +20 °C arası. Ukrayna içinde 1,80 $/km\'den.',
       },
-      card: { icon: 'reefer', title: 'Frigorifik taşıma', text: 'Gıda ve sıcaklığa duyarlı yük', price: '1,7 €/km’den' },
+      card: { icon: 'reefer', title: 'Frigorifik taşıma', text: 'Gıda ve sıcaklığa duyarlı yük', price: '1,80 $/km’den' },
       h1: 'Frigorifik taşıma',
       lead: 'Gıda, ilaç, çiçek ve sabit sıcaklık gerektiren diğer yükleri taşıyoruz: Ukrayna içinde ve Avrupa ülkelerine.',
       bullets: ['1,5 ila 22 t', '−20 ile +20 °C arası', 'Yüklemeden önce soğutulmuş'],
-      priceFrom: '1,7 €/km’den',
+      priceFrom: '1,80 $/km’den',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Et ve balık', 'Süt ürünleri', 'Meyve ve sebze', 'Dondurulmuş ürünler', 'Şekerleme', 'İlaçlar', 'Çiçekler ve bitkiler', 'İçecekler'],
@@ -968,8 +968,8 @@ export const tr: LangContent = {
       prices: {
         title: 'Frigorifik taşıma fiyatları',
         rows: [
-          { label: 'Frigorifik kamyon 5 t\'a kadar', value: '2,1 €/km’den' },
-          { label: 'Frigorifik tır 22 t', value: '1,7 €/km’den' },
+          { label: 'Frigorifik kamyon 5 t\'a kadar', value: '1,35 $/km’den' },
+          { label: 'Frigorifik tır 22 t', value: '1,80 $/km’den' },
         ],
         note: 'Tarifeler bilgi amaçlıdır, sıcaklığa ve güzergâha bağlıdır.',
       },
@@ -991,13 +991,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Damperli araçlarla dökme malzeme taşıma',
         description:
-          'Kum, mıcır, toprak, tahıl, gübre: Ukrayna genelinde 20–60 m³ damperli ve tahıl araçları. 2,1 €/km\'den, komple yükler.',
+          'Kum, mıcır, toprak, tahıl, gübre: Ukrayna genelinde 20–60 m³ damperli ve tahıl araçları. 2,20 $/km\'den, komple yükler.',
       },
-      card: { icon: 'bulk', title: 'Dökme yük', text: 'Damperli ve tahıl araçları 20–60 m³', price: '2,1 €/km’den' },
+      card: { icon: 'bulk', title: 'Dökme yük', text: 'Damperli ve tahıl araçları 20–60 m³', price: '2,20 $/km’den' },
       h1: 'Dökme yük taşımacılığı',
       lead: 'Dökme inşaat malzemesi, tahıl ve gübre için damperli ve tahıl araçları. Şantiyeye, siloya veya depoya komple yükler.',
       bullets: ['Kasa 20–60 m³', 'Damperli ve tahıl araçları', 'Ukrayna genelinde'],
-      priceFrom: '2,1 €/km’den',
+      priceFrom: '2,20 $/km’den',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Kum, mıcır, kırma taş, çakıl', 'Toprak ve verimli toprak', 'Genleştirilmiş kil', 'Buğday, mısır, arpa', 'Ayçiçeği, kanola, soya', 'Mineral gübre', 'Çimento, tuz', 'Turba, kömür'],
@@ -1010,7 +1010,7 @@ export const tr: LangContent = {
       ],
       prices: {
         title: 'Fiyatlar',
-        rows: [{ label: 'Damperli kamyon / tahıl aracı', value: '2,1 €/km’den' }],
+        rows: [{ label: 'Damperli kamyon / tahıl aracı', value: '2,20 $/km’den' }],
         note: 'Fiyat hacme, mesafeye ve sefer sayısına bağlıdır.',
       },
       vehicles: ['tipper'],
@@ -1029,11 +1029,11 @@ export const tr: LangContent = {
         description:
           'Gıda ve teknik sıvılar, yağ, su, akaryakıt: Ukrayna içinde ve Avrupa\'ya 20–40 m³ tankerler. Yüke uygun tank.',
       },
-      card: { icon: 'liquid', title: 'Sıvı yük', text: 'Tankerler 20–40 m³', price: '2,1 €/km’den' },
+      card: { icon: 'liquid', title: 'Sıvı yük', text: 'Tankerler 20–40 m³', price: '2,20 $/km’den' },
       h1: 'Sıvı yük taşımacılığı',
       lead: 'Tankeri sıvının türüne, özelliklerine ve hacmine göre seçeriz: gıda, kimyasal veya akaryakıt. Ukrayna içinde ve AB\'ye komple yükler.',
       bullets: ['Tankerler 20–40 m³', 'gıda, kimyasal, akaryakıt', 'Ukrayna içinde ve Avrupa\'ya'],
-      priceFrom: '2,1 €/km’den',
+      priceFrom: '2,20 $/km’den',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Bitkisel yağ', 'Süt ve süt hammaddesi', 'Melas', 'İçme ve kullanma suyu', 'Teknik sıvılar', 'Sıvı gübre', 'Akaryakıt ve petrol ürünleri', 'Bitüm'],
@@ -1046,7 +1046,7 @@ export const tr: LangContent = {
       ],
       prices: {
         title: 'Fiyatlar',
-        rows: [{ label: 'Tanker', value: '2,1 €/km’den' }],
+        rows: [{ label: 'Tanker', value: '2,20 $/km’den' }],
         note: 'Fiyat tanker tipine, hacme ve güzergâha bağlıdır.',
       },
       vehicles: ['tanker'],
@@ -1065,13 +1065,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna ile Avrupa arasında taşıma',
         description:
-          'Ukrayna ile Türkiye, Polonya, Almanya, Çekya, Slovenya ve diğer ülkeler arasında taşıma. Panelvan 1,2 €/km\'den, tır 1,5 €/km\'den, parsiyel.',
+          'Ukrayna ile Türkiye, Polonya, Almanya, Çekya, Slovenya ve diğer ülkeler arasında taşıma. Panelvan 1,30 $/km\'den, tır 1,65 $/km\'den, parsiyel.',
       },
-      card: { icon: 'europe', title: 'Avrupa', text: 'Ukrayna ↔ AB ve Avrupa içi seferler', price: '1,2 €/km’den' },
+      card: { icon: 'europe', title: 'Avrupa', text: 'Ukrayna ↔ AB ve Avrupa içi seferler', price: '1,30 $/km’den' },
       h1: 'Ukrayna – Avrupa yük taşımacılığı',
       lead: 'Ukrayna\'dan AB ülkelerine ve geri, ayrıca Avrupa ülkeleri arasında yük taşıyoruz. Komple araçla veya her ağırlıkta parsiyel olarak.',
       bullets: ['Panelvan, tır, lowbed, oto taşıyıcı', 'Her ağırlıkta parsiyel', 'CMR ve gümrükleme'],
-      priceFrom: '1,2 €/km’den',
+      priceFrom: '1,30 $/km’den',
       intro: {
         title: 'Ukrayna ile AB arasında taşıma',
         paragraphs: [
@@ -1096,11 +1096,11 @@ export const tr: LangContent = {
       prices: {
         title: 'Yaklaşık fiyatlar',
         rows: [
-          { label: 'Panelvan 2 t\'a kadar', value: '1,2 €/km’den' },
-          { label: 'Tır 22 t', value: '1,5 €/km’den' },
-          { label: '300 kg\'a kadar palet (parsiyel)', value: '0,4 €/km’den' },
-          { label: 'Ukrayna – Polonya, tır', value: '1.000 €’dan' },
-          { label: 'Ukrayna – Almanya, tır', value: '2.000 €’dan' },
+          { label: 'Panelvan 2 t\'a kadar', value: '1,30 $/km’den' },
+          { label: 'Tır 22 t', value: '1,65 $/km’den' },
+          { label: '300 kg\'a kadar palet (parsiyel)', value: '0,45 $/km’den' },
+          { label: 'Ukrayna – Polonya, tır', value: '1.090 $’dan' },
+          { label: 'Ukrayna – Almanya, tır', value: '2.170 $’dan' },
         ],
         note: 'Fiyatlar bilgi amaçlıdır: hacme, güzergâha, sezona ve dönüş yüküne bağlıdır.',
       },
@@ -1277,13 +1277,13 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna – Polonya ve Polonya – Ukrayna taşıma',
         description:
-          'Polonya\'ya ve Polonya\'dan taşıma: Varşova, Wrocław, Poznań, Gdańsk, Lublin. Tır 1.000 €\'dan, panelvan 400 €\'dan, her ağırlıkta parsiyel.',
+          'Polonya\'ya ve Polonya\'dan taşıma: Varşova, Wrocław, Poznań, Gdańsk, Lublin. Tır 1.090 $\'dan, panelvan 430 $\'dan, her ağırlıkta parsiyel.',
       },
-      card: { icon: 'flag', title: 'Polonya', text: 'En popüler güzergâhımız', price: '400 €’dan' },
+      card: { icon: 'flag', title: 'Polonya', text: 'En popüler güzergâhımız', price: '430 $’dan' },
       h1: 'Ukrayna – Polonya yük taşımacılığı',
       lead: 'Polonya\'ya her hafta gidip geliyoruz: panelvan, tır veya parsiyel. Varşova, Wrocław, Poznań, Krakov, Gdańsk, Lublin ve diğer şehirler.',
-      bullets: ['Panelvan 400 €\'dan, tır 1.000 €\'dan', 'Her ağırlıkta parsiyel', 'CMR ve gümrük'],
-      priceFrom: '400 €’dan',
+      bullets: ['Panelvan 430 $\'dan, tır 1.090 $\'dan', 'Her ağırlıkta parsiyel', 'CMR ve gümrük'],
+      priceFrom: '430 $’dan',
       cargo: {
         title: 'Neler taşıyoruz',
         items: ['Paletli mal', 'Ekipman', 'Mobilya', 'İnşaat malzemesi', 'Kişisel eşya', 'Araçlar ve makineler'],
@@ -1301,9 +1301,9 @@ export const tr: LangContent = {
       prices: {
         title: 'Yaklaşık fiyatlar',
         rows: [
-          { label: 'Panelvan 2 t\'a kadar', value: '400 €’dan' },
-          { label: 'Tır 22 t', value: '1.000 €’dan' },
-          { label: 'Parsiyel', value: 'palet başına 0,4 €/km\'den' },
+          { label: 'Panelvan 2 t\'a kadar', value: '430 $’dan' },
+          { label: 'Tır 22 t', value: '1.090 $’dan' },
+          { label: 'Parsiyel', value: 'palet başına 0,45 $/km\'den' },
         ],
         note: 'Fiyat şehre, hacme ve dönüş yüküne bağlıdır.',
       },
@@ -1485,7 +1485,7 @@ export const tr: LangContent = {
       faq: [
         {
           q: 'Slovenya\'ya taşıma ne kadar tutar?',
-          a: 'Güzergâha göre hesaplarız: hacme, şehre ve şekle (komple veya parsiyel) bağlıdır. Fikir vermesi için Avrupa\'da tır 1,5 €/km\'dir.',
+          a: 'Güzergâha göre hesaplarız: hacme, şehre ve şekle (komple veya parsiyel) bağlıdır. Fikir vermesi için Avrupa\'da tır 1,65 $/km\'dir.',
         },
       ],
     },
@@ -1495,38 +1495,38 @@ export const tr: LangContent = {
     meta: {
       title: 'Ukrayna ve Avrupa\'da km başına taşıma fiyatları',
       description:
-        'Ukrayna için yaklaşık tarifeler: panelvan 1,3 €/km\'den, 5 t 1,7\'den, 10 t 2,1\'den, tır 1,5\'ten. Avrupa, hamal ve taşınma fiyatları.',
+        'Ukrayna için yaklaşık tarifeler: panelvan 0,80 $/km\'den, 5 t 1,10\'dan, 10 t 1,35\'ten, tır 1,55\'ten. Avrupa, hamal ve taşınma fiyatları.',
     },
     h1: 'Yük taşıma fiyatları',
     lead: 'Bütçe planlamak için yaklaşık tarifeler. Kesin fiyatı lojistik uzmanı talepten sonra bildirir ve taşıma siparişine yazar.',
     ukraineTitle: 'Ukrayna içinde, komple araç',
     ukraineRows: [
-      { label: 'Panelvan 2 t\'a, 20 m³\'e kadar', value: '1,3 €/km’den' },
-      { label: 'Kamyon 5 t\'a kadar', value: '1,7 €/km’den' },
-      { label: 'Kamyon 10 t\'a kadar', value: '2,1 €/km’den' },
-      { label: 'Tır 22 t\'a kadar', value: '1,5 €/km’den' },
-      { label: 'Tandem 120 m³\'e kadar', value: '1,7 €/km’den' },
-      { label: 'Frigorifik tır 22 t', value: '1,7 €/km’den' },
-      { label: 'Damperli kamyon / tahıl aracı', value: '2,1 €/km’den' },
-      { label: 'Tanker', value: '2,1 €/km’den' },
-      { label: 'Oto taşıyıcı', value: '0,9 €/km’den' },
-      { label: 'Hiyaplı kamyon', value: '2,1 €/km’den' },
-      { label: 'Lowbed (gabari dışı yük)', value: '2,1 €/km’den' },
+      { label: 'Panelvan 2 t\'a, 20 m³\'e kadar', value: '0,80 $/km’den' },
+      { label: 'Kamyon 5 t\'a kadar', value: '1,10 $/km’den' },
+      { label: 'Kamyon 10 t\'a kadar', value: '1,35 $/km’den' },
+      { label: 'Tır 22 t\'a kadar', value: '1,55 $/km’den' },
+      { label: 'Tandem 120 m³\'e kadar', value: '1,80 $/km’den' },
+      { label: 'Frigorifik tır 22 t', value: '1,80 $/km’den' },
+      { label: 'Damperli kamyon / tahıl aracı', value: '2,20 $/km’den' },
+      { label: 'Tanker', value: '2,20 $/km’den' },
+      { label: 'Oto taşıyıcı', value: '0,90 $/km’den' },
+      { label: 'Hiyaplı kamyon', value: '2,20 $/km’den' },
+      { label: 'Lowbed (gabari dışı yük)', value: '2,20 $/km’den' },
       { label: 'Mobil vinç', value: 'talep üzerine' },
     ],
     extraTitle: 'Taşınma ve ek hizmetler',
     extraRows: [
-      { label: 'Taşınma, komple araç 15–20 m³', value: '1,3 €/km’den' },
-      { label: 'Ukrayna içinde parsiyel', value: '0,4 €/km’den' },
-      { label: 'Hamal', value: '6 €/saatten', note: 'en az 2 saat' },
+      { label: 'Taşınma, komple araç 15–20 m³', value: '0,80 $/km’den' },
+      { label: 'Ukrayna içinde parsiyel', value: '0,35 $/km’den' },
+      { label: 'Hamal', value: '6 $/saatten', note: 'en az 2 saat' },
     ],
     europeTitle: 'Avrupa',
     europeRows: [
-      { label: 'Panelvan 2 t\'a kadar', value: '1,2 €/km’den' },
-      { label: 'Tır 22 t', value: '1,5 €/km’den' },
-      { label: '300 kg\'a kadar palet (parsiyel)', value: '0,4 €/km’den' },
-      { label: 'Ukrayna – Polonya, tır', value: '1.000 €’dan' },
-      { label: 'Ukrayna – Almanya, tır', value: '2.000 €’dan' },
+      { label: 'Panelvan 2 t\'a kadar', value: '1,30 $/km’den' },
+      { label: 'Tır 22 t', value: '1,65 $/km’den' },
+      { label: '300 kg\'a kadar palet (parsiyel)', value: '0,45 $/km’den' },
+      { label: 'Ukrayna – Polonya, tır', value: '1.090 $’dan' },
+      { label: 'Ukrayna – Almanya, tır', value: '2.170 $’dan' },
     ],
     note: 'Fiyatlar bilgi amaçlıdır ve değişebilir. Son tutar yüke, güzergâha ve tarihe bağlıdır.',
     factorsTitle: 'Fiyatı neler etkiler',
