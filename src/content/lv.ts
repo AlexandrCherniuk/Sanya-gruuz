@@ -30,6 +30,7 @@ export const lv: LangContent = {
     },
     routesHead: { route: 'Maršruts', km: 'Attālums', bus: 'Furgons līdz 2 t', fura: 'Vilcējs 22 t' },
     langSwitch: 'Vietnes valoda',
+    langNote: 'Mūsu menedžeri runā angļu, spāņu, ukraiņu un krievu valodā.',
     prev: 'Atpakaļ',
     next: 'Tālāk',
     theme: 'Tumšais režīms',
@@ -59,7 +60,7 @@ export const lv: LangContent = {
         { title: 'Iekraušana', text: 'Transports ierodas uz iekraušanu norunātajā laikā. Šoferis parūpējas, lai krava būtu droši nostiprināta.' },
         { title: 'Piegāde', text: 'Regulāri informējam, kur atrodas krava. Esam vienmēr sasniedzami, lai ātri atrisinātu nepārvaramas varas gadījumus un jebkuru problēmu.' },
       ],
-      note: 'Visa summa jāsamaksā izkraušanas brīdī. Transporta rezervēšanai var būt nepieciešama priekšapmaksa.',
+      note: 'Visa summa jāsamaksā pirms izkraušanas sākuma. Menedžeris var lūgt priekšapmaksu par transporta rezervēšanu.',
     },
     why: {
       eyebrow: 'Kāpēc mēs',
@@ -147,7 +148,7 @@ export const lv: LangContent = {
       },
       {
         q: 'Kā notiek apmaksa?',
-        a: 'Apmaksas veids un termiņš ir norādīts pārvadājuma pasūtījumā. Parasti daļu maksā, rezervējot transportu, bet atlikumu pēc piegādes.',
+        a: 'Apmaksas veids ir norādīts pārvadājuma pasūtījumā. Visa summa jāsamaksā pirms izkraušanas sākuma. Menedžeris var lūgt priekšapmaksu par transporta rezervēšanu.',
       },
       {
         q: 'Vai varu pasūtīt arī krāvējus?',
@@ -1161,7 +1162,7 @@ export const lv: LangContent = {
             'Paņemam preces pie piegādātāja, pārbaudām un, ja vajag, apvienojam noliktavā Ķīnā',
             'Nosūtām pa jūru vai gaisu',
             'Muita Ukrainā: deklarācija, preču kodi, nodokļu samaksa',
-            'Piegādājam jūsu noliktavā vai adresē, atlikumu maksājat saņemot',
+            'Piegādājam jūsu noliktavā vai adresē, visa summa jāsamaksā pirms izkraušanas sākuma',
           ],
         },
       ],

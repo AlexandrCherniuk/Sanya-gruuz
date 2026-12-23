@@ -38,9 +38,9 @@ export const languages: LangInfo[] = [
   { code: 'lt', hreflang: 'lt', label: 'LT', name: 'Lietuvių', ready: true, locale: 'lt-LT' },
   { code: 'lv', hreflang: 'lv', label: 'LV', name: 'Latviešu', ready: true, locale: 'lv-LV' },
   { code: 'et', hreflang: 'et', label: 'EE', name: 'Eesti', ready: true, locale: 'et-EE' },
-  { code: 'sv', hreflang: 'sv', label: 'SE', name: 'Svenska', ready: false, locale: 'sv-SE' },
-  { code: 'no', hreflang: 'no', label: 'NO', name: 'Norsk', ready: false, locale: 'nb-NO' },
-  { code: 'fi', hreflang: 'fi', label: 'FI', name: 'Suomi', ready: false, locale: 'fi-FI' },
+  { code: 'sv', hreflang: 'sv', label: 'SE', name: 'Svenska', ready: true, locale: 'sv-SE' },
+  { code: 'no', hreflang: 'no', label: 'NO', name: 'Norsk', ready: true, locale: 'nb-NO' },
+  { code: 'fi', hreflang: 'fi', label: 'FI', name: 'Suomi', ready: true, locale: 'fi-FI' },
 ]
 
 export const defaultLang: Lang = 'ua'

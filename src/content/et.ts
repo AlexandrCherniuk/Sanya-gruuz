@@ -30,6 +30,7 @@ export const et: LangContent = {
     },
     routesHead: { route: 'Marsruut', km: 'Vahemaa', bus: 'Kaubik kuni 2 t', fura: 'Poolhaagis 22 t' },
     langSwitch: 'Veebilehe keel',
+    langNote: 'Meie haldurid räägivad inglise, hispaania, ukraina ja vene keelt.',
     prev: 'Tagasi',
     next: 'Edasi',
     theme: 'Tume režiim',
@@ -59,7 +60,7 @@ export const et: LangContent = {
         { title: 'Pealelaadimine', text: 'Sõiduk saabub laadima kokkulepitud ajal. Juht hoolitseb, et kaup oleks kindlalt kinnitatud.' },
         { title: 'Kohaletoimetamine', text: 'Anname regulaarselt teada, kus kaup on. Oleme alati kättesaadavad, et vääramatu jõu juhtumid ja kõik probleemid kiiresti lahendada.' },
       ],
-      note: 'Kogu summa tasutakse mahalaadimisel. Sõiduki broneerimiseks võib olla vaja ettemaksu.',
+      note: 'Kogu summa tuleb tasuda enne mahalaadimise algust. Haldur võib sõiduki broneerimiseks küsida ettemaksu.',
     },
     why: {
       eyebrow: 'Miks meie',
@@ -147,7 +148,7 @@ export const et: LangContent = {
       },
       {
         q: 'Kuidas maksta?',
-        a: 'Makseviis ja tähtaeg on veotellimuses. Tavaliselt makstakse osa sõiduki broneerimisel ja ülejäänu pärast kohaletoimetamist.',
+        a: 'Makseviis on kirjas veotellimuses. Kogu summa tuleb tasuda enne mahalaadimise algust. Haldur võib sõiduki broneerimiseks küsida ettemaksu.',
       },
       {
         q: 'Kas saan tellida ka laadijad?',
@@ -1161,7 +1162,7 @@ export const et: LangContent = {
             'Võtame kauba tarnijalt vastu, kontrollime ja vajadusel koondame laos Hiinas',
             'Saadame meritsi või õhu kaudu',
             'Toll Ukrainas: deklaratsioon, kaubakoodid, maksude tasumine',
-            'Toimetame teie lattu või aadressile, ülejäänud summa tasute kättesaamisel',
+            'Toimetame teie lattu või aadressile, kogu summa tasute enne mahalaadimise algust',
           ],
         },
       ],

@@ -30,6 +30,7 @@ export const lt: LangContent = {
     },
     routesHead: { route: 'Maršrutas', km: 'Atstumas', bus: 'Furgonas iki 2 t', fura: 'Vilkikas 22 t' },
     langSwitch: 'Svetainės kalba',
+    langNote: 'Mūsų vadybininkai kalba angliškai, ispaniškai, ukrainietiškai ir rusiškai.',
     prev: 'Atgal',
     next: 'Toliau',
     theme: 'Tamsi tema',
@@ -59,7 +60,7 @@ export const lt: LangContent = {
         { title: 'Pakrovimas', text: 'Transportas atvyksta krauti sutartu laiku. Vairuotojas pasirūpina, kad krovinys būtų patikimai pritvirtintas.' },
         { title: 'Pristatymas', text: 'Reguliariai pranešame, kur yra krovinys. Esame visada pasiekiami, kad greitai išspręstume force majeure ir bet kokią problemą.' },
       ],
-      note: 'Visa suma sumokama iškraunant. Transportui rezervuoti gali reikėti avanso.',
+      note: 'Visa suma sumokama prieš pradedant iškrovimą. Vadybininkas gali paprašyti avanso už transporto rezervavimą.',
     },
     why: {
       eyebrow: 'Kodėl mes',
@@ -147,7 +148,7 @@ export const lt: LangContent = {
       },
       {
         q: 'Kaip mokama?',
-        a: 'Mokėjimo būdas ir terminas nurodyti vežimo užsakyme. Paprastai dalis sumokama rezervuojant transportą, o likusi dalis po pristatymo.',
+        a: 'Mokėjimo būdas nurodytas vežimo užsakyme. Visa suma sumokama prieš pradedant iškrovimą. Vadybininkas gali paprašyti avanso už transporto rezervavimą.',
       },
       {
         q: 'Ar galiu užsakyti ir krovikus?',
@@ -1161,7 +1162,7 @@ export const lt: LangContent = {
             'Paimame prekes iš tiekėjo, patikriname ir prireikus sujungiame sandėlyje Kinijoje',
             'Išsiunčiame jūra arba oru',
             'Muitinė Ukrainoje: deklaracija, prekių kodai, mokesčių sumokėjimas',
-            'Pristatome į jūsų sandėlį ar adresu, likusi suma sumokama gavus',
+            'Pristatome į jūsų sandėlį ar adresu, visa suma sumokama prieš pradedant iškrovimą',
           ],
         },
       ],
