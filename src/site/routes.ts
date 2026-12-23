@@ -7,9 +7,13 @@ import { pl } from '../content/pl'
 import { sl } from '../content/sl'
 import { de } from '../content/de'
 import { ro } from '../content/ro'
+import { cs } from '../content/cs'
+import { sk } from '../content/sk'
+import { hu } from '../content/hu'
+import { tr } from '../content/tr'
 
 /** Контент по языкам. Новый язык: добавить файл src/content/<код>.ts и включить ready в config. */
-export const content: Partial<Record<Lang, LangContent>> = { ua, ru, en, pl, sl, de, ro }
+export const content: Partial<Record<Lang, LangContent>> = { ua, ru, en, pl, sl, de, ro, cs, sk, hu, tr }
 
 type Base = { lang: Lang; path: string; meta: Meta; noindex?: boolean }
 
