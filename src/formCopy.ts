@@ -33,6 +33,8 @@ const ua = {
   errorFrom: 'Вкажіть, звідки везти.',
   errorTo: 'Вкажіть, куди везти.',
   errorSend: 'Не вдалося надіслати заявку. Зателефонуйте нам, будь ласка.',
+  phoneDoubt: 'Схоже на український номер, але вибрано код {code}. Якщо номер правильний, надішліть ще раз.',
+  phoneUseUa: 'Це номер України (+380)',
 }
 
 export type FormCopy = typeof ua
@@ -68,6 +70,8 @@ const ru: FormCopy = {
   errorFrom: 'Укажите, откуда везти.',
   errorTo: 'Укажите, куда везти.',
   errorSend: 'Не удалось отправить заявку. Позвоните нам, пожалуйста.',
+  phoneDoubt: 'Похоже на украинский номер, но выбран код {code}. Если номер верный, отправьте ещё раз.',
+  phoneUseUa: 'Это номер Украины (+380)',
 }
 
 const en: FormCopy = {
@@ -101,6 +105,8 @@ const en: FormCopy = {
   errorFrom: 'Please enter the pickup location.',
   errorTo: 'Please enter the destination.',
   errorSend: 'We could not send your request. Please give us a call.',
+  phoneDoubt: 'This looks like a Ukrainian number, but the code is {code}. If it is correct, send again.',
+  phoneUseUa: 'It’s a Ukrainian number (+380)',
 }
 
 const pl: FormCopy = {
@@ -134,6 +140,8 @@ const pl: FormCopy = {
   errorFrom: 'Podaj miejsce załadunku.',
   errorTo: 'Podaj miejsce rozładunku.',
   errorSend: 'Nie udało się wysłać zapytania. Zadzwoń do nas, proszę.',
+  phoneDoubt: 'To wygląda na numer ukraiński, a wybrany jest kierunkowy {code}. Jeśli numer jest poprawny, wyślij ponownie.',
+  phoneUseUa: 'To numer ukraiński (+380)',
 }
 
 const sl: FormCopy = {
@@ -167,6 +175,8 @@ const sl: FormCopy = {
   errorFrom: 'Vpišite kraj nakladanja.',
   errorTo: 'Vpišite kraj razkladanja.',
   errorSend: 'Povpraševanja ni bilo mogoče poslati. Prosimo, pokličite nas.',
+  phoneDoubt: 'Videti je kot ukrajinska številka, izbrana pa je koda {code}. Če je številka pravilna, pošljite znova.',
+  phoneUseUa: 'To je ukrajinska številka (+380)',
 }
 
 const de: FormCopy = {
@@ -200,6 +210,8 @@ const de: FormCopy = {
   errorFrom: 'Bitte geben Sie den Ladeort an.',
   errorTo: 'Bitte geben Sie den Zielort an.',
   errorSend: 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie uns an.',
+  phoneDoubt: 'Das sieht nach einer ukrainischen Nummer aus, gewählt ist aber {code}. Wenn die Nummer stimmt, senden Sie erneut.',
+  phoneUseUa: 'Ukrainische Nummer (+380)',
 }
 
 const ro: FormCopy = {
@@ -233,6 +245,8 @@ const ro: FormCopy = {
   errorFrom: 'Indicați locul de încărcare.',
   errorTo: 'Indicați destinația.',
   errorSend: 'Cererea nu a putut fi trimisă. Vă rugăm să ne sunați.',
+  phoneDoubt: 'Pare un număr ucrainean, dar prefixul ales este {code}. Dacă numărul e corect, trimiteți din nou.',
+  phoneUseUa: 'Este număr din Ucraina (+380)',
 }
 
 const cs: FormCopy = {
@@ -266,6 +280,8 @@ const cs: FormCopy = {
   errorFrom: 'Uveďte místo nakládky.',
   errorTo: 'Uveďte místo vykládky.',
   errorSend: 'Poptávku se nepodařilo odeslat. Zavolejte nám, prosím.',
+  phoneDoubt: 'Vypadá to na ukrajinské číslo, ale je vybrána předvolba {code}. Pokud je číslo správně, odešlete znovu.',
+  phoneUseUa: 'Je to ukrajinské číslo (+380)',
 }
 
 const sk: FormCopy = {
@@ -299,6 +315,8 @@ const sk: FormCopy = {
   errorFrom: 'Uveďte miesto nakládky.',
   errorTo: 'Uveďte miesto vykládky.',
   errorSend: 'Dopyt sa nepodarilo odoslať. Zavolajte nám, prosím.',
+  phoneDoubt: 'Vyzerá to na ukrajinské číslo, ale je vybraná predvoľba {code}. Ak je číslo správne, odošlite znova.',
+  phoneUseUa: 'Je to ukrajinské číslo (+380)',
 }
 
 const hu: FormCopy = {
@@ -332,6 +350,8 @@ const hu: FormCopy = {
   errorFrom: 'Adja meg a felrakodás helyét.',
   errorTo: 'Adja meg a célállomást.',
   errorSend: 'Az ajánlatkérést nem sikerült elküldeni. Kérjük, hívjon minket.',
+  phoneDoubt: 'Ez ukrán számnak tűnik, de a választott előhívó {code}. Ha a szám helyes, küldje el újra.',
+  phoneUseUa: 'Ukrán szám (+380)',
 }
 
 const tr: FormCopy = {
@@ -365,6 +385,8 @@ const tr: FormCopy = {
   errorFrom: 'Yükleme yerini yazın.',
   errorTo: 'Varış yerini yazın.',
   errorSend: 'Talep gönderilemedi. Lütfen bizi arayın.',
+  phoneDoubt: 'Bu bir Ukrayna numarasına benziyor, ancak seçili kod {code}. Numara doğruysa tekrar gönderin.',
+  phoneUseUa: 'Ukrayna numarası (+380)',
 }
 
 const it: FormCopy = {
@@ -398,6 +420,8 @@ const it: FormCopy = {
   errorFrom: 'Indica il luogo di carico.',
   errorTo: 'Indica la destinazione.',
   errorSend: 'Non è stato possibile inviare la richiesta. Chiamaci, per favore.',
+  phoneDoubt: 'Sembra un numero ucraino, ma il prefisso scelto è {code}. Se il numero è giusto, invii di nuovo.',
+  phoneUseUa: 'È un numero ucraino (+380)',
 }
 
 const fr: FormCopy = {
@@ -431,6 +455,8 @@ const fr: FormCopy = {
   errorFrom: 'Indiquez le lieu de chargement.',
   errorTo: 'Indiquez la destination.',
   errorSend: 'La demande n’a pas pu être envoyée. Appelez-nous, s’il vous plaît.',
+  phoneDoubt: 'Cela ressemble à un numéro ukrainien, mais l’indicatif choisi est {code}. Si le numéro est correct, envoyez à nouveau.',
+  phoneUseUa: 'Numéro ukrainien (+380)',
 }
 
 const nl: FormCopy = {
@@ -464,6 +490,8 @@ const nl: FormCopy = {
   errorFrom: 'Vul de laadplaats in.',
   errorTo: 'Vul de bestemming in.',
   errorSend: 'De aanvraag kon niet worden verzonden. Bel ons alstublieft.',
+  phoneDoubt: 'Dit lijkt een Oekraïens nummer, maar de gekozen landcode is {code}. Klopt het nummer, verstuur dan opnieuw.',
+  phoneUseUa: 'Oekraïens nummer (+380)',
 }
 
 const es: FormCopy = {
@@ -497,6 +525,8 @@ const es: FormCopy = {
   errorFrom: 'Indique el lugar de carga.',
   errorTo: 'Indique el destino.',
   errorSend: 'No se pudo enviar la solicitud. Llámenos, por favor.',
+  phoneDoubt: 'Parece un número ucraniano, pero el prefijo elegido es {code}. Si el número es correcto, envíe de nuevo.',
+  phoneUseUa: 'Es un número de Ucrania (+380)',
 }
 
 const lt: FormCopy = {
@@ -530,6 +560,8 @@ const lt: FormCopy = {
   errorFrom: 'Nurodykite pakrovimo vietą.',
   errorTo: 'Nurodykite pristatymo vietą.',
   errorSend: 'Užklausos išsiųsti nepavyko. Prašome mums paskambinti.',
+  phoneDoubt: 'Panašu į Ukrainos numerį, bet pasirinktas kodas {code}. Jei numeris teisingas, siųskite dar kartą.',
+  phoneUseUa: 'Ukrainos numeris (+380)',
 }
 
 const lv: FormCopy = {
@@ -563,6 +595,8 @@ const lv: FormCopy = {
   errorFrom: 'Norādiet iekraušanas vietu.',
   errorTo: 'Norādiet galamērķi.',
   errorSend: 'Pieprasījumu neizdevās nosūtīt. Lūdzu, piezvaniet mums.',
+  phoneDoubt: 'Izskatās pēc Ukrainas numura, bet izvēlēts kods {code}. Ja numurs ir pareizs, nosūtiet vēlreiz.',
+  phoneUseUa: 'Ukrainas numurs (+380)',
 }
 
 const et: FormCopy = {
@@ -596,6 +630,8 @@ const et: FormCopy = {
   errorFrom: 'Märkige pealelaadimise koht.',
   errorTo: 'Märkige sihtkoht.',
   errorSend: 'Päringut ei õnnestunud saata. Palun helistage meile.',
+  phoneDoubt: 'See näib Ukraina numbrina, kuid valitud on suunakood {code}. Kui number on õige, saatke uuesti.',
+  phoneUseUa: 'Ukraina number (+380)',
 }
 
 const sv: FormCopy = {
@@ -629,6 +665,8 @@ const sv: FormCopy = {
   errorFrom: 'Ange lastningsplats.',
   errorTo: 'Ange destination.',
   errorSend: 'Förfrågan kunde inte skickas. Ring oss gärna.',
+  phoneDoubt: 'Det ser ut som ett ukrainskt nummer, men vald landskod är {code}. Om numret stämmer, skicka igen.',
+  phoneUseUa: 'Ukrainskt nummer (+380)',
 }
 
 const no: FormCopy = {
@@ -662,6 +700,8 @@ const no: FormCopy = {
   errorFrom: 'Oppgi lastested.',
   errorTo: 'Oppgi destinasjon.',
   errorSend: 'Forespørselen kunne ikke sendes. Ring oss, er du snill.',
+  phoneDoubt: 'Dette ser ut som et ukrainsk nummer, men valgt landskode er {code}. Hvis nummeret stemmer, send på nytt.',
+  phoneUseUa: 'Ukrainsk nummer (+380)',
 }
 
 const fi: FormCopy = {
@@ -695,6 +735,8 @@ const fi: FormCopy = {
   errorFrom: 'Ilmoita lastauspaikka.',
   errorTo: 'Ilmoita määränpää.',
   errorSend: 'Pyynnön lähettäminen epäonnistui. Soita meille.',
+  phoneDoubt: 'Numero näyttää ukrainalaiselta, mutta valittu maatunnus on {code}. Jos numero on oikein, lähetä uudelleen.',
+  phoneUseUa: 'Ukrainalainen numero (+380)',
 }
 
 const ka: FormCopy = {
@@ -728,6 +770,8 @@ const ka: FormCopy = {
   errorFrom: 'მიუთითეთ დატვირთვის ადგილი.',
   errorTo: 'მიუთითეთ დანიშნულების ადგილი.',
   errorSend: 'განაცხადის გაგზავნა ვერ მოხერხდა. დაგვირეკეთ.',
+  phoneDoubt: 'ნომერი უკრაინულს ჰგავს, მაგრამ არჩეულია კოდი {code}. თუ ნომერი სწორია, კიდევ ერთხელ გააგზავნეთ.',
+  phoneUseUa: 'უკრაინის ნომერია (+380)',
 }
 
 const az: FormCopy = {
@@ -761,6 +805,8 @@ const az: FormCopy = {
   errorFrom: 'Yükləmə yerini göstərin.',
   errorTo: 'Təyinat yerini göstərin.',
   errorSend: 'Sorğunu göndərmək alınmadı. Bizə zəng edin.',
+  phoneDoubt: 'Ukrayna nömrəsinə oxşayır, amma {code} kodu seçilib. Nömrə düzgündürsə, yenidən göndərin.',
+  phoneUseUa: 'Ukrayna nömrəsidir (+380)',
 }
 
 const kk: FormCopy = {
@@ -794,6 +840,8 @@ const kk: FormCopy = {
   errorFrom: 'Тиеу орнын көрсетіңіз.',
   errorTo: 'Жеткізу орнын көрсетіңіз.',
   errorSend: 'Өтінімді жіберу мүмкін болмады. Бізге қоңырау шалыңыз.',
+  phoneDoubt: 'Украина нөміріне ұқсайды, бірақ {code} коды таңдалған. Нөмір дұрыс болса, қайта жіберіңіз.',
+  phoneUseUa: 'Украина нөмірі (+380)',
 }
 
 const uz: FormCopy = {
@@ -827,6 +875,8 @@ const uz: FormCopy = {
   errorFrom: 'Yuklash joyini koʻrsating.',
   errorTo: 'Yetkazish joyini koʻrsating.',
   errorSend: 'Soʻrovni yuborib boʻlmadi. Bizga qoʻngʻiroq qiling.',
+  phoneDoubt: 'Ukraina raqamiga oʻxshaydi, lekin {code} kodi tanlangan. Raqam toʻgʻri boʻlsa, qayta yuboring.',
+  phoneUseUa: 'Ukraina raqami (+380)',
 }
 
 export type FormLang = Lang

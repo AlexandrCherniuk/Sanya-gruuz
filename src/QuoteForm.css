@@ -74,6 +74,24 @@
   font-size: 0.8rem;
   font-weight: 600;
 }
+.quote-doubt {
+  display: block;
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.quote-doubt-ua {
+  display: block;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
 .quote-error--send {
   margin: 0;
   font-size: 0.9rem;

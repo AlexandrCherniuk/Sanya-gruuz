@@ -2,9 +2,10 @@ import { useEffect, useState, type FormEvent } from 'react'
 import './QuoteForm.css'
 import { formCopy, type FormCopy, type FormLang } from './formCopy'
 import { site } from './seo'
+import { links } from './site/config'
 import { initAnalytics, trackLead } from './analytics'
 import { sendLead } from './lead'
-import { digitsOnly, emptyDraft, isValidPhone, type QuoteDraft } from './quote'
+import { digitsOnly, emptyDraft, isValidPhone, phoneDoubt, type QuoteDraft } from './quote'
 import { countries, DEFAULT_COUNTRY } from './countries'
 import { CountryPicker } from './CountryPicker'
 
@@ -47,6 +48,8 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
   const [honeypot, setHoneypot] = useState('')
   const [errors, setErrors] = useState<Partial<Record<Field, string>>>({})
   const [status, setStatus] = useState<Status>('idle')
+  // Номер похож на украинский, а флаг другой: показали подсказку, повторное нажатие отправляет как есть.
+  const [doubtShown, setDoubtShown] = useState(false)
   useEffect(() => {
     initAnalytics()
   }, [])
@@ -57,6 +60,7 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
   function update<K extends keyof QuoteDraft>(key: K, value: QuoteDraft[K]) {
     setDraft((prev) => ({ ...prev, [key]: value }))
     if (key in errors) setErrors((prev) => ({ ...prev, [key]: undefined }))
+    if (key === 'phone' || key === 'country') setDoubtShown(false)
     if (status === 'failed') setStatus('idle')
   }
 
@@ -70,11 +74,21 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
       document.getElementById(`${uid}-${first}`)?.focus()
       return
     }
+    const doubt = phoneDoubt(draft.phone, lang, draft.country)
+    if (doubt && !doubtShown) {
+      setDoubtShown(true)
+      document.getElementById(`${uid}-phone`)?.focus()
+      return
+    }
     // Прячем клавиатуру до перехода на «спасибо»: иначе во встроенных браузерах iOS (Telegram и др.)
     // новая страница открывается с высотой экрана «как с клавиатурой», и нижняя панель висит посреди экрана.
     if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
     setStatus('sending')
-    const result = await sendLead(draft, honeypot, lang)
+    // Сомнительный номер ушёл как есть: менеджеру в заявке видно, что человек вписал и какой код стоял.
+    const sent = doubt
+      ? { ...draft, cargo: `⚠ Телефон як ввели: ${draft.phone.trim()}, код у формі: +${shown.dial} (${shown.iso}). ${draft.cargo}`.trim() }
+      : draft
+    const result = await sendLead(sent, honeypot, lang)
     if (result.ok) {
       if (successUrl) {
         trackLead(() => window.location.assign(successUrl))
@@ -83,6 +97,7 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
       trackLead()
       setStatus('sent')
       setDraft(emptyDraft)
+      setDoubtShown(false)
     } else {
       setStatus('failed')
     }
@@ -147,6 +162,13 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
         {errors.phone ? (
           <span id={errId('phone')} className="quote-error">
             {errors.phone}
+          </span>
+        ) : doubtShown ? (
+          <span className="quote-doubt" role="alert">
+            {t.phoneDoubt.replace('{code}', `+${shown.dial}`)}{' '}
+            <button type="button" className="quote-doubt-ua" onClick={() => update('country', 'UA')}>
+              {t.phoneUseUa}
+            </button>
           </span>
         ) : null}
       </div>
@@ -252,6 +274,16 @@ export function QuoteForm({ id = 'zapyt', successUrl, lang = 'ua' }: Props) {
         <p className="quote-error quote-error--send" role="alert">
           {t.errorSend}{' '}
           <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
+          {' · '}
+          <a href={links.telegram} target="_blank" rel="noopener">
+            Telegram
+          </a>
+          {' · '}
+          <a href={links.viber}>Viber</a>
+          {' · '}
+          <a href={links.whatsapp} target="_blank" rel="noopener">
+            WhatsApp
+          </a>
         </p>
       ) : null}
 

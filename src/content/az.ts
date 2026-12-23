@@ -128,7 +128,7 @@ export const az: LangContent = {
     h1: 'Yükdaşıma',
     h1Accent: 'Ukrayna daxilində və xaricə',
     lead: 'Yükünüzə avtomobil seçir və onu istənilən nöqtəyə 2 saat ərzində təqdim edirik. Bütün Ukrayna və Avropa üzrə daşıyırıq, Asiya və ABŞ-dan dəniz və hava yolu ilə çatdırırıq, gömrük rəsmiləşdirməsini öz üzərimizə götürürük.',
-    bullets: ['Avropada furqon 1,30 $/km-dən, fura 1,65 $/km-dən', 'Ayrıca avtomobil və ya yol üstü', 'Logistika meneceri 24/7 əlaqədədir', 'Şərtlər müqavilədə yazılır'],
+    bullets: ['Avropada furqon 1,30 $/km-dən, fura 1,65 $/km-dən', 'Ayrıca avtomobil və ya yol üstü gedən avtomobillə daşıma', 'Logistika meneceri 24/7 əlaqədədir', 'Şərtlər müqavilədə yazılır'],
     faq: [
       {
         q: 'Daşınmanın qiymətini necə öyrənmək olar?',
