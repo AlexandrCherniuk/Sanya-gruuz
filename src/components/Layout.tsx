@@ -44,7 +44,7 @@ function LangSwitch({ lang, available, path, label }: { lang: Lang; available: L
   // В украинской версии русский — в самом низу списка.
   if (lang === 'ua') ready.sort((a, b) => Number(a.code === 'ru') - Number(b.code === 'ru'))
   const current = ready.find((l) => l.code === lang)!
-  // Выпадающий список: пять языков в шапке не помещаются на телефоне.
+  // Выпадающий список: все языки в шапке не помещаются. На телефоне список прокручивается.
   // data-lang на ссылке: client.tsx запоминает выбор посетителя.
   return (
     <details className="lang">
@@ -55,7 +55,7 @@ function LangSwitch({ lang, available, path, label }: { lang: Lang; available: L
         </svg>
       </summary>
       <ul className="lang-menu">
-        {ready.map((l) => (
+        {ready.flatMap((l) => [
           <li key={l.code}>
             {l.code === lang ? (
               <span className="lang-on" aria-current="true" lang={l.hreflang}>
@@ -66,8 +66,15 @@ function LangSwitch({ lang, available, path, label }: { lang: Lang; available: L
                 <b>{l.label}</b> {l.name}
               </a>
             )}
-          </li>
-        ))}
+          </li>,
+          l.alias ? (
+            <li key={l.alias.label}>
+              <a href={available.includes(l.code) ? url(l.code, path) : url(l.code)} hrefLang={l.hreflang} lang={l.hreflang} data-lang={l.code}>
+                <b>{l.alias.label}</b> {l.alias.name}
+              </a>
+            </li>
+          ) : null,
+        ])}
       </ul>
     </details>
   )
@@ -679,7 +686,7 @@ export function Why({ c, tinted }: { c: LangContent; tinted?: boolean }) {
 }
 
 export function Clients({ c, lang, tinted }: { c: LangContent; lang: Lang; tinted?: boolean }) {
-  // Название клиента на языке страницы: на en/pl/sl латиницей.
+  // Название клиента на языке страницы: на ua и ru кириллицей, на остальных латиницей.
   const clientName = (l: (typeof clientLogos)[number]) => (lang === 'ua' ? l.name : lang === 'ru' ? (l.ru ?? l.name) : (l.en ?? l.name))
   const b = c.blocks.clients
   return (
@@ -737,7 +744,7 @@ export function Routes({ c, lang, busRate = 20, furaRate = 45, tinted }: { c: La
   const h = c.ui.routesHead
   // Суммы в валюте языка: гривны округляем до 100, остальные валюты до 10.
   const round = (uah: number) =>
-    fx[lang] === 1 ? Math.round(uah / 100) * 100 : (lang === 'pl' || lang === 'sl' ? Math.ceil : Math.round)(uah / fx[lang] / 10) * 10
+    fx[lang] === 1 ? Math.round(uah / 100) * 100 : (lang === 'en' ? Math.round : Math.ceil)(uah / fx[lang] / 10) * 10
   const locale = languages.find((l) => l.code === lang)?.locale ?? 'uk-UA'
   const fmt = (n: number) => n.toLocaleString(locale).replace(/[\s\u202f]/g, '\u00a0')
   const u = c.ui.units

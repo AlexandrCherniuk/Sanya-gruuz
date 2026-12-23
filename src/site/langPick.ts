@@ -9,7 +9,12 @@ import type { Lang } from './config'
 export const LANG_KEY = 'cr-lang'
 
 /** Код языка браузера → папка сайта. Белорусский и казахский чаще читают по-русски. */
-export const browserLangMap: Record<string, Lang> = { uk: 'ua', ru: 'ru', be: 'ru', kk: 'ru', en: 'en', pl: 'pl', sl: 'sl' }
+export const browserLangMap: Record<string, Lang> = {
+  uk: 'ua', ru: 'ru', be: 'ru', kk: 'ru', en: 'en', pl: 'pl', sl: 'sl',
+  de: 'de', ro: 'ro', cs: 'cs', sk: 'sk', hu: 'hu', tr: 'tr', it: 'it', fr: 'fr', nl: 'nl', es: 'es', lt: 'lt', lv: 'lv', et: 'et', sv: 'sv', no: 'no', fi: 'fi',
+  // Норвежский в браузере: букмол (nb) или нюнорск (nn).
+  nb: 'no', nn: 'no',
+}
 
 /** Часовые пояса Украины (старые и новые названия IANA). */
 export const UA_TIMEZONES = ['Europe/Kyiv', 'Europe/Kiev', 'Europe/Uzhgorod', 'Europe/Zaporozhye']

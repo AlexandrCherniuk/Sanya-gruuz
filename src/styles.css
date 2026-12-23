@@ -503,6 +503,10 @@ ol {
   top: calc(100% + 8px);
   z-index: 60;
   min-width: 190px;
+  /* Языков много: на телефоне список прокручивается, на широком экране идёт в колонки. */
+  max-height: min(70vh, 460px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   margin: 0;
   padding: 6px;
   list-style: none;

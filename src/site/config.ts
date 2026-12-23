@@ -1,6 +1,8 @@
 // Общие настройки сайта. Всё, что помечено TODO, ждёт реальных данных от Александра.
 
-export type Lang = 'ua' | 'ru' | 'en' | 'pl' | 'sl'
+export type Lang =
+  | 'ua' | 'ru' | 'en' | 'pl' | 'sl'
+  | 'de' | 'ro' | 'cs' | 'sk' | 'hu' | 'tr' | 'it' | 'fr' | 'nl' | 'es' | 'lt' | 'lv' | 'et' | 'sv' | 'no' | 'fi'
 
 export type LangInfo = {
   code: Lang
@@ -12,6 +14,8 @@ export type LangInfo = {
   ready: boolean
   /** Локаль для чисел (1 200 км) в таблицах. */
   locale: string
+  /** Ещё один пункт в переключателе, который ведёт на эту же версию (без копии страниц). */
+  alias?: { label: string; name: string }
 }
 
 export const languages: LangInfo[] = [
@@ -20,6 +24,23 @@ export const languages: LangInfo[] = [
   { code: 'en', hreflang: 'en', label: 'EN', name: 'English', ready: true, locale: 'en-GB' },
   { code: 'pl', hreflang: 'pl', label: 'PL', name: 'Polski', ready: true, locale: 'pl-PL' },
   { code: 'sl', hreflang: 'sl', label: 'SL', name: 'Slovenščina', ready: true, locale: 'sl-SI' },
+  { code: 'de', hreflang: 'de', label: 'DE', name: 'Deutsch', ready: true, locale: 'de-DE' },
+  // Молдавский — тот же румынский: отдельный пункт меню, но страницы одни, чтобы не плодить дубли для Google.
+  { code: 'ro', hreflang: 'ro', label: 'RO', name: 'Română', ready: true, locale: 'ro-RO', alias: { label: 'MD', name: 'Română (Moldova)' } },
+  { code: 'cs', hreflang: 'cs', label: 'CZ', name: 'Čeština', ready: false, locale: 'cs-CZ' },
+  { code: 'sk', hreflang: 'sk', label: 'SK', name: 'Slovenčina', ready: false, locale: 'sk-SK' },
+  { code: 'hu', hreflang: 'hu', label: 'HU', name: 'Magyar', ready: false, locale: 'hu-HU' },
+  { code: 'tr', hreflang: 'tr', label: 'TR', name: 'Türkçe', ready: false, locale: 'tr-TR' },
+  { code: 'it', hreflang: 'it', label: 'IT', name: 'Italiano', ready: false, locale: 'it-IT' },
+  { code: 'fr', hreflang: 'fr', label: 'FR', name: 'Français', ready: false, locale: 'fr-FR' },
+  { code: 'nl', hreflang: 'nl', label: 'NL', name: 'Nederlands', ready: false, locale: 'nl-NL' },
+  { code: 'es', hreflang: 'es', label: 'ES', name: 'Español', ready: false, locale: 'es-ES' },
+  { code: 'lt', hreflang: 'lt', label: 'LT', name: 'Lietuvių', ready: false, locale: 'lt-LT' },
+  { code: 'lv', hreflang: 'lv', label: 'LV', name: 'Latviešu', ready: false, locale: 'lv-LV' },
+  { code: 'et', hreflang: 'et', label: 'EE', name: 'Eesti', ready: false, locale: 'et-EE' },
+  { code: 'sv', hreflang: 'sv', label: 'SE', name: 'Svenska', ready: false, locale: 'sv-SE' },
+  { code: 'no', hreflang: 'no', label: 'NO', name: 'Norsk', ready: false, locale: 'nb-NO' },
+  { code: 'fi', hreflang: 'fi', label: 'FI', name: 'Suomi', ready: false, locale: 'fi-FI' },
 ]
 
 export const defaultLang: Lang = 'ua'
@@ -43,16 +64,21 @@ export const contacts = {
 
 /**
  * Валюта цен по языку: сколько гривен в единице валюты (курс НБУ на 08.12.2026).
- * ua/ru — гривна, en — доллар, pl — злотый, sl — евро (для pl и sl округляем вверх). Нужна для таблицы маршрутов, где суммы считаются.
+ * ua/ru — гривна, en — доллар, pl — злотый, остальные — евро (для злотого и евро округляем вверх). Нужна для таблицы маршрутов, где суммы считаются.
  */
-export const fx: Record<Lang, number> = { ua: 1, ru: 1, en: 45.035, pl: 11.0231, sl: 48.9118 }
+const EUR = 48.9118
+export const fx: Record<Lang, number> = {
+  ua: 1, ru: 1, en: 45.035, pl: 11.0231, sl: EUR,
+  de: EUR, ro: EUR, cs: EUR, sk: EUR, hu: EUR, tr: EUR, it: EUR, fr: EUR, nl: EUR, es: EUR,
+  lt: EUR, lv: EUR, et: EUR, sv: EUR, no: EUR, fi: EUR,
+}
 
 /**
  * Логотипы клиентов для блока «Нам доверяют». Пусто, пока Александр не пришлёт реальные
  * (файл кладём в public/clients/). Пример: { name: 'Назва компанії', file: 'clients/name.svg' }.
  * Пока список пустой, блок показывает только типы клиентов.
  */
-/** Название клиента: name — украинское, ru — русское, en — латиницей (en, pl, sl). Если нет, берётся name. */
+/** Название клиента: name — украинское, ru — русское, en — латиницей (все языки, кроме ua и ru). Если нет, берётся name. */
 export type ClientLogo = { name: string; ru?: string; en?: string; file: string }
 
 export const clientLogos: ClientLogo[] = [

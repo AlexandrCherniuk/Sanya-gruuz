@@ -31,6 +31,86 @@ const copy: Record<string, { text: string; accept: string; reject: string }> = {
     accept: 'Sprejmem',
     reject: 'Zavrnem',
   },
+  de: {
+    text: 'Wir verwenden Cookies zur Analyse, um zu verstehen, was auf der Website gut funktioniert. Ohne Ihre Zustimmung bleibt die Analyse ausgeschaltet.',
+    accept: 'Akzeptieren',
+    reject: 'Ablehnen',
+  },
+  ro: {
+    text: 'Folosim cookie-uri de analiză ca să înțelegem ce funcționează bine pe site. Fără acordul dvs., analiza rămâne dezactivată.',
+    accept: 'Accept',
+    reject: 'Refuz',
+  },
+  cs: {
+    text: 'Používáme analytické cookies, abychom věděli, co na webu funguje dobře. Bez vašeho souhlasu zůstává analytika vypnutá.',
+    accept: 'Přijmout',
+    reject: 'Odmítnout',
+  },
+  sk: {
+    text: 'Používame analytické cookies, aby sme vedeli, čo na webe funguje dobre. Bez vášho súhlasu zostáva analytika vypnutá.',
+    accept: 'Prijať',
+    reject: 'Odmietnuť',
+  },
+  hu: {
+    text: 'Elemzési sütiket használunk, hogy lássuk, mi működik jól az oldalon. Az Ön hozzájárulása nélkül az elemzés kikapcsolva marad.',
+    accept: 'Elfogadom',
+    reject: 'Elutasítom',
+  },
+  tr: {
+    text: 'Sitede neyin iyi çalıştığını anlamak için analiz çerezleri kullanıyoruz. Onayınız olmadan analiz kapalı kalır.',
+    accept: 'Kabul et',
+    reject: 'Reddet',
+  },
+  it: {
+    text: 'Usiamo cookie di analisi per capire cosa funziona bene sul sito. Senza il tuo consenso l’analisi resta disattivata.',
+    accept: 'Accetto',
+    reject: 'Rifiuto',
+  },
+  fr: {
+    text: 'Nous utilisons des cookies d’analyse pour comprendre ce qui fonctionne bien sur le site. Sans votre accord, l’analyse reste désactivée.',
+    accept: 'Accepter',
+    reject: 'Refuser',
+  },
+  nl: {
+    text: 'We gebruiken analytische cookies om te begrijpen wat goed werkt op de website. Zonder uw toestemming blijft de analyse uitgeschakeld.',
+    accept: 'Accepteren',
+    reject: 'Weigeren',
+  },
+  es: {
+    text: 'Usamos cookies de análisis para entender qué funciona bien en el sitio. Sin su consentimiento, el análisis permanece desactivado.',
+    accept: 'Aceptar',
+    reject: 'Rechazar',
+  },
+  lt: {
+    text: 'Naudojame analitinius slapukus, kad suprastume, kas svetainėje veikia gerai. Be jūsų sutikimo analitika lieka išjungta.',
+    accept: 'Sutinku',
+    reject: 'Nesutinku',
+  },
+  lv: {
+    text: 'Izmantojam analītiskās sīkdatnes, lai saprastu, kas vietnē darbojas labi. Bez jūsu piekrišanas analītika paliek izslēgta.',
+    accept: 'Piekrītu',
+    reject: 'Noraidu',
+  },
+  et: {
+    text: 'Kasutame analüütikaküpsiseid, et mõista, mis veebilehel hästi toimib. Ilma teie nõusolekuta jääb analüütika väljalülitatuks.',
+    accept: 'Nõustun',
+    reject: 'Keeldun',
+  },
+  sv: {
+    text: 'Vi använder analyscookies för att förstå vad som fungerar bra på webbplatsen. Utan ditt samtycke förblir analysen avstängd.',
+    accept: 'Godkänn',
+    reject: 'Avböj',
+  },
+  no: {
+    text: 'Vi bruker analysecookies for å forstå hva som fungerer bra på nettstedet. Uten ditt samtykke forblir analysen avslått.',
+    accept: 'Godta',
+    reject: 'Avslå',
+  },
+  fi: {
+    text: 'Käytämme analytiikkaevästeitä ymmärtääksemme, mikä sivustolla toimii hyvin. Ilman suostumustasi analytiikka pysyy pois päältä.',
+    accept: 'Hyväksy',
+    reject: 'Hylkää',
+  },
 }
 
 const listeners: Array<() => void> = []

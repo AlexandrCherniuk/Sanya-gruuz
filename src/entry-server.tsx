@@ -362,7 +362,10 @@ const THEME_BOOT = `(function(){var t=null;try{t=localStorage.getItem('${THEME_K
 
 type Assets = { js: string; css: string[]; fonts: string[] }
 
-const ogLocale: Record<Lang, string> = { ua: 'uk_UA', ru: 'ru_RU', en: 'en_GB', pl: 'pl_PL', sl: 'sl_SI' }
+const ogLocale: Record<Lang, string> = {
+  ua: 'uk_UA', ru: 'ru_RU', en: 'en_GB', pl: 'pl_PL', sl: 'sl_SI',
+  de: 'de_DE', ro: 'ro_RO', cs: 'cs_CZ', sk: 'sk_SK', hu: 'hu_HU', tr: 'tr_TR', it: 'it_IT', fr: 'fr_FR', nl: 'nl_NL', es: 'es_ES', lt: 'lt_LT', lv: 'lv_LV', et: 'et_EE', sv: 'sv_SE', no: 'nb_NO', fi: 'fi_FI',
+}
 
 function esc(s: string) {
   return s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')

@@ -25,13 +25,28 @@ export function digitsOnly(value: string) {
   return value.replace(/\D/g, '')
 }
 
+/** Страны, где местный номер не бывает «0 и ещё 9 цифр»: такой номер там украинский. В Румынии, Словакии, Франции и др. это обычный местный мобильный. */
+const UA_FORMAT_ABROAD = ['PL', 'SI', 'CZ', 'ES', 'LV', 'EE', 'NO']
+
+/** Национальный номер без внутреннего префикса страны (обычно ведущий 0). */
+function stripTrunk(digits: string, iso: string) {
+  // Италия: ведущий 0 городских номеров набирают и из-за границы.
+  if (iso === 'IT') return digits
+  // Венгрия: внутренний префикс 06, а не 0.
+  if (iso === 'HU' && digits.startsWith('06')) return digits.slice(2)
+  // Литва: старый префикс 8 (8 6XX XXXXX), новый 0.
+  if (iso === 'LT' && digits.length === 9 && digits.startsWith('8')) return digits.slice(1)
+  return digits.replace(/^0+/, '')
+}
+
 /**
  * Приводим номер к виду +<код><номер>.
  * - Начинается с «+» или «00»: номер уже международный, берём как есть.
  * - Иначе код берём из списка стран у поля (по умолчанию страна по языку страницы),
  *   ведущий 0 национального номера отбрасываем (096… → +38096…).
  * - Если человек не трогал список, узнаём «чужие» привычные форматы:
- *   украинский 0XX XXX XX XX на словенской и польской версиях, словенский 0XX XXX XXX на остальных.
+ *   украинский 0XX XXX XX XX там, где местных номеров такого вида нет (UA_FORMAT_ABROAD),
+ *   словенский 0XX XXX XXX на украинской, русской и английской, молдавский 0XX XXX XXX на румынской.
  */
 export function normalizePhone(value: string, lang = 'ua', country = '') {
   const v = value.trim()
@@ -43,12 +58,16 @@ export function normalizePhone(value: string, lang = 'ua', country = '') {
   const iso = country || DEFAULT_COUNTRY[lang] || 'UA'
   const dial = dialOf(iso)
   if (!country) {
-    if (digits.length === 10 && digits.startsWith('0') && iso !== 'UA') return `+38${digits}`
+    if (digits.length === 10 && digits.startsWith('0') && UA_FORMAT_ABROAD.includes(iso)) return `+38${digits}`
     if (digits.length === 9 && digits.startsWith('0') && iso === 'UA') return `+386${digits.slice(1)}`
+    // Румынский номер с 0 это 10 цифр, а 9 цифр с 0 это Молдова: она пользуется той же версией сайта.
+    if (digits.length === 9 && digits.startsWith('0') && iso === 'RO') return `+373${digits.slice(1)}`
   }
   // Номер уже с кодом выбранной страны, только без «+» (380961234567).
+  // В Норвегии и Эстонии свои номера до 8 цифр, поэтому 10 цифр с кодом это уже международный.
+  if ((iso === 'NO' || iso === 'EE') && digits.startsWith(dial) && digits.length >= 10) return `+${digits}`
   if (digits.startsWith(dial) && digits.length >= 11 && digits.length - dial.length >= 8) return `+${digits}`
-  return `+${dial}${digits.replace(/^0+/, '')}`
+  return `+${dial}${stripTrunk(digits, iso)}`
 }
 
 /**
