@@ -22,9 +22,10 @@ import { sv } from '../content/sv'
 import { no } from '../content/no'
 import { fi } from '../content/fi'
 import { kk } from '../content/kk'
+import { az } from '../content/az'
 
 /** Контент по языкам. Новый язык: добавить файл src/content/<код>.ts и включить ready в config. */
-export const content: Partial<Record<Lang, LangContent>> = { ua, ru, en, pl, sl, de, ro, cs, sk, hu, tr, it, fr, nl, es, lt, lv, et, sv, no, fi, kk }
+export const content: Partial<Record<Lang, LangContent>> = { ua, ru, en, pl, sl, de, ro, cs, sk, hu, tr, it, fr, nl, es, lt, lv, et, sv, no, fi, kk, az }
 
 type Base = { lang: Lang; path: string; meta: Meta; noindex?: boolean }
 
