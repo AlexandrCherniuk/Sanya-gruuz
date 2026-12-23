@@ -30,6 +30,7 @@ export const tr: LangContent = {
     },
     routesHead: { route: 'Güzergâh', km: 'Mesafe', bus: 'Panelvan 2 t\'a kadar', fura: 'Tır 22 t' },
     langSwitch: 'Site dili',
+    langNote: 'Yöneticilerimiz İngilizce, İspanyolca, Ukraynaca ve Rusça konuşmaktadır.',
     prev: 'Geri',
     next: 'İleri',
     theme: 'Koyu tema',
@@ -59,7 +60,7 @@ export const tr: LangContent = {
         { title: 'Yükleme', text: 'Araç kararlaştırılan saatte yüklemeye gelir. Sürücü yükün güvenli şekilde sabitlenmesini sağlar.' },
         { title: 'Teslimat', text: 'Yükün nerede olduğunu size düzenli olarak bildiririz. Mücbir sebepleri ve her türlü sorunu hızla çözmek için her zaman ulaşılabiliriz.' },
       ],
-      note: 'Ödemenin tamamı boşaltmada yapılır. Aracı ayırtmak için ön ödeme gerekebilir.',
+      note: 'Ödemenin tamamı boşaltma başlamadan önce yapılır. Yönetici, aracı ayırtmak için ön ödeme isteyebilir.',
     },
     why: {
       eyebrow: 'Neden biz',
@@ -147,7 +148,7 @@ export const tr: LangContent = {
       },
       {
         q: 'Ödeme nasıl yapılır?',
-        a: 'Ödeme şekli ve tarihi taşıma siparişinde yazılıdır. Genellikle bir kısmını aracı ayırtırken, kalanını teslimattan sonra ödersiniz.',
+        a: 'Ödeme şeklini taşıma siparişinde belirtiriz. Ödemenin tamamı boşaltma başlamadan önce yapılır. Yönetici, aracı ayırtmak için ön ödeme isteyebilir.',
       },
       {
         q: 'Hamal da isteyebilir miyim?',
@@ -1161,7 +1162,7 @@ export const tr: LangContent = {
             'Malı tedarikçiden alır, kontrol eder, gerekirse Çin\'deki depoda birleştiririz',
             'Deniz veya hava yoluyla göndeririz',
             'Ukrayna\'da gümrükleme: beyanname, GTİP kodları, vergilerin ödenmesi',
-            'Deponuza veya adresinize teslim ederiz, kalan ödeme teslim alırken yapılır',
+            'Deponuza veya adresinize teslim ederiz, ödemenin tamamı boşaltmadan önce yapılır',
           ],
         },
       ],

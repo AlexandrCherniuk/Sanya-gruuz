@@ -32,6 +32,7 @@ export const ro: LangContent = {
     },
     routesHead: { route: 'Ruta', km: 'Distanța', bus: 'Dubă până la 2 t', fura: 'Camion 22 t' },
     langSwitch: 'Limba site-ului',
+    langNote: 'Managerii noștri vorbesc engleză, spaniolă, ucraineană și rusă.',
     prev: 'Înapoi',
     next: 'Înainte',
     theme: 'Temă întunecată',
@@ -61,7 +62,7 @@ export const ro: LangContent = {
         { title: 'Încărcarea', text: 'Vehiculul ajunge la încărcare la ora stabilită. Șoferul se asigură că marfa este bine fixată.' },
         { title: 'Livrarea', text: 'Vă ținem la curent unde se află marfa. Răspundem la orice oră, ca să rezolvăm repede orice situație de forță majoră sau problemă.' },
       ],
-      note: 'Plata integrală se face la descărcare. Pentru rezervarea vehiculului poate fi nevoie de un avans.',
+      note: 'Plata integrală se face înainte de începerea descărcării. Managerul poate cere un avans pentru rezervarea vehiculului.',
     },
     why: {
       eyebrow: 'De ce cu noi',
@@ -149,7 +150,7 @@ export const ro: LangContent = {
       },
       {
         q: 'Cum plătesc transportul?',
-        a: 'Modul și termenul de plată sunt trecute în comanda de transport. De obicei plătiți o parte la rezervarea vehiculului și restul după livrare.',
+        a: 'Modalitatea de plată este stabilită în comanda de transport. Plata integrală se face înainte de începerea descărcării. Managerul poate cere un avans pentru rezervarea vehiculului.',
       },
       {
         q: 'Pot comanda și hamali?',
@@ -1163,7 +1164,7 @@ export const ro: LangContent = {
             'Preluăm marfa de la furnizor, o verificăm și, la nevoie, o consolidăm într-un depozit din China',
             'O expediem pe mare sau cu avionul',
             'Vămuire în Ucraina: declarație, coduri vamale, plata taxelor',
-            'Livrăm la depozitul sau la adresa dvs., iar plata finală se face la primire',
+            'Livrăm la depozitul sau la adresa dvs., iar plata integrală se face înainte de descărcare',
           ],
         },
       ],

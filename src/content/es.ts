@@ -59,7 +59,7 @@ export const es: LangContent = {
         { title: 'Carga', text: 'El vehículo llega a cargar a la hora acordada. El conductor se ocupa de sujetar bien la mercancía.' },
         { title: 'Entrega', text: 'Le informamos con regularidad de dónde está la carga. Estamos siempre localizables para resolver rápido cualquier imprevisto o problema.' },
       ],
-      note: 'El pago completo se hace en la descarga. Para reservar el vehículo puede hacer falta un anticipo.',
+      note: 'El pago completo se realiza antes de empezar la descarga. El gestor puede pedir un anticipo para reservar el vehículo.',
     },
     why: {
       eyebrow: 'Por qué nosotros',
@@ -147,7 +147,7 @@ export const es: LangContent = {
       },
       {
         q: '¿Cómo se paga?',
-        a: 'La forma y la fecha de pago están en la orden de transporte. Normalmente se paga una parte al reservar el vehículo y el resto tras la entrega.',
+        a: 'La forma de pago se fija en la orden de transporte. El pago completo se realiza antes de empezar la descarga. El gestor puede pedir un anticipo para reservar el vehículo.',
       },
       {
         q: '¿Puedo pedir también mozos?',
@@ -1161,7 +1161,7 @@ export const es: LangContent = {
             'Recogemos la mercancía del proveedor, la revisamos y, si hace falta, la agrupamos en un almacén en China',
             'La enviamos por mar o aire',
             'Aduana en Ucrania: declaración, códigos arancelarios, pago de tasas',
-            'Entregamos en su almacén o dirección, pago del resto al recibir',
+            'Entregamos en su almacén o dirección, pago completo antes de la descarga',
           ],
         },
       ],

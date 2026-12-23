@@ -30,6 +30,7 @@ export const fr: LangContent = {
     },
     routesHead: { route: 'Trajet', km: 'Distance', bus: 'Fourgon jusqu\'à 2 t', fura: 'Semi-remorque 22 t' },
     langSwitch: 'Langue du site',
+    langNote: 'Nos responsables parlent anglais, espagnol, ukrainien et russe.',
     prev: 'Retour',
     next: 'Suivant',
     theme: 'Thème sombre',
@@ -59,7 +60,7 @@ export const fr: LangContent = {
         { title: 'Chargement', text: 'Le véhicule arrive au chargement à l\'heure convenue. Le chauffeur veille au bon arrimage de la marchandise.' },
         { title: 'Livraison', text: 'Nous vous disons régulièrement où se trouve la marchandise. Nous sommes joignables à tout moment pour régler vite les cas de force majeure et tout problème.' },
       ],
-      note: 'Le paiement complet se fait au déchargement. Un acompte peut être demandé pour réserver le véhicule.',
+      note: 'Le paiement complet est dû avant le début du déchargement. Le responsable peut demander un acompte pour réserver le véhicule.',
     },
     why: {
       eyebrow: 'Pourquoi nous',
@@ -147,7 +148,7 @@ export const fr: LangContent = {
       },
       {
         q: 'Comment se passe le paiement ?',
-        a: 'Le mode et la date de paiement figurent dans l\'ordre de transport. En général, vous payez une partie à la réservation du véhicule et le reste après la livraison.',
+        a: 'Le mode de paiement est fixé dans l’ordre de transport. Le paiement complet est dû avant le début du déchargement. Le responsable peut demander un acompte pour réserver le véhicule.',
       },
       {
         q: 'Puis-je aussi demander des manutentionnaires ?',
@@ -1161,7 +1162,7 @@ export const fr: LangContent = {
             'Nous enlevons la marchandise chez le fournisseur, la contrôlons et la regroupons au besoin dans un entrepôt en Chine',
             'Nous expédions par mer ou par air',
             'Dédouanement en Ukraine : déclaration, codes douaniers, paiement des droits',
-            'Nous livrons à votre entrepôt ou adresse, solde à la réception',
+            'Nous livrons à votre entrepôt ou adresse, paiement complet avant le déchargement',
           ],
         },
       ],

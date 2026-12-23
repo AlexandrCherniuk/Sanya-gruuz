@@ -32,6 +32,7 @@ export const sl: LangContent = {
     },
     routesHead: { route: 'Relacija', km: 'Razdalja', bus: 'Kombi do 2 t', fura: 'Tovornjak 22 t' },
     langSwitch: 'Jezik strani',
+    langNote: 'Naši menedžerji govorijo angleško, špansko, ukrajinsko in rusko.',
     prev: 'Nazaj',
     next: 'Naprej',
     theme: 'Temna tema',
@@ -61,7 +62,7 @@ export const sl: LangContent = {
         { title: 'Prihod vozila', text: 'Vozilo pride na nakladanje ob dogovorjenem času. Voznik poskrbi za zanesljivo pritrditev tovora.' },
         { title: 'Dostava', text: 'Redno vas obveščamo, kje je tovor. Dosegljivi smo vedno, ob vsakem času, da hitro rešimo vsako višjo silo in vsako težavo.' },
       ],
-      note: 'Celotno plačilo ob razkladanju. Za rezervacijo vozila je lahko potrebno predplačilo.',
+      note: 'Celotno plačilo pred začetkom razkladanja. Menedžer lahko prosi za predplačilo za rezervacijo vozila.',
     },
     why: {
       eyebrow: 'Zakaj z nami',
@@ -149,7 +150,7 @@ export const sl: LangContent = {
       },
       {
         q: 'Kako plačam prevoz?',
-        a: 'Način in rok plačila zapišemo v naročilo za prevoz. Običajno del plačate ob rezervaciji vozila, preostanek po dostavi.',
+        a: 'Način plačila zapišemo v naročilu prevoza. Celotno plačilo pred začetkom razkladanja. Menedžer lahko prosi za predplačilo za rezervacijo vozila.',
       },
       {
         q: 'Ali lahko naročim delavce za prenos?',
@@ -1163,7 +1164,7 @@ export const sl: LangContent = {
             'Blago prevzamemo pri dobavitelju, ga preverimo in po potrebi konsolidiramo v skladišču na Kitajskem',
             'Pošljemo ga po morju ali letalsko',
             'Carinjenje v Ukrajini: deklaracija, tarifne oznake, plačilo dajatev',
-            'Dostavimo v skladišče ali na naslov; končni obračun ob prevzemu',
+            'Dostavimo v skladišče ali na naslov; celotno plačilo pred začetkom razkladanja',
           ],
         },
       ],

@@ -391,8 +391,11 @@ function FormIsland({ ctx }: { ctx: Ctx }) {
   const successUrl = url(ctx.lang, 'thanks/')
   const formLang = ctx.lang
   return (
-    <div className="hero-form" data-island="quote" data-lang={formLang} data-success-url={successUrl}>
-      <QuoteForm successUrl={successUrl} lang={formLang} />
+    <div className="hero-aside">
+      <div className="hero-form" data-island="quote" data-lang={formLang} data-success-url={successUrl}>
+        <QuoteForm successUrl={successUrl} lang={formLang} />
+      </div>
+      {ctx.c.ui.langNote ? <p className="lang-note">{ctx.c.ui.langNote}</p> : null}
     </div>
   )
 }

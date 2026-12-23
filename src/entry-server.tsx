@@ -234,6 +234,7 @@ function Contacts({ ctx }: { ctx: Ctx }) {
             <p className="fine">
               {c.ui.location} · {p.hours}
             </p>
+            {c.ui.langNote ? <p className="lang-note">{c.ui.langNote}</p> : null}
           </div>
           <div className="prose">
             <div className="prose-item">

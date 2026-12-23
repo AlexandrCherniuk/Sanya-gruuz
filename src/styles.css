@@ -861,6 +861,17 @@ ol {
 .hero-form {
   position: relative;
 }
+/* Предупреждение о языках менеджеров (pl, sl и новые языки). */
+.lang-note {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
 .strip {
   margin-top: 48px;
   display: grid;

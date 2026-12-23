@@ -30,6 +30,7 @@ export const hu: LangContent = {
     },
     routesHead: { route: 'Útvonal', km: 'Távolság', bus: 'Furgon 2 t-ig', fura: 'Kamion 22 t' },
     langSwitch: 'A honlap nyelve',
+    langNote: 'Menedzsereink angolul, spanyolul, ukránul és oroszul beszélnek.',
     prev: 'Vissza',
     next: 'Tovább',
     theme: 'Sötét téma',
@@ -59,7 +60,7 @@ export const hu: LangContent = {
         { title: 'Felrakodás', text: 'A jármű a megbeszélt időben érkezik a rakodásra. A sofőr gondoskodik az áru biztonságos rögzítéséről.' },
         { title: 'Kézbesítés', text: 'Rendszeresen tájékoztatjuk, hol jár az áru. Bármikor elérhetők vagyunk, hogy gyorsan megoldjunk minden vis maior helyzetet és problémát.' },
       ],
-      note: 'A teljes összeget lerakodáskor kell fizetni. A jármű lefoglalásához előleg lehet szükséges.',
+      note: 'A teljes összeget a lerakodás megkezdése előtt kell kifizetni. A menedzser előleget kérhet a jármű lefoglalásáért.',
     },
     why: {
       eyebrow: 'Miért velünk',
@@ -147,7 +148,7 @@ export const hu: LangContent = {
       },
       {
         q: 'Hogyan kell fizetni?',
-        a: 'A fizetés módja és határideje a fuvarmegbízásban szerepel. Általában egy részt a jármű lefoglalásakor, a többit a kézbesítés után kell fizetni.',
+        a: 'A fizetés módját a fuvarmegbízásban rögzítjük. A teljes összeget a lerakodás megkezdése előtt kell kifizetni. A menedzser előleget kérhet a jármű lefoglalásáért.',
       },
       {
         q: 'Rendelhetek rakodókat is?',
@@ -1161,7 +1162,7 @@ export const hu: LangContent = {
             'Átvesszük az árut a beszállítótól, ellenőrizzük, és szükség esetén egy kínai raktárban összevonjuk',
             'Tengeren vagy légi úton feladjuk',
             'Vámkezelés Ukrajnában: nyilatkozat, vámtarifaszámok, vámok befizetése',
-            'Leszállítjuk a raktárába vagy a címére, a végösszeget átvételkor kell fizetni',
+            'Leszállítjuk a raktárába vagy a címére, a teljes összeget a lerakodás előtt kell kifizetni',
           ],
         },
       ],

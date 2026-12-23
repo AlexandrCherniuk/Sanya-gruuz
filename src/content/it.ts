@@ -30,6 +30,7 @@ export const it: LangContent = {
     },
     routesHead: { route: 'Tratta', km: 'Distanza', bus: 'Furgone fino a 2 t', fura: 'Bilico 22 t' },
     langSwitch: 'Lingua del sito',
+    langNote: 'I nostri manager parlano inglese, spagnolo, ucraino e russo.',
     prev: 'Indietro',
     next: 'Avanti',
     theme: 'Tema scuro',
@@ -59,7 +60,7 @@ export const it: LangContent = {
         { title: 'Carico', text: 'Il mezzo arriva al carico all\'ora concordata. L\'autista provvede a fissare la merce in modo sicuro.' },
         { title: 'Consegna', text: 'La informiamo regolarmente su dove si trova la merce. Siamo sempre raggiungibili per risolvere in fretta cause di forza maggiore e qualsiasi problema.' },
       ],
-      note: 'L\'intero pagamento avviene allo scarico. Per prenotare il mezzo può essere richiesto un acconto.',
+      note: "L'intero pagamento va effettuato prima dell'inizio dello scarico. Il manager può chiedere un acconto per prenotare il mezzo.",
     },
     why: {
       eyebrow: 'Perché noi',
@@ -147,7 +148,7 @@ export const it: LangContent = {
       },
       {
         q: 'Come si paga?',
-        a: 'Modalità e scadenza del pagamento sono nell\'ordine di trasporto. Di solito si paga una parte alla prenotazione del mezzo e il resto dopo la consegna.',
+        a: "Il metodo di pagamento è indicato nell'ordine di trasporto. L'intero pagamento va effettuato prima dell'inizio dello scarico. Il manager può chiedere un acconto per prenotare il mezzo.",
       },
       {
         q: 'Posso chiedere anche i facchini?',
@@ -1161,7 +1162,7 @@ export const it: LangContent = {
             'Ritiriamo la merce dal fornitore, la controlliamo e se serve la raggruppiamo in un magazzino in Cina',
             'Spediamo via mare o aereo',
             'Sdoganamento in Ucraina: dichiarazione, codici doganali, pagamento dei dazi',
-            'Consegniamo in magazzino o al suo indirizzo, saldo al ritiro',
+            'Consegniamo in magazzino o al suo indirizzo, pagamento completo prima dello scarico',
           ],
         },
       ],

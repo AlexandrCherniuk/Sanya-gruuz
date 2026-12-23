@@ -144,6 +144,8 @@ export type LangContent = {
     routesHead: { route: string; km: string; bus: string; fura: string }
     /** Подпись переключателя языков для экранных читалок. */
     langSwitch: string
+    /** Предупреждение о языках менеджеров: возле формы и на странице контактов. Нет — не показываем. */
+    langNote?: string
     /** Кнопки листания ленты (клиенты). */
     prev: string
     next: string

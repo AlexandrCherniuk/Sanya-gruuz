@@ -32,6 +32,7 @@ export const de: LangContent = {
     },
     routesHead: { route: 'Strecke', km: 'Entfernung', bus: 'Transporter bis 2 t', fura: 'Sattelzug 22 t' },
     langSwitch: 'Sprache der Website',
+    langNote: 'Unsere Manager sprechen Englisch, Spanisch, Ukrainisch und Russisch.',
     prev: 'Zurück',
     next: 'Weiter',
     theme: 'Dunkles Design',
@@ -61,7 +62,7 @@ export const de: LangContent = {
         { title: 'Abholung', text: 'Das Fahrzeug kommt zur vereinbarten Zeit zum Beladen. Der Fahrer sorgt für eine zuverlässige Ladungssicherung.' },
         { title: 'Lieferung', text: 'Wir informieren Sie regelmäßig, wo Ihre Fracht ist. Wir sind jederzeit erreichbar, um höhere Gewalt und jedes Problem schnell zu lösen.' },
       ],
-      note: 'Die vollständige Zahlung erfolgt bei der Entladung. Für die Reservierung des Fahrzeugs kann eine Anzahlung nötig sein.',
+      note: 'Die vollständige Zahlung ist vor Beginn der Entladung fällig. Der Manager kann eine Anzahlung für die Reservierung des Fahrzeugs verlangen.',
     },
     why: {
       eyebrow: 'Warum mit uns',
@@ -149,7 +150,7 @@ export const de: LangContent = {
       },
       {
         q: 'Wie bezahle ich?',
-        a: 'Zahlungsart und Fristen stehen im Transportauftrag. In der Regel zahlen Sie einen Teil bei der Reservierung des Fahrzeugs und den Rest nach der Lieferung.',
+        a: 'Die Zahlungsart legen wir im Transportauftrag fest. Die vollständige Zahlung ist vor Beginn der Entladung fällig. Der Manager kann eine Anzahlung für die Reservierung des Fahrzeugs verlangen.',
       },
       {
         q: 'Kann ich Ladehelfer dazubuchen?',
@@ -1163,7 +1164,7 @@ export const de: LangContent = {
             'Wir holen die Ware beim Lieferanten ab, prüfen sie und fassen sie bei Bedarf in einem Lager in China zusammen',
             'Wir verschicken per See oder Luft',
             'Zollabfertigung in der Ukraine: Anmeldung, Zolltarifnummern, Abgaben',
-            'Wir liefern an Ihr Lager oder Ihre Adresse, die Restzahlung erfolgt bei Erhalt',
+            'Wir liefern an Ihr Lager oder Ihre Adresse, die vollständige Zahlung erfolgt vor Beginn der Entladung',
           ],
         },
       ],

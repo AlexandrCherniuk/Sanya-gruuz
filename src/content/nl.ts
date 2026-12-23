@@ -30,6 +30,7 @@ export const nl: LangContent = {
     },
     routesHead: { route: 'Route', km: 'Afstand', bus: 'Bestelbus tot 2 t', fura: 'Trekker met oplegger 22 t' },
     langSwitch: 'Taal van de site',
+    langNote: 'Onze managers spreken Engels, Spaans, Oekraïens en Russisch.',
     prev: 'Terug',
     next: 'Verder',
     theme: 'Donker thema',
@@ -59,7 +60,7 @@ export const nl: LangContent = {
         { title: 'Laden', text: 'Het voertuig komt op de afgesproken tijd laden. De chauffeur zorgt dat de lading goed vastzit.' },
         { title: 'Levering', text: 'We laten u regelmatig weten waar de lading is. We zijn altijd bereikbaar om overmacht en elk probleem snel op te lossen.' },
       ],
-      note: 'U betaalt het volledige bedrag bij het lossen. Om het voertuig te reserveren kan een aanbetaling nodig zijn.',
+      note: 'U betaalt het volledige bedrag vóór het begin van het lossen. De manager kan om een aanbetaling vragen om het voertuig te reserveren.',
     },
     why: {
       eyebrow: 'Waarom wij',
@@ -147,7 +148,7 @@ export const nl: LangContent = {
       },
       {
         q: 'Hoe betaal ik?',
-        a: 'Betaalwijze en betaaldatum staan in de transportopdracht. Meestal betaalt u een deel bij het reserveren van het voertuig en de rest na levering.',
+        a: 'De betaalwijze leggen we vast in de transportopdracht. U betaalt het volledige bedrag vóór het begin van het lossen. De manager kan om een aanbetaling vragen om het voertuig te reserveren.',
       },
       {
         q: 'Kan ik ook sjouwers bestellen?',
@@ -1161,7 +1162,7 @@ export const nl: LangContent = {
             'We halen de goederen op bij de leverancier, controleren ze en bundelen ze zo nodig in een magazijn in China',
             'We versturen over zee of door de lucht',
             'Inklaring in Oekraïne: aangifte, goederencodes, betaling van de heffingen',
-            'We leveren in uw magazijn of op uw adres, restbetaling bij ontvangst',
+            'We leveren in uw magazijn of op uw adres, volledige betaling vóór het lossen',
           ],
         },
       ],

@@ -30,6 +30,7 @@ export const cs: LangContent = {
     },
     routesHead: { route: 'Trasa', km: 'Vzdálenost', bus: 'Dodávka do 2 t', fura: 'Kamion 22 t' },
     langSwitch: 'Jazyk webu',
+    langNote: 'Naši manažeři mluví anglicky, španělsky, ukrajinsky a rusky.',
     prev: 'Zpět',
     next: 'Dále',
     theme: 'Tmavý režim',
@@ -59,7 +60,7 @@ export const cs: LangContent = {
         { title: 'Přistavení', text: 'Vozidlo přijede k nakládce v domluvený čas. Řidič zajistí spolehlivé upevnění nákladu.' },
         { title: 'Doručení', text: 'Pravidelně vás informujeme, kde náklad je. Jsme k zastižení kdykoli, abychom rychle vyřešili vyšší moc i jakýkoli problém.' },
       ],
-      note: 'Celá platba probíhá při vykládce. Pro rezervaci vozidla může být potřeba záloha.',
+      note: 'Celá platba před zahájením vykládky. Manažer může požádat o zálohu za rezervaci vozidla.',
     },
     why: {
       eyebrow: 'Proč s námi',
@@ -147,7 +148,7 @@ export const cs: LangContent = {
       },
       {
         q: 'Jak se platí?',
-        a: 'Způsob a termín platby jsou v přepravní objednávce. Obvykle zaplatíte část při rezervaci vozidla a zbytek po doručení.',
+        a: 'Způsob platby uvádíme v přepravní objednávce. Celá platba před zahájením vykládky. Manažer může požádat o zálohu za rezervaci vozidla.',
       },
       {
         q: 'Můžu si objednat i nakladače?',
@@ -1161,7 +1162,7 @@ export const cs: LangContent = {
             'Zboží vyzvedneme u dodavatele, zkontrolujeme a případně sloučíme ve skladu v Číně',
             'Odešleme po moři nebo letecky',
             'Celní odbavení na Ukrajině: prohlášení, celní kódy, platba poplatků',
-            'Doručíme do vašeho skladu nebo na adresu, doplatek při převzetí',
+            'Doručíme do vašeho skladu nebo na adresu, celá platba před zahájením vykládky',
           ],
         },
       ],
