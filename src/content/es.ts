@@ -126,7 +126,7 @@ export const es: LangContent = {
     eyebrow: 'Carretera · Aire · Mar',
     h1: 'Transporte de mercancías',
     h1Accent: 'por Ucrania y al extranjero',
-    lead: 'Encontramos un vehículo para su carga y lo enviamos a cualquier lugar en 2 horas. Viajamos por toda Ucrania y Europa, traemos carga por mar y aire desde Asia y EE. UU. y tramitamos la aduana.',
+    lead: 'Encontramos un vehículo para su carga y lo enviamos al punto de carga en 2 horas, esté donde esté. Viajamos por toda Ucrania y Europa, traemos carga por mar y aire desde Asia y EE. UU. y tramitamos la aduana.',
     bullets: ['Furgoneta desde 1,2 €/km, tráiler desde 1,5 €/km en Europa', 'Vehículo completo o grupaje en su dirección', 'Gestor disponible las 24 horas', 'Condiciones escritas en la orden'],
     faq: [
       {

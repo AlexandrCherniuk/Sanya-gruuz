@@ -127,7 +127,7 @@ export const fr: LangContent = {
     eyebrow: 'Route · Air · Mer',
     h1: 'Transport de marchandises',
     h1Accent: 'en Ukraine et à l\'étranger',
-    lead: 'Nous trouvons le véhicule adapté et l\'envoyons partout en 2 heures. Nous roulons dans toute l\'Ukraine et l\'Europe, transportons par mer et par air depuis l\'Asie et les États-Unis et nous chargeons du dédouanement.',
+    lead: 'Nous trouvons le véhicule adapté et l\'envoyons en 2 heures sur votre lieu de chargement, où qu\'il soit. Nous roulons dans toute l\'Ukraine et l\'Europe, transportons par mer et par air depuis l\'Asie et les États-Unis et nous chargeons du dédouanement.',
     bullets: ['Fourgon dès 1,2 €/km, semi-remorque dès 1,5 €/km en Europe', 'Véhicule dédié ou groupage dans votre direction', 'Logisticien joignable 24 heures sur 24', 'Conditions inscrites dans l\'ordre'],
     faq: [
       {

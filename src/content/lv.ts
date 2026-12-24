@@ -127,7 +127,7 @@ export const lv: LangContent = {
     eyebrow: 'Pa ceļu · Pa gaisu · Pa jūru',
     h1: 'Kravu pārvadājumi',
     h1Accent: 'Ukrainā un uz ārzemēm',
-    lead: 'Atradīsim transportu jūsu kravai un 2 stundu laikā nosūtīsim to uz jebkuru vietu. Braucam pa visu Ukrainu un Eiropu, pa jūru un gaisu vedam no Āzijas un ASV un nokārtojam muitu.',
+    lead: 'Atradīsim transportu jūsu kravai un 2 stundu laikā nosūtīsim to uz iekraušanas vietu, lai kur tā atrastos. Braucam pa visu Ukrainu un Eiropu, pa jūru un gaisu vedam no Āzijas un ASV un nokārtojam muitu.',
     bullets: ['Furgons no 1,2 €/km, vilcējs no 1,5 €/km Eiropā', 'Atsevišķs transports vai daļēja krava jūsu virzienā', 'Speciālists sasniedzams 24 stundas diennaktī', 'Nosacījumi ierakstīti pasūtījumā'],
     faq: [
       {
@@ -156,7 +156,7 @@ export const lv: LangContent = {
       },
       {
         q: 'Vai varu braukt kopā ar kravu?',
-        a: 'Jā, furgonos un kravas auto parasti ir vieta pasažierim. Norādiet to pieprasījumā, lai izvēlamies piemērotu transportu.',
+        a: 'Jā, furgonos un kravas auto parasti ir vieta pasažierim. Norādiet to pieprasījumā, lai varētu izvēlēties piemērotu transportu.',
       },
       {
         q: 'Vai braucat arī ārpus Ukrainas?',

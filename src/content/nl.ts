@@ -58,7 +58,7 @@ export const nl: LangContent = {
         { title: 'Aanvraag', text: 'Vul het formulier in, bel of schrijf: waarvandaan, waarheen en wat we vervoeren.' },
         { title: 'Offerte en opdracht', text: 'De logistiek medewerker kiest voertuig en route en noemt de prijs. De voorwaarden leggen we vast in de transportopdracht.' },
         { title: 'Laden', text: 'Het voertuig komt op de afgesproken tijd laden. De chauffeur zorgt dat de lading goed vastzit.' },
-        { title: 'Levering', text: 'We laten u regelmatig weten waar de lading is. We zijn altijd bereikbaar om overmacht en elk probleem snel op te lossen.' },
+        { title: 'Levering', text: 'We laten u regelmatig weten waar de lading is. We zijn altijd bereikbaar om bij overmacht en elk probleem snel in te grijpen.' },
       ],
       note: 'U betaalt het volledige bedrag vóór het begin van het lossen. De manager kan om een aanbetaling vragen om het voertuig te reserveren.',
     },
@@ -127,7 +127,7 @@ export const nl: LangContent = {
     eyebrow: 'Weg · Lucht · Zee',
     h1: 'Goederenvervoer',
     h1Accent: 'binnen Oekraïne en naar het buitenland',
-    lead: 'We vinden een voertuig voor uw lading en sturen het binnen 2 uur overal heen. We rijden door heel Oekraïne en Europa, vervoeren over zee en door de lucht uit Azië en de VS en regelen de inklaring.',
+    lead: 'We vinden een voertuig voor uw lading en sturen het binnen 2 uur naar de laadplaats, waar die ook is. We rijden door heel Oekraïne en Europa, vervoeren over zee en door de lucht uit Azië en de VS en regelen de inklaring.',
     bullets: ['Bestelbus vanaf 1,2 €/km, trailer vanaf 1,5 €/km in Europa', 'Eigen voertuig of deellading in uw richting', '24 uur per dag bereikbaar', 'Voorwaarden vast in de opdracht'],
     faq: [
       {

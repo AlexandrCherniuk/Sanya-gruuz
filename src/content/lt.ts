@@ -127,7 +127,7 @@ export const lt: LangContent = {
     eyebrow: 'Keliu · Oru · Jūra',
     h1: 'Krovinių vežimas',
     h1Accent: 'Ukrainoje ir į užsienį',
-    lead: 'Rasime transportą jūsų kroviniui ir per 2 valandas išsiųsime jį bet kur. Važiuojame po visą Ukrainą ir Europą, jūra ir oru vežame iš Azijos ir JAV, sutvarkome muitinės formalumus.',
+    lead: 'Rasime transportą jūsų kroviniui ir per 2 valandas išsiųsime jį į pakrovimo vietą, kad ir kur ji būtų. Važiuojame po visą Ukrainą ir Europą, jūra ir oru vežame iš Azijos ir JAV, sutvarkome muitinės formalumus.',
     bullets: ['Furgonas nuo 1,2 €/km, vilkikas nuo 1,5 €/km Europoje', 'Atskiras transportas arba dalinis krovinys jūsų kryptimi', 'Vadybininkas pasiekiamas 24 valandas per parą', 'Sąlygos įrašytos užsakyme'],
     faq: [
       {
@@ -1568,7 +1568,7 @@ export const lt: LangContent = {
   thanksPage: {
     meta: { title: 'Ačiū už užklausą', description: 'Užklausa gauta.' },
     h1: 'Ačiū, gavome jūsų užklausą',
-    lead: 'Vadybininkas jums paskambins, patikslins detales ir pasakys kainą. Jei skubu, skambinkite arba rašykite.',
+    lead: 'Vadybininkas jums paskambins, patikslins detales ir pasakys kainą. Jei skuba, skambinkite arba rašykite.',
     next: 'Kas toliau',
   },
 }

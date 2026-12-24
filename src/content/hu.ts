@@ -127,7 +127,7 @@ export const hu: LangContent = {
     eyebrow: 'Közút · Légi · Tengeri',
     h1: 'Árufuvarozás',
     h1Accent: 'Ukrajnán belül és külföldre',
-    lead: 'Megtaláljuk az árujához illő járművet, és 2 órán belül bárhová odaküldjük. Egész Ukrajnában és Európában fuvarozunk, tengeren és légi úton szállítunk Ázsiából és az USA-ból, és intézzük a vámkezelést.',
+    lead: 'Megtaláljuk az árujához illő járművet, és 2 órán belül a felrakodás helyére küldjük, bárhol is legyen. Egész Ukrajnában és Európában fuvarozunk, tengeren és légi úton szállítunk Ázsiából és az USA-ból, és intézzük a vámkezelést.',
     bullets: ['Európában furgon 1,2 €/km-től, kamion 1,5 €/km-től', 'Önálló jármű vagy részrakomány az Ön irányába', 'Logisztikus a nap 24 órájában', 'A feltételek a megbízásban rögzítve'],
     faq: [
       {

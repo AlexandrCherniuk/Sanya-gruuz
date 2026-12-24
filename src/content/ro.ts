@@ -129,7 +129,7 @@ export const ro: LangContent = {
     eyebrow: 'Rutier · Aerian · Maritim',
     h1: 'Transport de marfă',
     h1Accent: 'în Ucraina și în străinătate',
-    lead: 'Alegem vehiculul potrivit pentru marfa dvs. și îl aducem în 2 ore în orice loc. Transportăm în toată Ucraina și în Europa, aducem marfă pe mare și cu avionul din Asia și SUA și ne ocupăm de vămuire.',
+    lead: 'Alegem vehiculul potrivit pentru marfa dvs. și îl trimitem în 2 ore la locul de încărcare, oriunde s-ar afla. Transportăm în toată Ucraina și în Europa, aducem marfă pe mare și cu avionul din Asia și SUA și ne ocupăm de vămuire.',
     bullets: ['Dubă de la 1,2 €/km, camion de la 1,5 €/km în Europa', 'Vehicul dedicat sau grupaj în direcția dvs.', 'Logistician disponibil 24/7', 'Condiții trecute în comandă'],
     faq: [
       {

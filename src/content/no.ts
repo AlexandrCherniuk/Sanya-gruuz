@@ -58,7 +58,7 @@ export const no: LangContent = {
         { title: 'Forespørsel', text: 'Fyll ut skjemaet, ring eller skriv: hvor fra, hvor til og hva vi skal kjøre.' },
         { title: 'Tilbud og oppdrag', text: 'Logistikeren velger kjøretøy og rute og gir deg prisen. Vilkårene skriver vi inn i transportoppdraget.' },
         { title: 'Lasting', text: 'Kjøretøyet kommer til lasting til avtalt tid. Sjåføren sørger for at godset er godt sikret.' },
-        { title: 'Levering', text: 'Vi forteller deg jevnlig hvor godset er. Vi er alltid tilgjengelige for å løse force majeure og alle problemer raskt.' },
+        { title: 'Levering', text: 'Vi forteller deg jevnlig hvor godset er. Vi er alltid tilgjengelige for å håndtere force majeure og alle problemer raskt.' },
       ],
       note: 'Hele beløpet skal betales før lossingen starter. Medarbeideren vår kan be om forskudd for å reservere kjøretøyet.',
     },
@@ -94,7 +94,7 @@ export const no: LangContent = {
     faq: { eyebrow: 'Spørsmål', title: 'Vanlige spørsmål' },
     clients: {
       eyebrow: 'Hvem vi kjører for',
-      title: 'De stoler på oss med godset sitt',
+      title: 'De betror oss godset sitt',
       sub: 'Vi kjører for store selskaper, små bedrifter og privatpersoner. Til alt gods finner vi riktig kjøretøy og den beste ruten.',
       logosTitle: 'Blant kundene våre',
       items: [
