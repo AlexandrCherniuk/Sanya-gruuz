@@ -464,7 +464,7 @@ export const lv: LangContent = {
       },
       card: { icon: 'truck', title: 'Kravas auto 5–10 t', text: 'Komerckravas, paletes, iekārtas', price: 'no 1,7 €/km' },
       h1: 'Pārvadājumi ar 5 un 10 tonnu kravas auto',
-      lead: 'Vidēji kravas auto uzņēmumiem: preču partijas, paletes, iekārtas, būvmateriāli. Virsbūvi izvēlamies pēc kravas un iekraušanas veida.',
+      lead: 'Vidējas kravnesības auto uzņēmumiem: preču partijas, paletes, iekārtas, būvmateriāli. Virsbūvi izvēlamies pēc kravas un iekraušanas veida.',
       bullets: ['Līdz 10 t un līdz 50 m³', 'Tents, izotermisks, hidrolifts', 'Iekraušana no augšas, sāna, aizmugures'],
       priceFrom: 'no 1,7 €/km',
       intro: {
@@ -977,7 +977,7 @@ export const lv: LangContent = {
       faq: [
         {
           q: 'Vai dažādus pārtikas produktus var vest kopā?',
-          a: 'Tikai tad, ja tiem vajadzīga vienāda temperatūra un tie nenodod smaržas. Pieprasījumā norādiet, kādas ir preces.',
+          a: 'Tikai tad, ja tiem vajadzīga vienāda temperatūra un nepārņem cits cita smaržas. Pieprasījumā norādiet, kādas ir preces.',
         },
         {
           q: 'Vai pārtikai vajadzīgi dokumenti?',

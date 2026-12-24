@@ -747,12 +747,12 @@ export const sv: LangContent = {
       meta: {
         title: 'Flytt inom Ukraina och till Europa',
         description:
-          'Komplett flytt: skåpbil 15–20 m³, bärare från 6 €/h, packning, till en annan stad eller utomlands. Eget fordon från 1,3 €/km.',
+          'Komplett flytt: skåpbil 15–20 m³, bärare från 6 €/tim, packning, till en annan stad eller utomlands. Eget fordon från 1,3 €/km.',
       },
       card: { icon: 'moving', title: 'Flytt', text: 'Bostad, kontor, annan stad eller utomlands', price: 'från 1,3 €/km' },
       h1: 'Flytt av bostäder och kontor',
       lead: 'Vi kör dina saker, möbler och vitvaror till en annan stad eller ett annat land. På begäran bärare, packning och nedmontering av möbler.',
-      bullets: ['Eget fordon från 1,3 €/km', 'Bärare från 6 €/h', 'Inom Ukraina och till Europa'],
+      bullets: ['Eget fordon från 1,3 €/km', 'Bärare från 6 €/tim', 'Inom Ukraina och till Europa'],
       priceFrom: 'från 1,3 €/km',
       intro: {
         title: 'Flytta utan bekymmer',
@@ -878,7 +878,7 @@ export const sv: LangContent = {
       meta: {
         title: 'Godstransport i Kyjiv: stad, omnejd, hela Ukraina',
         description:
-          'Transport i Kyjiv med omnejd: skåpbil från 8 €/h, bärare, flytt. Från Kyjiv till hela Ukraina från 1,3 €/km. Hämtning i alla stadsdelar.',
+          'Transport i Kyjiv med omnejd: skåpbil från 8 €/tim, bärare, flytt. Från Kyjiv till hela Ukraina från 1,3 €/km. Hämtning i alla stadsdelar.',
       },
       card: { icon: 'city', title: 'Transport i Kyjiv', text: 'Staden, omnejden och resor från Kyjiv', price: 'från 8 €/tim' },
       h1: 'Godstransport i Kyjiv',

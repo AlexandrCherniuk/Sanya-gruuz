@@ -173,7 +173,7 @@ export const it: LangContent = {
       specs: [
         { label: 'Portata', value: '1–2 t' },
         { label: 'Volume', value: 'fino a 20 m³' },
-        { label: 'Vano di carico, L×L×H', value: 'fino a 4,8×2,2×2,2 m' },
+        { label: 'Vano di carico, L×l×H', value: 'fino a 4,8×2,2×2,2 m' },
         { label: 'Pallet', value: 'fino a 8–10' },
       ],
       price: 'da 1,3 €/km',
@@ -185,7 +185,7 @@ export const it: LangContent = {
       specs: [
         { label: 'Portata', value: 'fino a 5 t' },
         { label: 'Volume', value: 'fino a 36–45 m³' },
-        { label: 'Vano di carico, L×L×H', value: 'fino a 7,2×2,45×2,5 m' },
+        { label: 'Vano di carico, L×l×H', value: 'fino a 7,2×2,45×2,5 m' },
         { label: 'Pallet', value: 'fino a 15–18' },
       ],
       price: 'da 1,7 €/km',
@@ -197,7 +197,7 @@ export const it: LangContent = {
       specs: [
         { label: 'Portata', value: 'fino a 10 t' },
         { label: 'Volume', value: 'fino a 50 m³' },
-        { label: 'Vano di carico, L×L×H', value: 'fino a 9×2,45×2,7 m' },
+        { label: 'Vano di carico, L×l×H', value: 'fino a 9×2,45×2,7 m' },
         { label: 'Pallet', value: 'fino a 22' },
       ],
       price: 'da 2,1 €/km',
@@ -209,7 +209,7 @@ export const it: LangContent = {
       specs: [
         { label: 'Portata', value: 'fino a 22 t' },
         { label: 'Volume', value: '86–92 m³' },
-        { label: 'Vano di carico, L×L×H', value: '13,6×2,45×2,7 m' },
+        { label: 'Vano di carico, L×l×H', value: '13,6×2,45×2,7 m' },
         { label: 'Pallet', value: 'fino a 33–34' },
       ],
       price: 'da 1,5 €/km',

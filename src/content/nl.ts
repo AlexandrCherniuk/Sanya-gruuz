@@ -1286,7 +1286,7 @@ export const nl: LangContent = {
       priceFrom: 'vanaf 400 €',
       cargo: {
         title: 'Wat we vervoeren',
-        items: ['Goederen op pallets', 'Machines', 'Meubels', 'Bouwmaterialen', 'Persoonlijke spullen', 'Auto\'s en machines'],
+        items: ['Goederen op pallets', 'Apparatuur', 'Meubels', 'Bouwmaterialen', 'Persoonlijke spullen', 'Auto\'s en machines'],
       },
       sections: [
         {

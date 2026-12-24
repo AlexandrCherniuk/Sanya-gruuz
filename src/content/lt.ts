@@ -410,7 +410,7 @@ export const lt: LangContent = {
       intro: {
         title: 'Furgonas mažiems kroviniams',
         paragraphs: [
-          'Kroviniams iki 2 tonų furgonas pasirenkamas dažniausiai. Jis greitas kelyje, lengvai privažiuoja kieme ir prie laiptinės, o 20 m³ užtenka butui perkraustyti ar prekių siuntai į parduotuvę.',
+          'Kroviniams iki 2 tonų furgonas pasirenkamas dažniausiai. Jis greitas kelyje, lengvai įvažiuoja į kiemą ir privažiuoja prie laiptinės, o 20 m³ užtenka butui perkraustyti ar prekių siuntai į parduotuvę.',
           'Transportas atvyksta jūsų adresu, vairuotojas pritvirtina krovinį diržais ir be perkrovimo važiuoja tiesiai į vietą. Prireikus kabinoje važiuoja lydintis asmuo, o krauti atvyksta krovikai.',
         ],
       },
@@ -817,7 +817,7 @@ export const lt: LangContent = {
       sections: [
         {
           title: 'Kam tinka',
-          items: ['Kelios paletės ar dėžės', 'Nedidelis persikraustymas', 'Reguliarūs maži tiekimai', 'Kai data neskubi'],
+          items: ['Kelios paletės ar dėžės', 'Nedidelis persikraustymas', 'Reguliarūs maži tiekimai', 'Kai laikas nespaudžia'],
         },
         {
           title: 'Į ką atsižvelgti',
@@ -926,7 +926,7 @@ export const lt: LangContent = {
         },
         {
           q: 'Ar galiu gauti transportą šiandien?',
-          a: 'Dažnai taip, jei yra laisvo. Kad tikrai gautumėte norimu laiku, rezervuokite iš anksto.',
+          a: 'Dažnai taip, jei yra laisvas transportas. Kad tikrai gautumėte norimu laiku, rezervuokite iš anksto.',
         },
         {
           q: 'Ar dirbate ir Kyjivo srityje?',

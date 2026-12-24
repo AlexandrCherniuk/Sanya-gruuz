@@ -540,7 +540,7 @@ export const fi: LangContent = {
       sections: [
         {
           title: 'Puoliperävaunu vai tandem',
-          text: 'Tavallinen puoliperävaunu on 13,6 m pitkä ja vetää 86–92 m³. Jos tavara on kevyttä mutta tilaa vievää, tandem kannattaa: kaksi 7,7 m:n kuormatilaa antavat enintään 120 m³.',
+          text: 'Tavallinen puoliperävaunu on 13,6 m pitkä, ja siihen mahtuu 86–92 m³. Jos tavara on kevyttä mutta tilaa vievää, tandem kannattaa: kaksi 7,7 m:n kuormatilaa antavat enintään 120 m³.',
         },
         {
           title: 'Lastaustavat',
@@ -889,7 +889,7 @@ export const fi: LangContent = {
         title: 'Pakettiauto Kiovassa',
         paragraphs: [
           'Kaupungissa laskemme tunneittain: vähintään 2 tuntia, sen jälkeen maksat toteutuneesta ajasta. Kaupungin ulkopuolella on kilometrihinta.',
-          'Ajamme Dneprin molemmilla rannoilla ja Brovaryyn, Irpiniin, Butšaan, Vyšneveen, Boryspiliin ja muihin lähialueen kaupunkeihin. Ajoissa Kiovasta muihin kaupunkeihin ovat voimassa tavalliset Ukrainan hintamme.',
+          'Ajamme Dneprin molemmilla rannoilla ja Brovaryyn, Irpiniin, Butšaan, Vyšneveen, Boryspiliin ja muihin lähialueen kaupunkeihin. Kuljetuksiin Kiovasta muihin kaupunkeihin sovelletaan tavallisia Ukrainan hintojamme.',
         ],
       },
       cargo: {
