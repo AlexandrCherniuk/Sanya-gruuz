@@ -1251,7 +1251,7 @@ export const et: LangContent = {
       bullets: ['Alates 14 päevast Hiinast', 'Hind kilogrammi kohta', 'Tollivormistus'],
       cargo: {
         title: 'Mida lennukiga veetakse',
-        items: ['Elektroonika', 'Varuosad', 'Kaubanäidised', 'Meditsiinitooted', 'Riided ja aksessuaarid', 'Kiired varuosad'],
+        items: ['Elektroonika', 'Varuosad', 'Kaubanäidised', 'Meditsiinitooted', 'Riided ja aksessuaarid', 'Kiireloomulised detailid'],
       },
       sections: [
         {
