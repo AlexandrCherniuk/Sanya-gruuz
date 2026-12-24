@@ -355,7 +355,7 @@ export const tr: LangContent = {
       meta: {
         title: 'Uluslararası taşıma: Ukrayna – Avrupa, Asya, ABD',
         description:
-          'Türkiye ve Avrupa\'dan Ukrayna\'ya ve geri taşıma, Avrupa içi seferler, Asya ve ABD\'den deniz ve hava yoluyla ithalat. Komple, parsiyel, konteyner.',
+          'Avrupa\'dan Ukrayna\'ya ve geri taşıma, Avrupa içi seferler, Asya ve ABD\'den deniz ve hava yoluyla ithalat. Komple, parsiyel, konteyner.',
       },
       h1: 'Uluslararası yük taşımacılığı',
       lead: 'Ukrayna\'dan Avrupa\'ya ve geri, Avrupa içinde yük taşıyor, Asya ve ABD\'den deniz veya hava yoluyla mal teslimatını organize ediyoruz.',
@@ -363,7 +363,7 @@ export const tr: LangContent = {
       sections: [
         {
           title: 'Ülkeler',
-          text: 'Türkiye, Polonya, Almanya, Çekya, Slovakya, Macaristan, Romanya, Bulgaristan, Avusturya, Slovenya, Hırvatistan, İtalya, Fransa, İspanya, Hollanda, Belçika, Baltık ülkeleri ve diğerleri. Her güzergâh için aracı ve taşıma şeklini seçeriz.',
+          text: 'Polonya, Almanya, Çekya, Slovakya, Macaristan, Romanya, Bulgaristan, Avusturya, Slovenya, Hırvatistan, İtalya, Fransa, İspanya, Hollanda, Belçika, Baltık ülkeleri ve diğerleri. Her güzergâh için aracı ve taşıma şeklini seçeriz.',
         },
         {
           title: 'Kapıdan kapıya',
@@ -621,7 +621,7 @@ export const tr: LangContent = {
         },
         {
           q: 'Avrupa\'dan makine getirebilir misiniz?',
-          a: 'Evet, lowbed ile Türkiye, Polonya, Almanya ve diğer ülkelerden Ukrayna\'ya taşıyoruz.',
+          a: 'Evet, lowbed ile Polonya, Almanya ve diğer AB ülkelerinden Ukrayna\'ya taşıyoruz.',
         },
       ],
     },
@@ -649,7 +649,7 @@ export const tr: LangContent = {
         },
         {
           title: 'Avrupa\'dan',
-          text: 'Türkiye, Litvanya, Polonya, Almanya ve diğer ülkelerden araç getiriyoruz: müzayededen, bayiden veya şahıstan. Sınır geçişi belgelerinde yardımcı oluruz.',
+          text: 'Litvanya, Polonya, Almanya ve diğer ülkelerden araç getiriyoruz: müzayededen, bayiden veya şahıstan. Sınır geçişi belgelerinde yardımcı oluruz.',
         },
       ],
       prices: {
@@ -772,7 +772,7 @@ export const tr: LangContent = {
         },
         {
           title: 'Yurt dışına taşınma',
-          text: 'Türkiye\'ye, Polonya\'ya, Almanya\'ya, Çekya\'ya, Slovenya\'ya ve diğer Avrupa ülkelerine eşya taşır, sınır belgelerinde yardımcı oluruz. Fiyatı ayrı hesaplarız: ülkeye, hacme ve şekle göre, komple araç veya parsiyel.',
+          text: 'Polonya\'ya, Almanya\'ya, Çekya\'ya, Slovenya\'ya ve diğer Avrupa ülkelerine eşya taşır, sınır belgelerinde yardımcı oluruz. Fiyatı ayrı hesaplarız: ülkeye, hacme ve şekle göre, komple araç veya parsiyel.',
         },
       ],
       prices: {
@@ -1065,7 +1065,7 @@ export const tr: LangContent = {
       meta: {
         title: 'Ukrayna ile Avrupa arasında taşıma',
         description:
-          'Ukrayna ile Türkiye, Polonya, Almanya, Çekya, Slovenya ve diğer ülkeler arasında taşıma. Panelvan 1,30 $/km\'den, tır 1,65 $/km\'den, parsiyel.',
+          'Ukrayna ile Polonya, Almanya, Çekya, Slovenya ve diğer AB ülkeleri arasında taşıma. Panelvan 1,30 $/km\'den, tır 1,65 $/km\'den, parsiyel.',
       },
       card: { icon: 'europe', title: 'Avrupa', text: 'Ukrayna ↔ AB ve Avrupa içi seferler', price: '1,30 $/km’den' },
       h1: 'Ukrayna – Avrupa yük taşımacılığı',
@@ -1086,7 +1086,7 @@ export const tr: LangContent = {
       sections: [
         {
           title: 'Ülkeler',
-          text: 'Türkiye, Almanya, Avusturya, Polonya, Çekya, Slovakya, Macaristan, Slovenya, Hırvatistan, İtalya, Fransa, İspanya, Hollanda, Belçika, Litvanya, Letonya, Estonya, Romanya, Bulgaristan ve diğerleri.',
+          text: 'Almanya, Avusturya, Polonya, Çekya, Slovakya, Macaristan, Slovenya, Hırvatistan, İtalya, Fransa, İspanya, Hollanda, Belçika, Litvanya, Letonya, Estonya, Romanya, Bulgaristan ve diğerleri.',
         },
         {
           title: 'Kapıdan kapıya',
