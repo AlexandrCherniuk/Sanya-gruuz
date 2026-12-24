@@ -328,7 +328,7 @@ export const az: LangContent = {
         },
         {
           title: 'Necə hesablayırıq',
-          text: 'Tarif avtomobil növündən və məsafədən asılıdır. Ümumi məbləğ həmçinin çəki və həcmdən, yükləmə nöqtələrinin sayından, yükləyicilərin lazım olub-olmamasından və marşrutdakı tələbatdan asılıdır. Saytdakı «-dən» tarifləri istiqamət üçündür, dəqiq qiyməti menecer sorğudan sonra deyir.',
+          text: 'Tarif avtomobil növündən və məsafədən asılıdır. Ümumi məbləğ həmçinin çəki və həcmdən, yükləmə nöqtələrinin sayından, yükləyicilərin lazım olub-olmamasından və marşrutdakı tələbatdan asılıdır. Saytdakı «-dən» tarifləri təxminidir, dəqiq qiyməti menecer sorğudan sonra deyir.',
         },
       ],
       faq: [
@@ -560,7 +560,7 @@ export const az: LangContent = {
       faq: [
         {
           q: 'Furaya neçə palet sığır?',
-          a: 'Standart 13,6 m banna 33–34 avropalet, avtoqatara 36–38-ə qədər.',
+          a: 'Standart 13,6 m-lik bana 33–34 avropalet, avtoqatara 36–38-ə qədər.',
         },
         {
           q: 'Bir yerdə yükləyib bir neçə yerdə boşaltmaq olar?',
