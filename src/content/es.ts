@@ -1285,7 +1285,7 @@ export const es: LangContent = {
       priceFrom: 'desde 400 €',
       cargo: {
         title: 'Qué transportamos',
-        items: ['Mercancía en palés', 'Maquinaria', 'Muebles', 'Materiales de construcción', 'Efectos personales', 'Coches y maquinaria'],
+        items: ['Mercancía en palés', 'Equipos', 'Muebles', 'Materiales de construcción', 'Efectos personales', 'Coches y maquinaria'],
       },
       sections: [
         {
