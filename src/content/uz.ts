@@ -471,7 +471,7 @@ export const uz: LangContent = {
         title: 'Biznes uchun yuk mashinalari',
         paragraphs: [
           'Besh va oʻn tonnalik yuk mashinalari biznesning koʻp ehtiyojlarini qoplaydi: omborlarga yetkazib berish, mijozlarga yetkazish, uskunalar va qurilish materiallarini tashish. Narx va sigʻim boʻyicha ular furgon va fura oʻrtasida.',
-          'Kuzovni yukga qarab tanlaymiz: yondan yoki yuqoridan yuklash uchun tent, changsiz qolishi kerak boʻlgan tovarlar uchun furgon, oziq-ovqat uchun izotermik yoki refrijerator kuzov, joyda yuklagich boʻlmasa gidrobort.',
+          'Kuzovni yukka qarab tanlaymiz: yondan yoki yuqoridan yuklash uchun tent, changsiz qolishi kerak boʻlgan tovarlar uchun furgon, oziq-ovqat uchun izotermik yoki refrijerator kuzov, joyda yuklagich boʻlmasa gidrobort.',
         ],
       },
       cargo: {
@@ -1405,7 +1405,7 @@ export const uz: LangContent = {
       },
       card: { icon: 'flag', title: 'Sloveniya', text: 'Lyublyana, Maribor, Koper porti', price: 'soʻrov boʻyicha' },
       h1: 'Yuk tashish Ukraina – Sloveniya',
-      lead: 'Biz Sloveniyada vakolatga egamiz, shuning uchun bu yoʻnalishni ichkaridan bilamiz. Ukraina va Sloveniya oʻrtasida, shuningdek Sloveniya orqali Yevropaning boshqa mamlakatlariga yuk tashiymiz.',
+      lead: 'Sloveniyada vakolatxonamiz bor, shuning uchun bu yoʻnalishni ichkaridan bilamiz. Ukraina va Sloveniya oʻrtasida, shuningdek Sloveniya orqali Yevropaning boshqa mamlakatlariga yuk tashiymiz.',
       bullets: ['Lyublyana, Maribor, Selye, Koper', 'Alohida mashina yoki yigʻma yuk', 'Koper porti orqali yuklar'],
       cargo: {
         title: 'Nima tashiymiz',
