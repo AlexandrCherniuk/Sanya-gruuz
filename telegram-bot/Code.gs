@@ -21,6 +21,8 @@
  *   TG_ADMIN_ID     — id админов через запятую (могут передавать любые заявки)
  *   LEADS_SHEET_ID  — id таблицы «Ліди CR Logistics» (кусок ссылки между /d/ и /edit)
  *   TG_HOOK_KEY     — создаётся сам функцией setup(), руками не трогать
+ *   CRM_URL         — адрес CRM (https://gr-crm…workers.dev). Если задан: заявки берут только в CRM,
+ *                     в карточке вместо «Взяти заявку» кнопка «Відкрити в CRM». Пусто — всё как раньше.
  *   ANTHROPIC_API_KEY — ключ ИИ (console.anthropic.com), необязательно: без него ИИ просто выключен
  *   AI_MODEL, AI_EFFORT, AI_DAILY_LIMIT — необязательно: модель (по умолчанию claude-haiku-5-5, умнее: claude-sonnet-5-5),
  *     глубина раздумий (low / medium / high, по умолчанию medium) и лимит запросов к ИИ в день (400)
@@ -255,7 +257,18 @@ function cardText_(lead) {
   return text;
 }
 
+/** Режим CRM: бот только сообщает о заявке и напоминает, берут заявку в CRM. */
+function crmUrl_() {
+  return String(props_().getProperty('CRM_URL') || '').replace(/\/+$/, '');
+}
+
+/** Ссылка на лид в CRM: своя, если CRM её вернула (lead.crmUrl), иначе главная CRM. */
+function crmLeadUrl_(lead) {
+  return (lead && lead.crmUrl) || crmUrl_();
+}
+
 function keyboard_(lead) {
+  if (crmUrl_()) return { inline_keyboard: [[{ text: '🗂 Відкрити в CRM', url: crmLeadUrl_(lead) }]] };
   if (!lead.mgr) return { inline_keyboard: [[{ text: '🙋 Взяти заявку', callback_data: 'take:' + lead.n }]] };
   var row = [];
   if (!FINAL[lead.status]) row.push({ text: '🔄 Передати', callback_data: 'tr:' + lead.n });
@@ -530,6 +543,13 @@ function onMessage_(m) {
     return safeSend_({ chat_id: m.chat.id, text: 'Цей бот тільки для команди CR Logistics.' });
   }
   if (deep) return showLead_(m.chat.id, '', Number(deep[1]));
+  if (/^\/myid(?:@\w+)?$/i.test(text)) {
+    return safeSend_({
+      chat_id: m.chat.id,
+      text: 'Твій Telegram ID: <code>' + m.from.id + '</code>\nВпиши його у своєму профілі в CRM, щоб нагадування приходили сюди.',
+      parse_mode: 'HTML',
+    });
+  }
   var statCmd = text.match(/^\/(?:stat|stats|статистика)(?:@\w+)?\s*(.*)$/i);
   if (statCmd) {
     if (!isTeam_(m.from.id)) return safeSend_({ chat_id: m.chat.id, text: 'Цей бот тільки для команди CR Logistics.' });
@@ -1426,6 +1446,11 @@ function onButton_(q) {
     if (!lead) return answer_(q, 'Заявку не знайдено (можливо, вже в архіві).', true);
     var me = { id: q.from.id, name: personName_(q.from) };
 
+    if (action === 'take' && crmUrl_()) {
+      refresh_(lead); // старая карточка с кнопкой → сразу ссылка на CRM
+      return answer_(q, 'Заявки тепер беремо в CRM 🙂', true);
+    }
+
     if (action === 'take') {
       if (lead.mgr) return answer_(q, 'Цю заявку вже взяв ' + lead.mgr.name + '.', true);
       lead.mgr = me;
@@ -1950,6 +1975,9 @@ function checkReminders() {
     var name = idOf_(lead) + ' (' + route_(lead) + ')';
     var hours = (now - lead.statusAt) / 3600000;
     var touched = false;
+
+    // В режиме CRM бот не знает, взяли ли заявку, пока CRM не отдаёт статусы — молчим, чтобы не спамить.
+    if (crmUrl_() && !lead.crmStatusAt) return;
 
     if (lead.status === 'new' && !r.new && now - lead.created > REMIND_NEW_MIN * 60000) {
       lead.copies.forEach(function (c) {
