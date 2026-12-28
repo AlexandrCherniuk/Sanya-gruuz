@@ -21,8 +21,10 @@
  *   TG_ADMIN_ID     — id админов через запятую (могут передавать любые заявки)
  *   LEADS_SHEET_ID  — id таблицы «Ліди CR Logistics» (кусок ссылки между /d/ и /edit)
  *   TG_HOOK_KEY     — создаётся сам функцией setup(), руками не трогать
- *   CRM_URL         — адрес CRM (https://gr-crm…workers.dev). Если задан: заявки берут только в CRM,
- *                     в карточке вместо «Взяти заявку» кнопка «Відкрити в CRM». Пусто — всё как раньше.
+ *   CRM_KEY         — ключ CRM (тот же, что в заголовке Authorization). Если задан — режим CRM:
+ *                     копия заявки уходит в CRM, в карточке вместо «Взяти заявку» кнопка «Відкрити в CRM»,
+ *                     напоминания считаются по статусу из CRM, в таблицу «Ліди» новые строки не пишутся.
+ *   CRM_URL         — необязательно: адрес CRM, по умолчанию https://gr-crm.cherniukolexandr.workers.dev
  *   ANTHROPIC_API_KEY — ключ ИИ (console.anthropic.com), необязательно: без него ИИ просто выключен
  *   AI_MODEL, AI_EFFORT, AI_DAILY_LIMIT — необязательно: модель (по умолчанию claude-haiku-5-5, умнее: claude-sonnet-5-5),
  *     глубина раздумий (low / medium / high, по умолчанию medium) и лимит запросов к ИИ в день (400)
@@ -105,7 +107,17 @@ function handleSiteLead_(e) {
     f.langTag = lang;
     f.src = 'сайт' + (lang ? ' ' + lang : '') + (attr.length ? ' · ' + attr.join(' · ') : '');
 
-    createLead_(f);
+    // Режим CRM: номер CR-… создаём заранее, копию шлём в CRM (external_id), потом карточку в группу.
+    var id = newIdLocked_();
+    var crm = null;
+    if (crmOn_()) {
+      try {
+        crm = sendToCrm_(f, id);
+      } catch (err) {
+        console.error(err);
+      }
+    }
+    createLead_(f, id, crm);
     return json_({ ok: true });
   } catch (err) {
     console.error(err);
@@ -162,14 +174,21 @@ function withLock_(fn) {
   }
 }
 
-function createLead_(f) {
+function newIdLocked_() {
+  return withLock_(function () {
+    return newId_(Date.now());
+  });
+}
+
+function createLead_(f, presetId, crm) {
   return withLock_(function () {
     var n = Number(props_().getProperty('LEAD_SEQ') || 0) + 1;
     props_().setProperty('LEAD_SEQ', String(n));
     var now = Date.now();
     var lead = {
       n: n,
-      id: newId_(now),
+      id: presetId || newId_(now),
+      crm: crm || null, // {number: GR-…, url} — что вернула CRM
       f: f,
       status: 'new',
       mgr: null,
@@ -239,7 +258,9 @@ function route_(lead) {
 function cardText_(lead) {
   var st = STATUS[lead.status];
   var text = '🚚 <b>Заявка ' + idOf_(lead) + '</b> · ' + st.icon + ' <b>' + st.label + '</b>\n';
-  text += lead.mgr ? '👷 Взяв: <b>' + esc_(lead.mgr.name) + '</b>' : '👷 Ще ніхто не взяв';
+  if (lead.crm && lead.crm.number) text += '🗂 У CRM: <b>' + esc_(lead.crm.number) + '</b>\n';
+  else if (crmOn_()) text += '⚠️ У CRM не дійшла — внеси вручну\n';
+  text += lead.mgr ? '👷 Взяв: <b>' + esc_(lead.mgr.name) + '</b>' : '👷 Ще ніхто не взяв' + (crmOn_() ? ' (беремо в CRM)' : '');
   text += '\n\n' + bodyHtml_(lead.f) + repeatHtml_(lead.repeat);
   if (lead.log.length) text += '\n\n<i>' + lead.log.slice(-5).map(esc_).join('\n') + '</i>';
   // Коментарі целиком. Не влезают в лимит Telegram (4096) → старые прячем, они все есть в таблице.
@@ -257,18 +278,188 @@ function cardText_(lead) {
   return text;
 }
 
-/** Режим CRM: бот только сообщает о заявке и напоминает, берут заявку в CRM. */
-function crmUrl_() {
-  return String(props_().getProperty('CRM_URL') || '').replace(/\/+$/, '');
+/* ── Режим CRM ── */
+
+var CRM_URL_DEFAULT = 'https://gr-crm.cherniukolexandr.workers.dev';
+
+/** Режим CRM включён, когда в свойствах есть ключ CRM. */
+function crmOn_() {
+  return Boolean(props_().getProperty('CRM_KEY'));
 }
 
-/** Ссылка на лид в CRM: своя, если CRM её вернула (lead.crmUrl), иначе главная CRM. */
+function crmUrl_() {
+  return String(props_().getProperty('CRM_URL') || CRM_URL_DEFAULT).replace(/\/+$/, '');
+}
+
+/** Ссылка на лид в CRM (её вернула CRM при отправке), иначе главная CRM. */
 function crmLeadUrl_(lead) {
-  return (lead && lead.crmUrl) || crmUrl_();
+  return (lead && lead.crm && lead.crm.url) || crmUrl_();
+}
+
+/** Запрос к CRM. Возвращает {code, json}. 5xx и сбой сети — до 3 попыток. */
+function crmFetch_(method, path, body) {
+  var opts = {
+    method: method,
+    headers: { Authorization: 'Bearer ' + props_().getProperty('CRM_KEY') },
+    muteHttpExceptions: true,
+  };
+  if (body) {
+    opts.contentType = 'application/json';
+    opts.payload = JSON.stringify(body);
+  }
+  var last = null;
+  for (var i = 0; i < 3; i++) {
+    try {
+      var res = UrlFetchApp.fetch(crmUrl_() + path, opts);
+      var code = res.getResponseCode();
+      var json = {};
+      try {
+        json = JSON.parse(res.getContentText() || '{}');
+      } catch (err) {
+        json = {};
+      }
+      last = { code: code, json: json };
+      if (code < 500) return last;
+    } catch (err) {
+      console.error('CRM: ' + err);
+      last = { code: 0, json: {} };
+    }
+    if (i < 2) Utilities.sleep(800 * (i + 1));
+  }
+  console.error('CRM ' + path + ': ' + (last && last.code));
+  return last;
+}
+
+/** Копия заявки в CRM. external_id = наш номер CR-…: повтор дубль не создаёт. Возвращает {number, url} или null. */
+function sendToCrm_(f, id) {
+  var r = crmFetch_('post', '/api/leads/intake', {
+    source: 'site',
+    name: f.name || '',
+    phone: f.phone,
+    from: f.from,
+    to: f.to,
+    cargo: f.cargo || '',
+    message: f.date ? 'Дата: ' + f.date : '',
+    extra: { lang: f.lang || '', page: f.page || '', src: f.src || '' },
+    external_id: id,
+  });
+  if (r && r.code === 200 && r.json.ok) return { number: r.json.number || '', url: r.json.url || '' };
+  if (r && r.code === 401) console.error('CRM: неверный CRM_KEY');
+  return null;
+}
+
+/** Этапы CRM → статус карточки бота. */
+var CRM_STAGE_ = {
+  new: ['new', 'Нова'],
+  calculation: ['calc', 'Прорахунок'],
+  price_sent: ['calc', 'Ціну надіслано'],
+  waiting: ['calc', 'Чекаємо відповідь'],
+  carrier_search: ['plan', 'Шукаємо перевізника'],
+  in_transit: ['work', 'В дорозі'],
+  done: ['done', 'Закрита'],
+  frozen: ['lost', 'Заморожена'],
+};
+
+/**
+ * Статусы из CRM для открытых заявок (до 100 за раз). Кто взял, есть ли цена — в lead.crm.
+ * Заявки, которой нет в ответе, в CRM нет: по ней не напоминаем (lead.crm.missing).
+ */
+function syncFromCrm_() {
+  var open = allLeads_().filter(function (l) { return !FINAL[l.status]; });
+  if (!open.length) return;
+  for (var i = 0; i < open.length; i += 100) {
+    var part = open.slice(i, i + 100);
+    var numbers = part.map(function (l) { return (l.crm && l.crm.number) || idOf_(l); });
+    var r = crmFetch_('get', '/api/leads/status?numbers=' + encodeURIComponent(numbers.join(',')));
+    if (!r || r.code !== 200) continue;
+    var list = r.json.leads || r.json.items || (Array.isArray(r.json) ? r.json : []);
+    var byKey = {};
+    list.forEach(function (x) {
+      if (x.number) byKey[x.number] = x;
+      if (x.external_id) byKey[x.external_id] = x;
+    });
+    withLock_(function () {
+      part.forEach(function (l0) {
+        var lead = loadLead_(l0.n);
+        if (!lead) return;
+        var x = byKey[(lead.crm && lead.crm.number) || ''] || byKey[idOf_(lead)];
+        lead.crm = lead.crm || {};
+        if (!x) {
+          lead.crm.missing = true;
+          saveLead_(lead);
+          return;
+        }
+        var wasTaken = Boolean(lead.mgr);
+        lead.crm.missing = false;
+        lead.crm.number = x.number || lead.crm.number;
+        lead.crm.url = x.url || lead.crm.url;
+        lead.crm.stage = x.stage;
+        lead.crm.hasPrice = Boolean(x.has_client_price);
+        lead.crm.takenAt = x.taken_at ? Date.parse(x.taken_at) : 0;
+        var changed = false;
+        if (x.taken && x.taken_by) {
+          var tg = x.taken_by_telegram_id ? String(x.taken_by_telegram_id) : '';
+          if (!lead.mgr || lead.mgr.name !== x.taken_by || String(lead.mgr.id || '') !== tg) {
+            lead.mgr = { id: tg || null, name: String(x.taken_by) };
+            if (!wasTaken) lead.takenAt = lead.crm.takenAt || Date.now();
+            changed = true;
+          }
+        }
+        var st = CRM_STAGE_[x.stage];
+        if (st && st[0] !== lead.status) {
+          if (FINAL[st[0]]) bumpStat_(st[0]);
+          var keep = lead.reminded || {};
+          setStatus_(lead, st[0], 'CRM: ' + st[1]);
+          lead.reminded = keep; // напоминания по CRM не повторяем из-за смены этапа
+          changed = true;
+        }
+        saveLead_(lead);
+        if (changed) refresh_(lead);
+      });
+    });
+  }
+}
+
+/** Напоминания в режиме CRM: 15 мин никто не взял → в группу; 2 часа без цены → в личку тому, кто взял. */
+function crmReminders_(now) {
+  allLeads_().forEach(function (lead) {
+    var c = lead.crm || {};
+    if (!c.stage || c.missing || FINAL[lead.status]) return;
+    var r = lead.reminded || {};
+    var touched = false;
+    var link = { inline_keyboard: [[{ text: '🗂 Відкрити в CRM', url: crmLeadUrl_(lead) }]] };
+    if (!lead.mgr && !r.new && now - lead.created > REMIND_NEW_MIN * 60000) {
+      lead.copies.forEach(function (cp) {
+        safeSend_({
+          chat_id: cp[0],
+          reply_to_message_id: cp[1],
+          text: '⏰ Заявка ' + idOf_(lead) + ' без менеджера вже ' + ago_(lead.created) + '. Хто бере? Беремо в CRM.',
+          reply_markup: link,
+        });
+      });
+      r.new = touched = true;
+    }
+    var since = c.takenAt || lead.takenAt || 0;
+    if (lead.mgr && !c.hasPrice && !r.calc && since && now - since >= REMIND_CALC_HOURS * 3600000) {
+      // Нет Telegram ID в карточке сотрудника CRM → dm_ напишет в группу ответом на карточку.
+      dm_(lead.mgr, '⏰ <b>' + esc_(idOf_(lead) + ' (' + route_(lead) + ')') + '</b>: вже ' + ago_(since) +
+        ' без ціни клієнту. Зроби прорахунок і внеси ціну в CRM.', lead);
+      r.calc = touched = true;
+    }
+    if (touched) {
+      lead.reminded = r;
+      withLock_(function () {
+        var fresh = loadLead_(lead.n);
+        if (!fresh) return;
+        fresh.reminded = r;
+        saveLead_(fresh);
+      });
+    }
+  });
 }
 
 function keyboard_(lead) {
-  if (crmUrl_()) return { inline_keyboard: [[{ text: '🗂 Відкрити в CRM', url: crmLeadUrl_(lead) }]] };
+  if (crmOn_()) return { inline_keyboard: [[{ text: '🗂 Відкрити в CRM', url: crmLeadUrl_(lead) }]] };
   if (!lead.mgr) return { inline_keyboard: [[{ text: '🙋 Взяти заявку', callback_data: 'take:' + lead.n }]] };
   var row = [];
   if (!FINAL[lead.status]) row.push({ text: '🔄 Передати', callback_data: 'tr:' + lead.n });
@@ -1446,7 +1637,7 @@ function onButton_(q) {
     if (!lead) return answer_(q, 'Заявку не знайдено (можливо, вже в архіві).', true);
     var me = { id: q.from.id, name: personName_(q.from) };
 
-    if (action === 'take' && crmUrl_()) {
+    if (action === 'take' && crmOn_()) {
       refresh_(lead); // старая карточка с кнопкой → сразу ссылка на CRM
       return answer_(q, 'Заявки тепер беремо в CRM 🙂', true);
     }
@@ -1912,7 +2103,7 @@ function dm_(mgr, html, lead) {
     text: html,
     parse_mode: 'HTML',
     disable_web_page_preview: true,
-    reply_markup: lead ? dmKeyboard_(lead) : { inline_keyboard: [] },
+    reply_markup: lead ? (crmOn_() ? keyboard_(lead) : dmKeyboard_(lead)) : { inline_keyboard: [] },
   };
   if (mgr && mgr.id) {
     try {
@@ -1957,6 +2148,20 @@ function personName_(u) {
 /* ═════════════ Напоминания (таймер раз в 5 минут) ═════════════ */
 
 function checkReminders() {
+  if (crmOn_()) {
+    // Режим CRM: заявки ведут в CRM, таблицу «Ліди» не читаем; напоминания по статусу из CRM.
+    try {
+      syncFromCrm_();
+    } catch (err) {
+      console.error(err);
+    }
+    try {
+      firePersonalReminders_();
+    } catch (err) {
+      console.error(err);
+    }
+    return crmReminders_(Date.now());
+  }
   try {
     syncFromSheet();
   } catch (err) {
@@ -1975,9 +2180,6 @@ function checkReminders() {
     var name = idOf_(lead) + ' (' + route_(lead) + ')';
     var hours = (now - lead.statusAt) / 3600000;
     var touched = false;
-
-    // В режиме CRM бот не знает, взяли ли заявку, пока CRM не отдаёт статусы — молчим, чтобы не спамить.
-    if (crmUrl_() && !lead.crmStatusAt) return;
 
     if (lead.status === 'new' && !r.new && now - lead.created > REMIND_NEW_MIN * 60000) {
       lead.copies.forEach(function (c) {
@@ -2049,7 +2251,8 @@ function checkReminders() {
 
 function dailySummary() {
   try {
-    syncFromSheet();
+    if (crmOn_()) syncFromCrm_();
+    else syncFromSheet();
   } catch (err) {
     console.error(err);
   }
