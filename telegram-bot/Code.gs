@@ -258,7 +258,9 @@ function route_(lead) {
 function cardText_(lead) {
   var st = STATUS[lead.status];
   var text = '🚚 <b>Заявка ' + idOf_(lead) + '</b> · ' + st.icon + ' <b>' + st.label + '</b>\n';
-  if (lead.crm && lead.crm.number) text += '🗂 У CRM: <b>' + esc_(lead.crm.number) + '</b>\n';
+  if (lead.crm && lead.crm.number) {
+    text += '🗂 У CRM: <b>' + esc_(lead.crm.number) + '</b>' + (lead.crm.closed ? ' · 🚫 закрита без роботи' : '') + '\n';
+  }
   else if (crmOn_()) text += '⚠️ У CRM не дійшла — внеси вручну\n';
   text += lead.mgr ? '👷 Взяв: <b>' + esc_(lead.mgr.name) + '</b>' : '👷 Ще ніхто не взяв' + (crmOn_() ? ' (беремо в CRM)' : '');
   text += '\n\n' + bodyHtml_(lead.f) + repeatHtml_(lead.repeat);
@@ -365,7 +367,8 @@ var CRM_STAGE_ = {
  * Заявки, которой нет в ответе, в CRM нет: по ней не напоминаем (lead.crm.missing).
  */
 function syncFromCrm_() {
-  var open = allLeads_().filter(function (l) { return !FINAL[l.status]; });
+  // Открытые и всё, что пришло из CRM (лид могут вернуть из архива — этап снова поменяется).
+  var open = allLeads_().filter(function (l) { return !FINAL[l.status] || l.crm; });
   if (!open.length) return;
   for (var i = 0; i < open.length; i += 100) {
     var part = open.slice(i, i + 100);
@@ -393,10 +396,14 @@ function syncFromCrm_() {
         lead.crm.missing = false;
         lead.crm.number = x.number || lead.crm.number;
         lead.crm.url = x.url || lead.crm.url;
+        var wasClosed = Boolean(lead.crm.closed);
         lead.crm.stage = x.stage;
+        // «Закрыть» невзятый лид в CRM: stage closed — не напоминаем, этап бота не трогаем.
+        lead.crm.closed = x.stage === 'closed' || x.closed === true;
         lead.crm.hasPrice = Boolean(x.has_client_price);
+        lead.crm.taken = Boolean(x.taken);
         lead.crm.takenAt = x.taken_at ? Date.parse(x.taken_at) : 0;
-        var changed = false;
+        var changed = wasClosed !== lead.crm.closed;
         if (x.taken && x.taken_by) {
           var tg = x.taken_by_telegram_id ? String(x.taken_by_telegram_id) : '';
           if (!lead.mgr || lead.mgr.name !== x.taken_by || String(lead.mgr.id || '') !== tg) {
@@ -424,11 +431,11 @@ function syncFromCrm_() {
 function crmReminders_(now) {
   allLeads_().forEach(function (lead) {
     var c = lead.crm || {};
-    if (!c.stage || c.missing || FINAL[lead.status]) return;
+    if (!c.stage || c.missing || c.closed || FINAL[lead.status]) return;
     var r = lead.reminded || {};
     var touched = false;
     var link = { inline_keyboard: [[{ text: '🗂 Відкрити в CRM', url: crmLeadUrl_(lead) }]] };
-    if (!lead.mgr && !r.new && now - lead.created > REMIND_NEW_MIN * 60000) {
+    if (c.stage === 'new' && !c.taken && !r.new && now - lead.created > REMIND_NEW_MIN * 60000) {
       lead.copies.forEach(function (cp) {
         safeSend_({
           chat_id: cp[0],
@@ -2327,7 +2334,8 @@ function dailySummary() {
 function cleanup_() {
   var now = Date.now();
   allLeads_().forEach(function (l) {
-    if (FINAL[l.status] && now - l.statusAt > KEEP_CLOSED_DAYS * 86400000) props_().deleteProperty('lead_' + l.n);
+    var closedInCrm = l.crm && l.crm.closed && now - l.created > KEEP_CLOSED_DAYS * 86400000;
+    if ((FINAL[l.status] && now - l.statusAt > KEEP_CLOSED_DAYS * 86400000) || closedInCrm) props_().deleteProperty('lead_' + l.n);
   });
   var all = props_().getProperties();
   var oldest = dayKey_(now - 31 * 86400000);
