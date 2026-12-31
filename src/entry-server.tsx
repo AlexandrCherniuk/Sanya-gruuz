@@ -412,7 +412,7 @@ export function renderPage(route: Route, assets: Assets) {
       const l = languages.find((x) => x.code === code)!
       return `<link rel="alternate" hreflang="${l.hreflang}" href="${absUrl(code, route.path)}">`
     })
-    .concat(route.kind === 'home' ? [`<link rel="alternate" hreflang="x-default" href="${SITE_URL}/">`] : [])
+    .concat(route.kind === 'home' ? [`<link rel="alternate" hreflang="x-default" href="${absUrl('en')}">`] : [])
     .join('\n    ')
 
   const head = `<meta charset="utf-8">
@@ -459,6 +459,10 @@ ${bodyHtml}
  * Корень сайта: открываем язык посетителя. Сначала сохранённый выбор (переключатель или
  * плашка), потом Украина → украинская, потом язык браузера, иначе английский. Без JS (и для ботов) — украинская версия
  * через noscript и ссылки на все языки. Логика та же, что в src/site/langPick.ts.
+ *
+ * Googlebot (язык en, не украинский часовой пояс) скрипт отправляет на /en/, поэтому canonical корня
+ * и x-default во всех hreflang ведут на /en/. Раньше они вели на / и /ua/, и Google считал /en/
+ * копией корня («Канонические версии не совпадают» в Search Console, 30.12.2026).
  */
 export function renderRoot() {
   const ready = languages.filter((l) => l.ready)
@@ -475,9 +479,9 @@ location.replace(${JSON.stringify(BASE_PATH)}+(c||'en')+'/'+location.search+loca
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${esc(brand.name)}</title>
     <noscript><meta http-equiv="refresh" content="0; url=${fallback}"></noscript>
-    <link rel="canonical" href="${absUrl(defaultLang)}">
+    <link rel="canonical" href="${absUrl('en')}">
     ${ready.map((l) => `<link rel="alternate" hreflang="${l.hreflang}" href="${absUrl(l.code)}">`).join('\n    ')}
-    <link rel="alternate" hreflang="x-default" href="${SITE_URL}/">
+    <link rel="alternate" hreflang="x-default" href="${absUrl('en')}">
     <link rel="icon" type="image/png" href="${asset('favicon.png')}">
     <script>${pick}</script>
   </head>
@@ -542,7 +546,7 @@ export function renderSitemap() {
           const l = languages.find((x) => x.code === code)!
           return `    <xhtml:link rel="alternate" hreflang="${l.hreflang}" href="${absUrl(code, r.path)}"/>`
         })
-        .concat(r.kind === 'home' ? [`    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/"/>`] : [])
+        .concat(r.kind === 'home' ? [`    <xhtml:link rel="alternate" hreflang="x-default" href="${absUrl('en')}"/>`] : [])
         .join('\n')
       return `  <url>\n    <loc>${absUrl(r.lang, r.path)}</loc>\n${alts}\n  </url>`
     })
